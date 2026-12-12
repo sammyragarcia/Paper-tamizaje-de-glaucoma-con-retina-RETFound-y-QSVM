@@ -1,0 +1,62 @@
+{
+  "seed": 42,
+  "resolution_sample_size": 100,
+  "datasets": {
+    "airogs_light": {
+      "path": "eyepac-light-v2-512-jpg",
+      "metadata": "metadata.csv",
+      "dataset_id": "airogs_light_v2",
+      "name": "EyePACS-AIROGS-light v2",
+      "source": "metadata.csv: source_dataset",
+      "source_column": "source_dataset",
+      "license": "No license file found in the local dataset directory; confirm the applicable Kaggle terms.",
+      "license_status": "BLOCKED_PENDING_CONFIRMATION",
+      "link": "Not provided in the workspace"
+    },
+    "rfmid": {
+      "path": "A. RFMiD_All_Classes_Dataset",
+      "dataset_id": "rfmid",
+      "name": "RFMiD",
+      "license": "CC BY 4.0, according to the local LICENSE.txt.",
+      "license_status": "LOCAL_LICENSE_PRESENT",
+      "link": "Not provided in the workspace",
+      "splits": [
+        {
+          "name": "train",
+          "labels": "2. Groundtruths/a. RFMiD_Training_Labels.csv",
+          "images": "1. Original Images/a. Training Set"
+        },
+        {
+          "name": "validation",
+          "labels": "2. Groundtruths/b. RFMiD_Validation_Labels.csv",
+          "images": "1. Original Images/b. Validation Set"
+        },
+        {
+          "name": "test",
+          "labels": "2. Groundtruths/c. RFMiD_Testing_Labels.csv",
+          "images": "1. Original Images/c. Testing Set"
+        }
+      ],
+      "amd_label_column": "ARMD",
+      "glaucoma_label_column": "GL"
+    },
+    "eyeq": {
+      "name": "EyeQ label tables",
+      "files": [
+        {
+          "split": "train",
+          "path": "Label_EyeQ_train.csv"
+        },
+        {
+          "split": "test",
+          "path": "Label_EyeQ_test.csv"
+        }
+      ],
+      "quality_column": "quality",
+      "license": "No license terms found alongside the local label CSVs; confirm dataset/image terms before use.",
+      "license_status": "BLOCKED_PENDING_CONFIRMATION",
+      "link": "Not provided in the workspace"
+    }
+  },
+  "output_dir": "results/exploration"
+}

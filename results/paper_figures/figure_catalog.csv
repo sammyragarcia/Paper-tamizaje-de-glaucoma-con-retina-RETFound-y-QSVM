@@ -1,0 +1,9 @@
+figure,file,caption,data_status
+Figure 1,figure_01_partition_sizes,"Image counts in the native train, validation, and test partitions of the two local image datasets.","Observed local files; descriptive, not model performance."
+Figure 2,figure_02_airogs_label_distribution,Counts and within-partition proportions of the provided RG and NRG labels in EyePACS-AIROGS-light v2.,"Observed labels; RG/NRG are source labels, not adjudicated patient-level outcomes."
+Figure 3,figure_03_rfmid_armd_distribution,RFMiD ARMD label counts and positive prevalence across the published partitions; error bars are 95% Wilson intervals.,Observed source labels; intervals describe image-level proportions only and do not account for patient clustering.
+Figure 4,figure_04_eyeq_quality_codes,Counts of EyeQ quality codes in the local train and test CSV files; category meanings are not inferred.,Observed CSV records; the associated EyeQ images are not present locally.
+Figure 5,figure_05_eyeq_dr_grade_codes,Counts of DR-grade codes in the local EyeQ train and test CSV files; these labels are not glaucoma or AMD outcomes.,Observed CSV records; the associated EyeQ images are not present locally.
+Figure 6,figure_06_low_label_budgets,"Nominal 1%, 10%, and 100% label budgets computed from the existing training partitions, with expected class counts based on observed prevalence.",Experimental-design calculation only; not sampled subsets or model-performance results.
+Figure 7,figure_07_native_resolutions,"Native image width-by-height distributions for all local EyePACS-AIROGS-light v2 and RFMiD images, before resizing.",Observed from all local image files.
+Figure 8,figure_08_native_aspect_ratios,"Native image width-to-height ratio distributions for all local images, before the specified crop-and-resize preprocessing.","Observed from all local image files; supports preprocessing characterization, not model performance."

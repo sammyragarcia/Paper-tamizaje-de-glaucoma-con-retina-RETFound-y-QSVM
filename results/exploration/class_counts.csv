@@ -1,0 +1,19 @@
+dataset,split,label_name,label,count
+EyePACS-AIROGS-light v2,test,label,NRG,385
+EyePACS-AIROGS-light v2,test,label,RG,385
+EyePACS-AIROGS-light v2,train,label,NRG,4000
+EyePACS-AIROGS-light v2,train,label,RG,4000
+EyePACS-AIROGS-light v2,validation,label,NRG,385
+EyePACS-AIROGS-light v2,validation,label,RG,385
+RFMiD,train,ARMD,0,1820
+RFMiD,train,ARMD,1,100
+RFMiD,validation,ARMD,0,602
+RFMiD,validation,ARMD,1,38
+RFMiD,test,ARMD,0,609
+RFMiD,test,ARMD,1,31
+EyeQ label tables,train,quality_code,0,8347
+EyeQ label tables,train,quality_code,1,1876
+EyeQ label tables,train,quality_code,2,2320
+EyeQ label tables,test,quality_code,0,8471
+EyeQ label tables,test,quality_code,1,4558
+EyeQ label tables,test,quality_code,2,3220

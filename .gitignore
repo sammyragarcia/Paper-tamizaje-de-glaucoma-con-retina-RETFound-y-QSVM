@@ -1,0 +1,26 @@
+# Local retinal images and datasets; do not publish patient-level data.
+A. RFMiD_All_Classes_Dataset/
+eyepac-light-v2-512-jpg/
+Label_EyeQ_*.csv
+
+# Local model weights and third-party checkout.
+RETFound-main/
+*.pth
+*.pt
+*.ckpt
+
+# Source/reference documents that are not project deliverables.
+2302.01738v2.pdf
+BOSQUEJO INICIAL.pdf
+
+# Per-image split tables and intermediate per-image measurements.
+results/splits/
+results/paper_figures/figure_data_*.csv
+
+# Local credentials, caches, and generated model embeddings.
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.npy
+*.npz
