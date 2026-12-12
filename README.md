@@ -74,6 +74,35 @@ Son figuras exploratorias y de diseño experimental: no representan AUC,
 sensibilidad, embeddings ni una comparación de modelos. No se deben presentar
 como resultados RETFound/DINOv2/SVM/QSVM.
 
+## Comparación que responde la pregunta del preprint
+
+Las ocho figuras anteriores **no responden** cuánto rinden RETFound frente a
+DINOv2 ni si QSVM mejora a SVM-RBF: resumen los datos disponibles y el diseño
+de etiquetas. No existen aún métricas de experimentos en esta carpeta. No se
+generan gráficas de rendimiento sin resultados medidos.
+
+Cuando los experimentos produzcan `results/model_performance.csv`, generar
+las curvas comparativas con:
+
+```powershell
+python src\plot_model_comparisons.py --input results\model_performance.csv
+```
+
+El CSV requiere una fila por método, fracción y semilla, con estas columnas:
+`task,test_dataset,embedding_model,classifier,label_fraction,seed,train_subset_hash,pca_components,n_train,test_auc,sensitivity_at_fixed_specificity,specificity_target,selected_threshold,threshold_source`.
+El generador produce curvas de AUC y sensibilidad por 1/10/100% de etiquetas,
+medias y desviaciones entre cinco semillas, además de `paired_model_effects.csv`
+con RETFound−DINOv2 y QSVM−SVM-RBF emparejados. Rechaza resultados si el test es
+EyePACS/AIROGS, si un umbral se eligió con el test, si faltan semillas o si los
+pares QSVM/SVM-RBF no usan el mismo subconjunto y dimensión PCA.
+`train_subset_hash` debe identificar de forma determinista los mismos ejemplos
+de entrenamiento (por ejemplo, SHA-256 de las rutas ordenadas); así se pueden
+emparejar los cinco resultados entre RETFound, DINOv2, SVM-RBF y QSVM.
+
+Este generador prepara la visualización, no entrena los modelos ni suple los
+datos faltantes: la respuesta principal requiere métricas reales en un test
+externo no EyePACS. El archivo de métricas todavía no existe.
+
 RFMiD contiene la etiqueta ARMD, pero no una columna GL de glaucoma. El
 inventario deja constancia de esa ausencia y no la infiere a partir de otras
 etiquetas. La presencia de particiones o de un campo `ID` tampoco confirma una
