@@ -14,9 +14,7 @@ Reglas de este archivo:
 
 ## Resumen
 
-[PENDIENTE: se escribe al final, con los resultados del test externo.]
-
-Estructura prevista: problema (tamizaje con pocas etiquetas) → qué se compara (RETFound vs DINOv2; QSVM vs SVM-RBF ajustado y regresión logística) → datos (train en EyePACS-AIROGS-light v2, test externo [PENDIENTE]) → resultado principal [PENDIENTE] → app educativa.
+Los modelos fundacionales de retina prometen buen rendimiento con pocas etiquetas, y los kernels cuánticos se proponen a menudo para conjuntos pequeños. Presentamos un protocolo abierto y reproducible para medir ambas promesas en el tamizaje de glaucoma referible. Sobre embeddings congelados de RETFound y de DINOv2 (ViT-L), entrenamos regresión logística, SVM-RBF ajustado y un SVM con kernel cuántico simulado (mapa ZZ, 4-8 qubits) con el 1%, 10% y 100% de las etiquetas de EyePACS-AIROGS-light v2, cinco semillas y el mismo presupuesto de ajuste para los rivales clásico y cuántico. El resultado principal se mide en PAPILA, un test externo congelado que no proviene de EyePACS, con AUC y sensibilidad a 95% de especificidad. Antes de evaluar se descartan los casi-duplicados entre entrenamiento y prueba. [PENDIENTE: resultado principal, desde `paper/tables/`.] Acompaña al estudio una app web educativa, no diagnóstica, que revisa la calidad de la foto en el navegador y no guarda imágenes.
 
 **Palabras clave:** glaucoma, fondo de ojo, modelos fundacionales, aprendizaje con pocas etiquetas, máquinas de vectores de soporte cuánticas.
 
@@ -50,7 +48,7 @@ Las contribuciones son: (i) una comparación con 5 semillas y un test externo co
 
 **Glaucoma, entrenamiento.** EyePACS-AIROGS-light v2: 9540 imágenes de 512×512 derivadas del train del reto AIROGS [6], con dos clases (glaucoma referible, RG; no referible, NRG). Se respeta su partición publicada: 8000 de train, 770 de validación y 770 de test, balanceadas por clase. El dataset no trae identificador de paciente, por lo que no se puede garantizar que los dos ojos de una persona queden en la misma partición (Sección 7).
 
-**Glaucoma, test externo.** PAPILA [8], que trae ambos ojos de cada paciente con diagnóstico clínico (sano, glaucoma o sospechoso). Se usa en binario, glaucoma frente a sano, y se excluyen los sospechosos. [PENDIENTE: número de imágenes y pacientes desde `results/run_info.json`.] No proviene de EyePACS y no se usa para ninguna decisión de entrenamiento.
+**Glaucoma, test externo.** PAPILA [8], que trae ambos ojos de cada paciente con diagnóstico clínico (sano, glaucoma o sospechoso). Se usa en binario, glaucoma frente a sano, y se excluyen los sospechosos. <!-- Fuente: salida de index_papila en src/pipeline.py sobre PAPILA de figshare -->PAPILA tiene 488 imágenes de 244 pacientes (333 sanas, 87 con glaucoma, 68 sospechosas). Sin los sospechosos quedan 420 imágenes de 210 pacientes. No proviene de EyePACS y no se usa para ninguna decisión de entrenamiento.
 
 **Alcance.** La DMAE queda fuera del modelo: RFMiD [9] solo tiene 100 casos ARMD en train, así que con el 1% de etiquetas habría un caso positivo, y no se contó con un test externo de DMAE. Se deja como trabajo futuro.
 
@@ -89,7 +87,7 @@ Se usa similitud coseno ≥ 0,95 sobre embeddings de RETFound centrados con la m
 
 ## 5. Resultados
 
-[PENDIENTE: todo lo de esta sección se genera desde `results/*.csv`.]
+Esta versión del preprint describe el protocolo y la implementación. Los resultados se generan con un solo notebook (`notebooks/kaggle_pipeline.ipynb`) y las tablas se insertan aquí sin edición manual desde `paper/tables/`. [PENDIENTE: ejecutar el notebook.]
 
 **Tabla 1.** AUC en el test externo de glaucoma por embedding, clasificador y fracción (media ± DE, 5 semillas). [PENDIENTE: `paper/tables/table_auc_external.md`]
 

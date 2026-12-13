@@ -56,17 +56,15 @@ def index_airogs(root):
 
 
 def _read_papila_sheet(path):
-    """PAPILA clinical sheets have title rows; find the header with ID and Diagnosis."""
-    for header in range(6):
-        sheet = pd.read_excel(path, header=header)
-        columns = {str(c).strip().lower(): c for c in sheet.columns}
-        diagnosis = next((columns[c] for c in columns if "diagnosis" in c), None)
-        identifier = next((columns[c] for c in columns if c in {"id", "patient id", "patient_id"}), None)
-        if diagnosis is not None and identifier is not None:
-            return sheet[[identifier, diagnosis]].rename(
-                columns={identifier: "id", diagnosis: "diagnosis"}
-            )
-    raise ValueError(f"Could not find ID and Diagnosis columns in {path}")
+    """PAPILA sheets: 3 header rows; column 0 holds IDs like '#002', 'Diagnosis' is a header cell."""
+    raw = pd.read_excel(path, header=None)
+    header = raw.head(3).astype(str).apply(lambda col: col.str.strip().str.lower())
+    diagnosis_cols = [c for c in raw.columns if (header[c] == "diagnosis").any()]
+    if not diagnosis_cols:
+        raise ValueError(f"Could not find a Diagnosis column in {path}")
+    ids = raw[0].astype(str).str.strip()
+    data = raw[ids.str.match(r"^#?\d+$")]
+    return pd.DataFrame({"id": data[0].astype(str), "diagnosis": data[diagnosis_cols[0]]})
 
 
 def index_papila(root, labels_csv=None):
