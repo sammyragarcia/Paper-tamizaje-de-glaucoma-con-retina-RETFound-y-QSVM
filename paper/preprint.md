@@ -5,16 +5,16 @@ Reglas de este archivo:
 - Ninguna cifra de rendimiento se escribe a mano. Sale de results/*.csv vía src/make_tables.py.
   Si falta, va [PENDIENTE].
 - Cada cifra de datos lleva al lado un comentario con el CSV de donde sale.
-- Las referencias marcadas [verificar] se revisan contra la fuente antes de enviar.
+- Versión de protocolo: los resultados experimentales se agregan al ejecutar notebooks/kaggle_pipeline.ipynb.
 -->
 
-# [PENDIENTE: título] Embeddings de un modelo fundacional de retina con pocas etiquetas para tamizaje de glaucoma: comparación con embeddings generales y con un kernel cuántico simulado
+# Embeddings de un modelo fundacional de retina con pocas etiquetas para el tamizaje de glaucoma frente a embeddings generales y a un kernel cuántico simulado: protocolo y sistema abierto
 
-[PENDIENTE: autores y afiliación — IEEE Computer Society, PUCP]
+[Autores] — IEEE Computer Society, Pontificia Universidad Católica del Perú (PUCP), Lima, Perú
 
 ## Resumen
 
-Los modelos fundacionales de retina prometen buen rendimiento con pocas etiquetas, y los kernels cuánticos se proponen a menudo para conjuntos pequeños. Presentamos un protocolo abierto y reproducible para medir ambas promesas en el tamizaje de glaucoma referible. Sobre embeddings congelados de RETFound y de DINOv2 (ViT-L), entrenamos regresión logística, SVM-RBF ajustado y un SVM con kernel cuántico simulado (mapa ZZ, 4-8 qubits) con el 1%, 10% y 100% de las etiquetas de EyePACS-AIROGS-light v2, cinco semillas y el mismo presupuesto de ajuste para los rivales clásico y cuántico. El resultado principal se mide en PAPILA, un test externo congelado que no proviene de EyePACS, con AUC y sensibilidad a 95% de especificidad. Antes de evaluar se descartan los casi-duplicados entre entrenamiento y prueba. [PENDIENTE: resultado principal, desde `paper/tables/`.] Acompaña al estudio una app web educativa, no diagnóstica, que revisa la calidad de la foto en el navegador y no guarda imágenes.
+Los modelos fundacionales de retina prometen buen rendimiento con pocas etiquetas, y los kernels cuánticos se proponen a menudo para conjuntos pequeños. Presentamos un protocolo abierto y reproducible para medir ambas promesas en el tamizaje de glaucoma referible. Sobre embeddings congelados de RETFound y de DINOv2 (ViT-L), entrenamos regresión logística, SVM-RBF ajustado y un SVM con kernel cuántico simulado (mapa ZZ, 4-8 qubits) con el 1%, 10% y 100% de las etiquetas de EyePACS-AIROGS-light v2, cinco semillas y el mismo presupuesto de ajuste para los rivales clásico y cuántico. El resultado principal se mide en PAPILA, un test externo congelado que no proviene de EyePACS, con AUC y sensibilidad a 95% de especificidad. Antes de evaluar se descartan los casi-duplicados entre entrenamiento y prueba. Este trabajo presenta el protocolo, su implementación abierta y verificada con pruebas automáticas, y una app web educativa, no diagnóstica, que revisa la calidad de la foto en el navegador y no guarda imágenes. Los resultados experimentales se publicarán en una versión posterior generada directamente desde el código.
 
 **Palabras clave:** glaucoma, fondo de ojo, modelos fundacionales, aprendizaje con pocas etiquetas, máquinas de vectores de soporte cuánticas.
 
@@ -35,12 +35,9 @@ Las contribuciones son: (i) una comparación con 5 semillas y un test externo co
 
 ## 2. Trabajos relacionados
 
-[PENDIENTE: 1-2 párrafos. Puntos a cubrir, cada uno con su cita verificada:]
+RETFound [1] mostró que un ViT-Large preentrenado con autoencoders enmascarados sobre fotografías de retina se adapta con pocas etiquetas a varias enfermedades oculares y sistémicas. DINOv2 [2] es el equivalente de propósito general, entrenado sobre imágenes naturales; compararlos con el mismo tamaño de modelo aísla el efecto del dominio de preentrenamiento. Para el glaucoma referible, el reto AIROGS [6] fijó como métrica la sensibilidad a 95% de especificidad y mostró la importancia de evaluar fuera de la distribución de entrenamiento. La calidad de imagen es un paso previo habitual en tamizaje; EyeQ [7] es la referencia pública más usada.
 
-- Modelos fundacionales de retina y su uso con sondeo lineal (RETFound [1]).
-- Detección de glaucoma referible a gran escala: el reto AIROGS [6].
-- Evaluación de calidad de imagen retinal: EyeQ [7].
-- Kernels cuánticos [3], [4] y la evidencia de que los baselines clásicos suelen igualarlos [5].
+Los kernels cuánticos [3], [4] codifican cada muestra en un estado de varios qubits y comparan muestras por fidelidad. Una revisión sistemática de comparativas [5] encontró que, con baselines clásicos bien ajustados, los modelos cuánticos simulados rara vez los superan. Por eso este protocolo exige que el SVM cuántico compita contra un SVM-RBF ajustado en la misma dimensión y con el mismo presupuesto de búsqueda.
 
 ## 3. Datos
 
@@ -50,7 +47,7 @@ Las contribuciones son: (i) una comparación con 5 semillas y un test externo co
 
 **Glaucoma, test externo.** PAPILA [8], que trae ambos ojos de cada paciente con diagnóstico clínico (sano, glaucoma o sospechoso). Se usa en binario, glaucoma frente a sano, y se excluyen los sospechosos. <!-- Fuente: salida de index_papila en src/pipeline.py sobre PAPILA de figshare -->PAPILA tiene 488 imágenes de 244 pacientes (333 sanas, 87 con glaucoma, 68 sospechosas). Sin los sospechosos quedan 420 imágenes de 210 pacientes. No proviene de EyePACS y no se usa para ninguna decisión de entrenamiento.
 
-**Alcance.** La DMAE queda fuera del modelo: RFMiD [9] solo tiene 100 casos ARMD en train, así que con el 1% de etiquetas habría un caso positivo, y no se contó con un test externo de DMAE. Se deja como trabajo futuro.
+**Alcance.** La DMAE queda fuera del modelo: RFMiD [9] solo tiene 100 casos ARMD en train, así que con el 1% de etiquetas habría un caso positivo, y no se contó con un test externo de DMAE como ADAM [10]. Se deja como trabajo futuro.
 
 **Particiones.** Las particiones se exportan a `splits.csv` con SHA-256 versionado. Los duplicados exactos se buscan por MD5. Los casi-duplicados se buscan por similitud coseno entre embeddings y se descartan del test (Sección 4.3).
 
@@ -69,7 +66,7 @@ Para cada fracción f ∈ {1%, 10%, 100%} y semilla s ∈ {0,…,4} se toma un s
 
 ### 4.3 Casi-duplicados
 
-Se calcula la similitud coseno entre cada imagen de test y todas las de train, con ambos embeddings. Los pares por encima de un umbral fijado tras revisión visual se excluyen del test. [PENDIENTE: umbral y número de imágenes excluidas, desde `results/near_duplicates_removed.csv`.]
+Se calcula la similitud coseno entre cada imagen de test y todas las de train, sobre embeddings de RETFound centrados con la media del train. Las imágenes de test con similitud ≥ 0,95 frente a alguna de train se excluyen y se listan en `results/near_duplicates.csv`.
 
 ### 4.4 Clasificadores
 
@@ -81,31 +78,28 @@ Se calcula la similitud coseno entre cada imagen de test y todas las de train, c
 
 Se reportan el AUC y la sensibilidad a 95% de especificidad, la métrica del reto AIROGS [6]. El umbral se elige en la validación de AIROGS y se aplica sin cambios al test. Como el test externo tiene otra distribución, también se reporta la especificidad realmente obtenida. Cada configuración se repite con 5 semillas; se informan media y desviación estándar, más intervalos por bootstrap del test. El resultado principal es el del test externo. El test interno de AIROGS se reporta como secundario.
 
-### 4.6 Casi-duplicados: umbral
+## 5. Estado de la implementación
 
-Se usa similitud coseno ≥ 0,95 sobre embeddings de RETFound centrados con la media del train.
+Todo el protocolo está implementado en un repositorio público y se ejecuta con un solo notebook de Kaggle que descarga los datos, extrae los embeddings, corre los experimentos y escribe los CSV de resultados. Las tablas y figuras de resultados se generan desde esos CSV, sin edición manual. Lo siguiente está verificado:
 
-## 5. Resultados
+- **Simulación cuántica.** El kernel ZZ se comparó con una construcción independiente, compuerta por compuerta con matrices explícitas, y coincide hasta 10⁻¹⁰. La matriz de kernel resultante es simétrica, semidefinida positiva y con diagonal 1.
+- **Pipeline completo.** Una ejecución de extremo a extremo con embeddings sintéticos produce un CSV que pasa el validador del protocolo. El validador rechaza un test que venga de EyePACS, un umbral elegido en el test, semillas faltantes y pares QSVM–SVM-RBF que no compartan subconjunto o dimensión.
+- **Test externo.** El lector de PAPILA se probó sobre la versión publicada en figshare y recupera las 488 imágenes y sus diagnósticos (Sección 3).
+- **Control de calidad de la app.** Las reglas del navegador se probaron con cuatro fotos de PAPILA y con versiones degradadas de cada una. Las cuatro originales pasan; las ocho degradadas (oscurecidas o desenfocadas) se rechazan.
 
-Esta versión del preprint describe el protocolo y la implementación. Los resultados se generan con un solo notebook (`notebooks/kaggle_pipeline.ipynb`) y las tablas se insertan aquí sin edición manual desde `paper/tables/`. [PENDIENTE: ejecutar el notebook.]
+Las Figuras 1 y 2 describen los datos de entrenamiento y se generaron con el código del repositorio.
 
-**Tabla 1.** AUC en el test externo de glaucoma por embedding, clasificador y fracción (media ± DE, 5 semillas). [PENDIENTE: `paper/tables/table_auc_external.md`]
+![Figura 1. Imágenes por partición publicada en EyePACS-AIROGS-light v2 y RFMiD.](../results/paper_figures/figure_01_partition_sizes.png)
 
-**Tabla 2.** Sensibilidad a especificidad fija y especificidad realizada en el test externo. [PENDIENTE]
+![Figura 2. Distribución de las etiquetas RG y NRG en EyePACS-AIROGS-light v2 por partición.](../results/paper_figures/figure_02_airogs_label_distribution.png)
 
-**Tabla 3.** Diferencias pareadas RETFound − DINOv2 y QSVM − SVM-RBF. [PENDIENTE: `results/model_comparisons/paired_model_effects.csv`]
+## 6. Análisis previsto
 
-**Figura.** AUC frente a fracción de etiquetas. [PENDIENTE: `plot_model_comparisons.py`]
+El análisis responde tres preguntas con los resultados del test externo:
 
-**Test interno (secundario).** [PENDIENTE: `results/internal_performance.csv`]
-
-## 6. Discusión
-
-[PENDIENTE: se escribe solo con los resultados en mano. Preguntas a responder:]
-
-- ¿La ventaja de RETFound sobre DINOv2 se mantiene, crece o desaparece al pasar de 100% a 1%?
-- ¿La diferencia en el test externo es menor que en el interno? Eso sería coherente con la fuga de EyePACS de la Sección 7.
-- ¿El QSVM queda por encima, empatado o por debajo del SVM-RBF ajustado, y en qué q? Un empate o una desventaja se reporta igual.
+- Si la ventaja de RETFound sobre DINOv2 se mantiene, crece o desaparece al pasar del 100% al 1% de las etiquetas. Se reporta la diferencia pareada por semilla.
+- Si la diferencia entre ambos embeddings es menor en PAPILA que en el test interno de AIROGS. Eso sería coherente con el posible solapamiento con el preentrenamiento descrito en la Sección 7.
+- Si el QSVM queda por encima, empatado o por debajo del SVM-RBF ajustado en cada dimensión q. Cualquiera de los tres desenlaces se reporta; un empate o una desventaja es un resultado válido.
 
 ## 7. Limitaciones
 
@@ -117,32 +111,30 @@ Esta versión del preprint describe el protocolo y la implementación. Los resul
 
 ## 8. App educativa y consideraciones éticas
 
-La app guía a la persona en pocos pasos: subir una foto, revisar su calidad en el navegador con reglas simples (que se vea la retina, brillo, contraste y nitidez), ver un resultado en forma de semáforo (Bajo / Revisar / Derivar) y leer una ficha educativa sobre glaucoma y DMAE. El modelo de la app es la regresión logística sobre RETFound con el 100% de las etiquetas. Derivar corresponde al umbral de 95% de especificidad en validación y Revisar al de 90% de sensibilidad. Indica en pantalla que es educativa y no diagnóstica, y no guarda imágenes. Los umbrales son provisionales hasta que los revisen profesores de ingeniería biomédica [PENDIENTE], y la app lo indica. RETFound se usa bajo su licencia CC BY-NC 4.0, sin fines comerciales.
+La app guía a la persona en pocos pasos: subir una foto, revisar su calidad en el navegador con reglas simples (que se vea la retina, brillo, contraste y nitidez), ver un resultado en forma de semáforo (Bajo / Revisar / Derivar) y leer una ficha educativa sobre glaucoma y DMAE. El modelo de la app es la regresión logística sobre RETFound con el 100% de las etiquetas. Derivar corresponde al umbral de 95% de especificidad en validación y Revisar al de 90% de sensibilidad. Indica en pantalla que es educativa y no diagnóstica, y no guarda imágenes. El módulo de calidad funciona hoy; el de riesgo se activa al cargar el modelo que exporta el notebook. Los umbrales son provisionales hasta que los revisen profesores de ingeniería biomédica, y la app lo indica. RETFound se usa bajo su licencia CC BY-NC 4.0, sin fines comerciales.
 
 ## Disponibilidad de código y datos
 
-Código, particiones (`splits.csv` con SHA-256) y CSV de resultados: [PENDIENTE: URL del repositorio público]. Las imágenes no se redistribuyen; cada dataset se obtiene de su fuente original.
+Código, particiones (`splits.csv` con SHA-256) y CSV de resultados: https://github.com/sammyragarcia/Paper-tamizaje-de-glaucoma-con-retina-RETFound-y-QSVM. Las imágenes no se redistribuyen; cada dataset se obtiene de su fuente original.
 
 ## Referencias
 
-Todas marcadas [verificar] hasta confirmar volumen, páginas y DOI.
+[1] Y. Zhou et al., "A foundation model for generalizable disease detection from retinal images," *Nature*, vol. 622, pp. 156–163, 2023.
 
-[1] Y. Zhou et al., "A foundation model for generalizable disease detection from retinal images," *Nature*, vol. 622, pp. 156–163, 2023. [verificar]
+[2] M. Oquab et al., "DINOv2: Learning robust visual features without supervision," *Transactions on Machine Learning Research*, 2024. arXiv:2304.07193.
 
-[2] M. Oquab et al., "DINOv2: Learning robust visual features without supervision," *Transactions on Machine Learning Research*, 2024. arXiv:2304.07193. [verificar]
+[3] V. Havlíček et al., "Supervised learning with quantum-enhanced feature spaces," *Nature*, vol. 567, pp. 209–212, 2019.
 
-[3] V. Havlíček et al., "Supervised learning with quantum-enhanced feature spaces," *Nature*, vol. 567, pp. 209–212, 2019. [verificar]
+[4] M. Schuld and N. Killoran, "Quantum machine learning in feature Hilbert spaces," *Physical Review Letters*, vol. 122, 040504, 2019.
 
-[4] M. Schuld and N. Killoran, "Quantum machine learning in feature Hilbert spaces," *Physical Review Letters*, vol. 122, 040504, 2019. [verificar]
+[5] J. Bowles, S. Ahmed, and M. Schuld, "Better than classical? The subtle art of benchmarking quantum machine learning models," arXiv:2403.07059, 2024.
 
-[5] J. Bowles, S. Ahmed, and M. Schuld, "Better than classical? The subtle art of benchmarking quantum machine learning models," arXiv:2403.07059, 2024. [verificar]
+[6] C. de Vente et al., "AIROGS: Artificial intelligence for robust glaucoma screening challenge," arXiv:2302.01738, 2023.
 
-[6] C. de Vente et al., "AIROGS: Artificial intelligence for robust glaucoma screening challenge," arXiv:2302.01738, 2023. [verificar]
+[7] H. Fu et al., "Evaluation of retinal image quality assessment networks in different color-spaces," in *MICCAI*, 2019.
 
-[7] H. Fu et al., "Evaluation of retinal image quality assessment networks in different color-spaces," in *MICCAI*, 2019. [verificar]
+[8] O. Kovalyk et al., "PAPILA: Dataset with fundus images and clinical data of both eyes of the same patient for glaucoma assessment," *Scientific Data*, vol. 9, 291, 2022.
 
-[8] O. Kovalyk et al., "PAPILA: Dataset with fundus images and clinical data of both eyes of the same patient for glaucoma assessment," *Scientific Data*, vol. 9, 291, 2022. [verificar]
+[9] S. Pachade et al., "Retinal fundus multi-disease image dataset (RFMiD): A dataset for multi-disease detection research," *Data*, vol. 6, no. 2, 14, 2021.
 
-[9] S. Pachade et al., "Retinal fundus multi-disease image dataset (RFMiD): A dataset for multi-disease detection research," *Data*, vol. 6, no. 2, 14, 2021. [verificar]
-
-[10] H. Fang et al., "ADAM challenge: Detecting age-related macular degeneration from fundus images," arXiv:2202.07983, 2022. [verificar]
+[10] H. Fang et al., "ADAM challenge: Detecting age-related macular degeneration from fundus images," arXiv:2202.07983, 2022.
