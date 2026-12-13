@@ -1,5 +1,7 @@
 # Exploración local de datasets retinianos
 
+> **¿Vas a seguir el proyecto con Claude Code?** Empieza por [`AGENTS.md`](AGENTS.md), [`docs/CONECTORES.md`](docs/CONECTORES.md) (preparación, una vez) y [`docs/PLAN_1_DIA.md`](docs/PLAN_1_DIA.md) (plan activo). El paper IEEE está en [`paper/latex/`](paper/latex/).
+
 Este primer módulo genera un inventario reproducible y figuras descriptivas de
 las etiquetas disponibles. No entrena modelos ni calcula métricas de rendimiento.
 Las imágenes originales no se copian ni modifican.

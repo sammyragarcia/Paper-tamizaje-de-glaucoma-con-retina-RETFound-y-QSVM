@@ -1,5 +1,7 @@
 # Plan: alcance reducido para cerrar en horas
 
+> El plan activo ahora es [`PLAN_1_DIA.md`](PLAN_1_DIA.md). Las decisiones de este archivo siguen vigentes.
+
 Actualizado el 12 dic 2026. El plazo original ya pasó. El objetivo ahora es que el código salga en una sola pasada (lo escribe Claude) y que el equipo solo tenga que correr **un notebook en Kaggle** y **un servidor en la PC con la GTX 1060**. Las decisiones de abajo reemplazan al plan anterior donde choquen.
 
 ## 1. Decisiones críticas

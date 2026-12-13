@@ -24,3 +24,6 @@ __pycache__/
 *.py[cod]
 *.npy
 *.npz
+
+# Local copies of datasets and work dirs (Plan B of docs/PLAN_1_DIA.md).
+data/
