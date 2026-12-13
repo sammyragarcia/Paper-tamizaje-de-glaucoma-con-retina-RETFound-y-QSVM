@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamizaje educativo de glaucoma</title>
+<style>
+  :root { --azul: #1d4f91; --azul-claro: #e8f0fb; --texto: #1c2430; --gris: #5b6675;
+          --verde: #2e7d32; --ambar: #b26a00; --rojo: #c62828; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--texto); background: #fff; }
+  header { background: var(--azul); color: #fff; padding: 14px 18px; font-weight: 600; }
+  main { max-width: 520px; margin: 0 auto; padding: 18px; }
+  .aviso { background: var(--azul-claro); border-left: 4px solid var(--azul); padding: 10px 12px; font-size: 14px; margin-bottom: 18px; }
+  .pantalla { display: none; } .pantalla.activa { display: block; }
+  button { width: 100%; padding: 14px; font-size: 16px; border: 0; border-radius: 10px; background: var(--azul); color: #fff; margin-top: 10px; cursor: pointer; }
+  button.sec { background: #fff; color: var(--azul); border: 1.5px solid var(--azul); }
+  img#vista { width: 100%; border-radius: 10px; margin-top: 12px; background: #000; }
+  .chequeo { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid #eee; font-size: 15px; }
+  .ok { color: var(--verde); } .mal { color: var(--rojo); }
+  .semaforo { text-align: center; padding: 22px; border-radius: 14px; color: #fff; font-size: 26px; font-weight: 700; margin: 14px 0; }
+  .Bajo { background: var(--verde); } .Revisar { background: var(--ambar); } .Derivar { background: var(--rojo); }
+  .pie { color: var(--gris); font-size: 13px; margin-top: 18px; }
+  h2 { font-size: 20px; } p { line-height: 1.45; }
+</style>
+</head>
+<body>
+<header>Tamizaje educativo de glaucoma</header>
+<main>
+  <div class="aviso"><strong>Solo con fines educativos.</strong> No es un diagnóstico ni reemplaza a un oftalmólogo. Las imágenes no se guardan.</div>
+
+  <section id="inicio" class="pantalla activa">
+    <h2>¿Qué hace esta app?</h2>
+    <p>A partir de una foto de fondo de ojo, (1) revisa si la foto sirve y (2) estima el riesgo de glaucoma con un modelo de inteligencia artificial entrenado con imágenes públicas.</p>
+    <button onclick="ir('elegir')">Empezar</button>
+    <button class="sec" onclick="ir('ficha')">Aprender sobre glaucoma y DMAE</button>
+  </section>
+
+  <section id="elegir" class="pantalla">
+    <h2>Elige una foto de fondo de ojo</h2>
+    <input id="archivo" type="file" accept="image/*" style="margin-top:8px">
+    <img id="vista" alt="" hidden>
+    <button class="sec" onclick="ir('inicio')">Volver</button>
+  </section>
+
+  <section id="calidad" class="pantalla">
+    <h2>¿La foto sirve?</h2>
+    <div id="chequeos"></div>
+    <p id="veredicto"></p>
+    <button id="btnAnalizar" onclick="analizar()">Analizar riesgo</button>
+    <button class="sec" onclick="ir('elegir')">Elegir otra foto</button>
+  </section>
+
+  <section id="resultado" class="pantalla">
+    <h2>Resultado</h2>
+    <div id="semaforo" class="semaforo"></div>
+    <p id="detalle"></p>
+    <p class="pie" id="umbral"></p>
+    <button onclick="ir('ficha')">¿Qué significa?</button>
+    <button class="sec" onclick="ir('elegir')">Analizar otra foto</button>
+  </section>
+
+  <section id="ficha" class="pantalla">
+    <h2>Glaucoma</h2>
+    <p>Daño progresivo del nervio óptico, a menudo sin síntomas al inicio. La pérdida de visión que causa no se recupera, por eso importa detectarlo a tiempo con controles oftalmológicos.</p>
+    <h2>DMAE (degeneración macular asociada a la edad)</h2>
+    <p>Afecta la mácula, la zona de la retina responsable de la visión central. Es más frecuente después de los 50 años. Esta app <strong>no</strong> evalúa DMAE; la información es solo educativa.</p>
+    <p><strong>Cómo leer el semáforo:</strong> Bajo = el modelo no encuentra señales; Revisar = señales dudosas; Derivar = conviene una evaluación oftalmológica. En todos los casos, el diagnóstico lo hace un profesional.</p>
+    <button class="sec" onclick="ir('inicio')">Volver al inicio</button>
+  </section>
+
+  <p class="pie">Proyecto estudiantil de IEEE Computer Society PUCP. Modelo base: RETFound (CC BY-NC 4.0).</p>
+</main>
+<script>
+let archivo = null;
+function ir(id) {
+  document.querySelectorAll('.pantalla').forEach(s => s.classList.toggle('activa', s.id === id));
+  window.scrollTo(0, 0);
+}
+
+// Basic quality rules computed in the browser on a 256x256 copy.
+function revisarCalidad(img) {
+  const n = 256, c = document.createElement('canvas'); c.width = c.height = n;
+  const ctx = c.getContext('2d'); ctx.drawImage(img, 0, 0, n, n);
+  const d = ctx.getImageData(0, 0, n, n).data, gris = new Float32Array(n * n);
+  let retina = 0, suma = 0, suma2 = 0;
+  for (let i = 0; i < n * n; i++) {
+    const g = 0.299 * d[4 * i] + 0.587 * d[4 * i + 1] + 0.114 * d[4 * i + 2];
+    gris[i] = g;
+    if (Math.max(d[4 * i], d[4 * i + 1], d[4 * i + 2]) > 15) { retina++; suma += g; suma2 += g * g; }
+  }
+  const frac = retina / (n * n), media = retina ? suma / retina : 0;
+  const contraste = retina ? Math.sqrt(Math.max(suma2 / retina - media * media, 0)) : 0;
+  let lap = 0, lap2 = 0, m = 0;
+  for (let y = 1; y < n - 1; y++) for (let x = 1; x < n - 1; x++) {
+    const i = y * n + x; if (gris[i] < 15) continue;
+    const v = 4 * gris[i] - gris[i - 1] - gris[i + 1] - gris[i - n] - gris[i + n];
+    lap += v; lap2 += v * v; m++;
+  }
+  const nitidez = m ? lap2 / m - (lap / m) ** 2 : 0;
+  return [
+    ['Se ve la retina (círculo)', frac > 0.35 && frac < 0.98],
+    ['Brillo adecuado', media > 35 && media < 215],
+    ['Contraste suficiente', contraste > 12],
+    ['Foto nítida', nitidez > 8],
+  ];
+}
+
+document.getElementById('archivo').addEventListener('change', e => {
+  archivo = e.target.files[0]; if (!archivo) return;
+  const img = document.getElementById('vista');
+  img.onload = () => {
+    const res = revisarCalidad(img), sirve = res.every(r => r[1]);
+    document.getElementById('chequeos').innerHTML = res.map(([t, ok]) =>
+      `<div class="chequeo"><span>${t}</span><span class="${ok ? 'ok' : 'mal'}">${ok ? '✓' : '✗'}</span></div>`).join('');
+    document.getElementById('veredicto').textContent = sirve
+      ? 'La foto sirve.' : 'La foto no parece adecuada. Conviene repetirla con mejor luz y enfoque.';
+    document.getElementById('btnAnalizar').hidden = !sirve;
+    ir('calidad');
+  };
+  img.src = URL.createObjectURL(archivo); img.hidden = false;
+});
+
+async function analizar() {
+  const btn = document.getElementById('btnAnalizar');
+  btn.disabled = true; btn.textContent = 'Analizando…';
+  try {
+    const fd = new FormData(); fd.append('file', archivo);
+    const r = await fetch('/api/predict', { method: 'POST', body: fd });
+    if (!r.ok) throw new Error((await r.json()).detail || r.status);
+    const j = await r.json();
+    const s = document.getElementById('semaforo');
+    s.className = 'semaforo ' + j.semaforo; s.textContent = j.semaforo;
+    document.getElementById('detalle').textContent =
+      `Probabilidad estimada de glaucoma referible: ${Math.round(j.probabilidad_glaucoma * 100)}%. ${j.aviso}`;
+    document.getElementById('umbral').textContent = 'Umbrales: ' + j.umbral_estado + '.';
+    ir('resultado');
+  } catch (err) {
+    alert('No se pudo analizar la imagen: ' + err.message);
+  } finally {
+    btn.disabled = false; btn.textContent = 'Analizar riesgo';
+  }
+}
+</script>
+</body>
+</html>

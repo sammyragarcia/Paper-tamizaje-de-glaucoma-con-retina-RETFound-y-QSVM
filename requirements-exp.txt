@@ -1,0 +1,10 @@
+# Kaggle ya trae casi todo; esto es para correr tests o experimentos fuera de Kaggle
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+Pillow
+openpyxl
+joblib
+pytest

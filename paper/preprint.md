@@ -8,7 +8,7 @@ Reglas de este archivo:
 - Las referencias marcadas [verificar] se revisan contra la fuente antes de enviar.
 -->
 
-# [PENDIENTE: título] Embeddings de un modelo fundacional de retina con pocas etiquetas para tamizaje de glaucoma y DMAE: comparación con embeddings generales y con un kernel cuántico simulado
+# [PENDIENTE: título] Embeddings de un modelo fundacional de retina con pocas etiquetas para tamizaje de glaucoma: comparación con embeddings generales y con un kernel cuántico simulado
 
 [PENDIENTE: autores y afiliación — IEEE Computer Society, PUCP]
 
@@ -18,7 +18,7 @@ Reglas de este archivo:
 
 Estructura prevista: problema (tamizaje con pocas etiquetas) → qué se compara (RETFound vs DINOv2; QSVM vs SVM-RBF ajustado y regresión logística) → datos (train en EyePACS-AIROGS-light v2, test externo [PENDIENTE]) → resultado principal [PENDIENTE] → app educativa.
 
-**Palabras clave:** glaucoma, degeneración macular asociada a la edad, fondo de ojo, modelos fundacionales, aprendizaje con pocas etiquetas, máquinas de vectores de soporte cuánticas.
+**Palabras clave:** glaucoma, fondo de ojo, modelos fundacionales, aprendizaje con pocas etiquetas, máquinas de vectores de soporte cuánticas.
 
 ## 1. Introducción
 
@@ -50,11 +50,9 @@ Las contribuciones son: (i) una comparación con 5 semillas y un test externo co
 
 **Glaucoma, entrenamiento.** EyePACS-AIROGS-light v2: 9540 imágenes de 512×512 derivadas del train del reto AIROGS [6], con dos clases (glaucoma referible, RG; no referible, NRG). Se respeta su partición publicada: 8000 de train, 770 de validación y 770 de test, balanceadas por clase. El dataset no trae identificador de paciente, por lo que no se puede garantizar que los dos ojos de una persona queden en la misma partición (Sección 7).
 
-**Glaucoma, test externo.** [PENDIENTE: PAPILA [8] u otro. Número de imágenes y pacientes, prevalencia, licencia.] Se congeló antes de entrenar cualquier modelo y no proviene de EyePACS.
+**Glaucoma, test externo.** PAPILA [8], que trae ambos ojos de cada paciente con diagnóstico clínico (sano, glaucoma o sospechoso). Se usa en binario, glaucoma frente a sano, y se excluyen los sospechosos. [PENDIENTE: número de imágenes y pacientes desde `results/run_info.json`.] No proviene de EyePACS y no se usa para ninguna decisión de entrenamiento.
 
-**DMAE.** RFMiD [9]: 3200 imágenes (1920 train, 640 validación, 640 test) con la etiqueta ARMD. Los positivos son 100, 38 y 31, respectivamente. [PENDIENTE: test externo de DMAE (ADAM [10] u ODIR) o decisión de recortar DMAE.]
-
-**Calidad de imagen.** Etiquetas de EyeQ [7] (Good / Usable / Reject) sobre imágenes de EyePACS: 12 543 de train y 16 249 de test.
+**Alcance.** La DMAE queda fuera del modelo: RFMiD [9] solo tiene 100 casos ARMD en train, así que con el 1% de etiquetas habría un caso positivo, y no se contó con un test externo de DMAE. Se deja como trabajo futuro.
 
 **Particiones.** Las particiones se exportan a `splits.csv` con SHA-256 versionado. Los duplicados exactos se buscan por MD5. Los casi-duplicados se buscan por similitud coseno entre embeddings y se descartan del test (Sección 4.3).
 
@@ -69,7 +67,7 @@ Cada imagen se recorta al círculo de la retina (se elimina el borde negro), se 
 
 ### 4.2 Presupuesto de etiquetas
 
-Para cada fracción f ∈ {1%, 10%, 100%} y semilla s ∈ {0,…,4} se toma un subconjunto estratificado del train. Cada subconjunto se identifica por el SHA-256 de sus rutas ordenadas. Los dos embeddings y todos los clasificadores usan exactamente el mismo subconjunto para cada (f, s). [PENDIENTE: regla para DMAE al 1% (mínimo de positivos).]
+Para cada fracción f ∈ {1%, 10%, 100%} y semilla s ∈ {0,…,4} se toma un subconjunto estratificado del train. Cada subconjunto se identifica por el SHA-256 de sus rutas ordenadas. Los dos embeddings y todos los clasificadores usan exactamente el mismo subconjunto para cada (f, s). Con 8000 imágenes de train, las fracciones equivalen a 80, 800 y 8000 imágenes.
 
 ### 4.3 Casi-duplicados
 
@@ -78,16 +76,16 @@ Se calcula la similitud coseno entre cada imagen de test y todas las de train, c
 ### 4.4 Clasificadores
 
 - **Regresión logística** sobre el embedding completo, con C elegido en validación.
-- **SVM-RBF** sobre PCA a q ∈ {4,…,8} componentes. El PCA se ajusta solo con el subconjunto de train. C y γ se eligen en validación.
-- **QSVM**: SVM con kernel de fidelidad k(x, x′) = |⟨ψ(x)|ψ(x′)⟩|², donde ψ es un circuito de codificación de q qubits sobre las mismas componentes principales, escaladas a [0, π]. Se simula exactamente con vectores de estado en PennyLane. El ancho de banda de la codificación y C se eligen en validación con la misma grilla que el SVM-RBF. Por costo, el QSVM se evalúa solo en las fracciones con N de train ≤ 1000. [PENDIENTE: circuito exacto.]
+- **SVM-RBF** sobre PCA a q ∈ {4, 6, 8} componentes. El PCA se ajusta solo con el subconjunto de train. C y γ se eligen en validación.
+- **QSVM**: SVM con kernel de fidelidad k(x, x′) = |⟨ψ(x)|ψ(x′)⟩|², donde ψ es el mapa de características ZZ de [3] con dos repeticiones sobre q qubits, aplicado a las mismas componentes principales escaladas a [0, π] y multiplicadas por un ancho de banda b. Como las compuertas de fase son diagonales, cada muestra se simula una sola vez como vector de estado exacto (NumPy) y el kernel es un producto de matrices; la implementación se verifica contra una construcción con matrices explícitas de cada compuerta. b ∈ {0,1; 0,2; 0,5; 1} y C se eligen en validación: 16 combinaciones, igual que el SVM-RBF (4 valores de C × 4 de γ). Por costo, el QSVM se evalúa solo con el 1% y el 10% de las etiquetas.
 
 ### 4.5 Métricas y umbral
 
-Se reportan el AUC y la sensibilidad a especificidad fija de [PENDIENTE: 0,90 o 0,95]. El umbral se elige en la validación de AIROGS y se aplica sin cambios al test. Como el test externo tiene otra distribución, también se reporta la especificidad realmente obtenida. Cada configuración se repite con 5 semillas; se informan media y desviación estándar, más intervalos por bootstrap del test. El resultado principal es el del test externo. El test interno de AIROGS se reporta como secundario.
+Se reportan el AUC y la sensibilidad a 95% de especificidad, la métrica del reto AIROGS [6]. El umbral se elige en la validación de AIROGS y se aplica sin cambios al test. Como el test externo tiene otra distribución, también se reporta la especificidad realmente obtenida. Cada configuración se repite con 5 semillas; se informan media y desviación estándar, más intervalos por bootstrap del test. El resultado principal es el del test externo. El test interno de AIROGS se reporta como secundario.
 
-### 4.6 Modelo de calidad
+### 4.6 Casi-duplicados: umbral
 
-Una MobileNetV3-Small se entrena con las etiquetas de EyeQ en tres clases y se exporta a ONNX para correr en el navegador. [PENDIENTE: métricas, desde `results/quality_performance.csv`.]
+Se usa similitud coseno ≥ 0,95 sobre embeddings de RETFound centrados con la media del train.
 
 ## 5. Resultados
 
@@ -103,8 +101,6 @@ Una MobileNetV3-Small se entrena con las etiquetas de EyeQ en tres clases y se e
 
 **Test interno (secundario).** [PENDIENTE: `results/internal_performance.csv`]
 
-**DMAE.** [PENDIENTE]
-
 ## 6. Discusión
 
 [PENDIENTE: se escribe solo con los resultados en mano. Preguntas a responder:]
@@ -118,12 +114,12 @@ Una MobileNetV3-Small se entrena con las etiquetas de EyeQ en tres clases y se e
 - **Sin identificador de paciente en AIROGS-light v2.** Se respetó la partición publicada, pero los dos ojos de una persona pueden estar en train y en test. Esto puede inflar el test interno; el test externo no se ve afectado.
 - **Posible solapamiento con el preentrenamiento de RETFound.** RETFound se preentrenó en parte con imágenes de EyePACS de Kaggle [1], la misma fuente de AIROGS y EyeQ. Si hay imágenes compartidas, RETFound sale favorecido en el test interno. Por eso la conclusión principal se basa en un test externo que no viene de EyePACS.
 - **El QSVM es simulado.** No se ejecutó en hardware cuántico; los resultados no dicen nada sobre ruido ni costo real.
-- **Pocas semillas y pocos positivos.** Cinco semillas dan una idea de la dispersión, no una prueba estadística fuerte. En DMAE los positivos son escasos y los intervalos son anchos.
+- **Pocas semillas y test pequeño.** Cinco semillas dan una idea de la dispersión, no una prueba estadística fuerte. PAPILA es pequeña, así que los intervalos del test externo son anchos.
 - **Etiquetas de origen.** Las etiquetas RG/NRG y ARMD son las publicadas por cada dataset; no se readjudicaron.
 
 ## 8. App educativa y consideraciones éticas
 
-La app guía a la persona en cinco pasos: elegir o subir una foto, revisar su calidad en el navegador, ver un resultado en forma de semáforo (Bajo / Revisar / Derivar) y leer una ficha educativa sobre glaucoma y DMAE. Indica en pantalla que es educativa y no diagnóstica, y no guarda imágenes. Los umbrales del semáforo los validan profesores de ingeniería biomédica [PENDIENTE: nombres y fecha de validación]. El mapa de calor, si se incluye, se marca como experimental. RETFound se usa bajo su licencia CC BY-NC 4.0, sin fines comerciales.
+La app guía a la persona en pocos pasos: subir una foto, revisar su calidad en el navegador con reglas simples (que se vea la retina, brillo, contraste y nitidez), ver un resultado en forma de semáforo (Bajo / Revisar / Derivar) y leer una ficha educativa sobre glaucoma y DMAE. El modelo de la app es la regresión logística sobre RETFound con el 100% de las etiquetas. Derivar corresponde al umbral de 95% de especificidad en validación y Revisar al de 90% de sensibilidad. Indica en pantalla que es educativa y no diagnóstica, y no guarda imágenes. Los umbrales son provisionales hasta que los revisen profesores de ingeniería biomédica [PENDIENTE], y la app lo indica. RETFound se usa bajo su licencia CC BY-NC 4.0, sin fines comerciales.
 
 ## Disponibilidad de código y datos
 

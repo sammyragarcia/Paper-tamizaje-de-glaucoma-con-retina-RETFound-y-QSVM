@@ -1,0 +1,11 @@
+# PC con GTX 1060 (instalar antes torch con CUDA desde pytorch.org)
+fastapi
+uvicorn
+python-multipart
+timm
+huggingface_hub
+scikit-learn
+joblib
+numpy
+pandas
+Pillow
