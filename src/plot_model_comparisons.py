@@ -32,6 +32,7 @@ REQUIRED_COLUMNS = {
 EMBEDDING_MODELS = {"RETFound", "DINOv2"}
 CLASSIFIERS = {"LogisticRegression", "SVM_RBF", "QSVM"}
 LABEL_FRACTIONS = {0.01, 0.10, 1.00}
+QSVM_FRACTIONS = {0.01, 0.10}
 COLORS = {"RETFound": "#0072B2", "DINOv2": "#D55E00"}
 PCA_LINE_STYLES = {
     0: "-",
@@ -99,10 +100,12 @@ def validate_metrics(frame):
         "test_auc",
         "sensitivity_at_fixed_specificity",
         "specificity_target",
-        "selected_threshold",
     ]:
         if not frame[column].between(0, 1).all():
             raise ValueError(f"{column} values must be between 0 and 1.")
+    # Thresholds are in each classifier's score units (e.g. SVM margins), not [0, 1].
+    if not np.isfinite(frame["selected_threshold"]).all():
+        raise ValueError("selected_threshold values must be finite.")
     if (frame["n_train"] <= 0).any():
         raise ValueError("n_train must be positive for every result.")
     if frame["train_subset_hash"].isna().any() or frame[
@@ -137,6 +140,8 @@ def validate_metrics(frame):
     qsvm = frame["classifier"] == "QSVM"
     if (frame.loc[qsvm, "n_train"] > 1000).any():
         raise ValueError("QSVM training subsets must contain at most 1000 images.")
+    if set(frame.loc[qsvm, "label_fraction"].round(4)) != QSVM_FRACTIONS:
+        raise ValueError("QSVM results are required at label fractions 0.01 and 0.10 only.")
 
     duplicate_keys = GROUP_COLUMNS + ["seed"]
     if frame.duplicated(duplicate_keys).any():
@@ -177,7 +182,10 @@ def validate_metrics(frame):
             "RETFound and DINOv2 must use identical training samples per seed."
         )
 
-    paired = frame[frame["classifier"].isin(["SVM_RBF", "QSVM"])].pivot(
+    kernel_rows = frame["classifier"].isin(["SVM_RBF", "QSVM"]) & frame[
+        "label_fraction"
+    ].round(4).isin(QSVM_FRACTIONS)
+    paired = frame[kernel_rows].pivot(
         index=[
             "task",
             "test_dataset",

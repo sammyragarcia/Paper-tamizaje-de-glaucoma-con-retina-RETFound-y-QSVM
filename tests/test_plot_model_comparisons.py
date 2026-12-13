@@ -41,7 +41,9 @@ def sample_metrics(test_dataset="PAPILA"):
                     }
                 )
                 for dimension in range(4, 9):
-                    for classifier in ["SVM_RBF", "QSVM"]:
+                    for classifier in (
+                        ["SVM_RBF", "QSVM"] if fraction < 1 else ["SVM_RBF"]
+                    ):
                         rows.append(
                             {
                                 "task": "glaucoma",
