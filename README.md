@@ -1,4 +1,39 @@
-# Exploración local de datasets retinianos
+# Tamizaje de glaucoma con pocas etiquetas: RETFound, DINOv2 y QSVM simulado
+
+Repositorio del preprint *Embeddings de RETFound y kernels cuánticos simulados para el tamizaje de glaucoma con pocas etiquetas* (IEEE Computer Society PUCP, Paper del Mes, equipo 13). Compara embeddings congelados de RETFound y DINOv2 con el 1 %, 10 % y 100 % de las etiquetas, y un SVM con kernel cuántico simulado frente a un SVM-RBF ajustado. Incluye una app web educativa, no diagnóstica.
+
+- **Paper final (PDF, plantilla IEEE):** [`paper/latex/preprint.pdf`](paper/latex/preprint.pdf). Fuente LaTeX en [`paper/latex/preprint.tex`](paper/latex/preprint.tex), versión Markdown en [`paper/preprint.md`](paper/preprint.md) y Word en [`paper/export/preprint.docx`](paper/export/preprint.docx).
+- **Figuras del paper:** [`paper/latex/figures/`](paper/latex/figures/) (Fig. 1 protocolo, Fig. 2 particiones de AIROGS-light v2, Fig. 3 presupuesto de etiquetas y composición de PAPILA). Los conteos salen de [`results/exploration/`](results/exploration/).
+- **Estado:** el protocolo, el código y las pruebas están completos. Los experimentos de rendimiento sobre los datos reales no se han ejecutado, así que el paper no reporta métricas de los clasificadores; se obtienen corriendo [`notebooks/kaggle_pipeline.ipynb`](notebooks/kaggle_pipeline.ipynb) (ver [`docs/EJECUCION.md`](docs/EJECUCION.md)).
+
+## Bases de datos
+
+Las imágenes no se redistribuyen en este repositorio: cada conjunto se descarga de su fuente original y se usa bajo sus condiciones. El notebook de Kaggle descarga AIROGS-light v2 y PAPILA de forma automática.
+
+| Conjunto | Fuente | Licencia / condiciones | Descripción | Uso en el paper | Conteos en el repo |
+|---|---|---|---|---|---|
+| EyePACS-AIROGS-light v2 | [Kaggle](https://www.kaggle.com/datasets/deathtrooper/glaucoma-dataset-eyepacs-airogs-light-v2), derivado del reto AIROGS | Condiciones de la página del conjunto en Kaggle | 9540 fotos de fondo de ojo de 512 × 512, glaucoma referible (RG) y no referible (NRG); 8000 / 770 / 770, balanceadas; sin ID de paciente | Entrenamiento, validación (umbral) y test interno secundario | `results/exploration/class_counts.csv`, `dataset_inventory.csv` |
+| PAPILA | [figshare](https://doi.org/10.6084/m9.figshare.14798004) (Kovalyk et al., *Sci. Data*, 2022) | CC BY 4.0 | 488 imágenes de 244 pacientes, ambos ojos, diagnóstico clínico (333 sanas, 87 glaucoma, 68 sospechosas) | Test externo principal, sin sospechosos (420 imágenes, 210 pacientes) | Lector en `src/pipeline.py`; conteos verificados sobre la versión de figshare |
+| RFMiD | [IEEE DataPort](https://doi.org/10.21227/s3g7-st65) (Pachade et al.) | CC BY 4.0 | 3200 imágenes multienfermedad (1920 / 640 / 640), clase ARMD | Fuera de alcance: justifica dejar la DMAE como trabajo futuro | `results/exploration/class_counts.csv` |
+| EyeQ | [GitHub HzFu/EyeQ](https://github.com/HzFu/EyeQ) (Fu et al., MICCAI 2019) | Etiquetas del repositorio del autor; las imágenes siguen las reglas del reto de Kaggle *Diabetic Retinopathy Detection* | 28 792 etiquetas de calidad (buena, usable, rechazada) de imágenes de EyePACS | Reservado para un modelo de calidad (trabajo futuro) | `results/exploration/dataset_inventory.csv` |
+
+Modelos base: RETFound (`YukunZhou/RETFound_mae_natureCFP` en Hugging Face, CC BY-NC 4.0, acceso con token) y DINOv2 ViT-L/14 (por `timm`).
+
+## Reproducir
+
+```powershell
+pip install -r requirements.txt
+python -m pytest -q
+python src\make_tables.py --results results --output paper\tables
+python src\plot_model_comparisons.py --input results\model_performance.csv --output-dir results\model_figures
+```
+
+Los experimentos completos se corren en Kaggle con GPU desde `notebooks/kaggle_pipeline.ipynb`, que deja `results/model_performance.csv` y el modelo de la app.
+
+---
+
+## Detalle: módulo de exploración de datos
+
 
 > **¿Vas a seguir el proyecto con Claude Code?** Empieza por [`AGENTS.md`](AGENTS.md), [`docs/CONECTORES.md`](docs/CONECTORES.md) (preparación, una vez) y [`docs/PLAN_1_DIA.md`](docs/PLAN_1_DIA.md) (plan activo). El paper IEEE está en [`paper/latex/`](paper/latex/).
 
