@@ -1,0 +1,38 @@
+{
+  "n_images": 9960,
+  "counts": {
+    "airogs_light_v2|internal_test|0": 385,
+    "airogs_light_v2|internal_test|1": 385,
+    "airogs_light_v2|train|0": 4000,
+    "airogs_light_v2|train|1": 4000,
+    "airogs_light_v2|val|0": 385,
+    "airogs_light_v2|val|1": 385,
+    "papila|external_test|0": 333,
+    "papila|external_test|1": 87
+  },
+  "near_duplicate_threshold": 0.95,
+  "near_duplicates_excluded": 810,
+  "fractions": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "qsvm_fractions": [
+    0.01,
+    0.1
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "pca_dims": [
+    4,
+    6,
+    8
+  ],
+  "specificity_target": 0.95,
+  "n_boot": 1000
+}

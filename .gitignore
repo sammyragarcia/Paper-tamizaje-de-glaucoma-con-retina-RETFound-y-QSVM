@@ -13,8 +13,8 @@ RETFound-main/
 2302.01738v2.pdf
 BOSQUEJO INICIAL.pdf
 
-# Per-image split tables and intermediate per-image measurements.
-results/splits/
+# Intermediate per-image measurements.
+# results/splits/ is published: paths, labels and MD5 only, no images.
 results/paper_figures/figure_data_*.csv
 
 # Local credentials, caches, and generated model embeddings.

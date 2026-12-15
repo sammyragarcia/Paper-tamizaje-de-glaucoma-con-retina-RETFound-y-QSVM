@@ -1,0 +1,10 @@
+{
+  "derivar_min_prob": 0.7800558805465698,
+  "revisar_min_prob": 0.41756775975227356,
+  "rule": "Derivar si p > derivar_min_prob (95% especificidad en validacion); Revisar si p > revisar_min_prob (90% sensibilidad en validacion); si no, Bajo.",
+  "status": "PROVISIONAL: pendiente de validacion clinica",
+  "hyperparameters": {
+    "C": 0.1
+  },
+  "validation_auc": 0.9494889526058357
+}

@@ -73,6 +73,8 @@ def load_dinov2():
 
 
 def extract(model, paths, batch_size=32, num_workers=2):
+    import os
+
     import torch
     from torch.utils.data import DataLoader, Dataset
 
@@ -85,10 +87,16 @@ def extract(model, paths, batch_size=32, num_workers=2):
                 return torch.from_numpy(preprocess(image))
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
+    # Half precision only where the GPU runs it fast (Volta or newer, e.g. Kaggle T4/P100
+    # excluded); older cards such as a GTX 1060 run fp16 far slower than fp32.
+    use_amp = device == "cuda" and torch.cuda.get_device_capability() >= (7, 0)
+    # Windows spawns workers and cannot pickle the local Dataset class.
+    if os.name == "nt":
+        num_workers = 0
     model = model.to(device)
     loader = DataLoader(Images(), batch_size=batch_size, num_workers=num_workers)
     chunks = []
-    with torch.no_grad(), torch.autocast(device, enabled=device == "cuda"):
+    with torch.no_grad(), torch.autocast(device, enabled=use_amp):
         for i, batch in enumerate(loader):
             chunks.append(model(batch.to(device)).float().cpu().numpy())
             if i % 20 == 0:

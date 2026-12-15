@@ -34,6 +34,7 @@ CLASSIFIERS = {"LogisticRegression", "SVM_RBF", "QSVM"}
 LABEL_FRACTIONS = {0.01, 0.10, 1.00}
 QSVM_FRACTIONS = {0.01, 0.10}
 COLORS = {"RETFound": "#0072B2", "DINOv2": "#D55E00"}
+TITLES = {"LogisticRegression": "Regresión logística", "SVM_RBF": "SVM-RBF", "QSVM": "QSVM"}
 PCA_LINE_STYLES = {
     0: "-",
     4: "-",
@@ -239,11 +240,11 @@ def plot_metric(summary, task, test_dataset, metric, output_dir):
     classifiers = ["LogisticRegression", "SVM_RBF", "QSVM"]
     fractions = [0.01, 0.10, 1.00]
     metric_info = {
-        "auc": ("test_auc_mean", "test_auc_sd", "Test AUROC"),
+        "auc": ("test_auc_mean", "test_auc_sd", "AUC en el test"),
         "sensitivity": (
             "sensitivity_mean",
             "sensitivity_sd",
-            "Sensitivity at fixed specificity",
+            "Sensibilidad a especificidad fija",
         ),
     }
     mean_column, sd_column, y_label = metric_info[metric]
@@ -285,23 +286,25 @@ def plot_metric(summary, task, test_dataset, metric, output_dir):
                     capsize=2,
                     label=label,
                 )
-        axis.set_title(classifier.replace("_", " "))
+        axis.set_title(TITLES.get(classifier, classifier))
         axis.set_xticks(np.arange(3), ["1%", "10%", "100%"])
-        axis.set_xlabel("Labeled training fraction")
+        axis.set_xlabel("Fracción de etiquetas")
         axis.grid(axis="y", alpha=0.2, linewidth=0.5)
         axis.set_axisbelow(True)
-        axis.legend(frameon=False, fontsize=6.5)
+    axes[0].legend(frameon=False, fontsize=6.5)
+    handles, labels = axes[1].get_legend_handles_labels()
+    figure.legend(handles, labels, loc="lower center", ncol=6, frameon=False,
+                  fontsize=6.5, bbox_to_anchor=(0.5, -0.08))
     axes[0].set_ylabel(y_label)
     if metric == "sensitivity":
-        axes[0].set_title("LogisticRegression")
         figure.suptitle(
-            f"{task.title()} — external test: {test_dataset} "
-            f"(specificity target {target_specificity[0]:.0%})",
+            f"{task.title()} — test externo: {test_dataset} "
+            f"(especificidad objetivo {target_specificity[0]:.0%})",
             y=1.04,
         )
     else:
         figure.suptitle(
-            f"{task.title()} — external test: {test_dataset}", y=1.04
+            f"{task.title()} — test externo: {test_dataset}", y=1.04
         )
     figure.tight_layout()
     filename = f"model_{metric}_{safe_name(task)}_{safe_name(test_dataset)}"

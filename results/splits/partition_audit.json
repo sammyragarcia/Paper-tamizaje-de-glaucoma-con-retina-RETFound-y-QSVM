@@ -1,0 +1,42 @@
+{
+  "splits_file": "results/splits/splits.csv",
+  "splits_file_sha256": "a39900d43c3a13a22da28aecde36c4c0892f8646d01fd1a5dd1c25573aeb25db",
+  "rows": 9960,
+  "counts": {
+    "airogs_light_v2|test|0": 385,
+    "airogs_light_v2|test|1": 385,
+    "airogs_light_v2|train|0": 4000,
+    "airogs_light_v2|train|1": 4000,
+    "airogs_light_v2|validation|0": 385,
+    "airogs_light_v2|validation|1": 385,
+    "papila|test|0": 333,
+    "papila|test|1": 87
+  },
+  "partition_policy": "AIROGS-light v2: published train/validation/test folders. PAPILA: external test only, suspects (diagnosis 2) removed.",
+  "patient_level_partition": "AIROGS-light v2 has no patient id (unverified); PAPILA keeps patient_id.",
+  "exact_duplicate_groups": 0,
+  "cross_split_exact_duplicate_groups": 0,
+  "near_duplicate_threshold_cosine": 0.95,
+  "near_duplicates_excluded": {
+    "AIROGS-light-v2 test": 590,
+    "PAPILA": 220
+  },
+  "near_duplicates_excluded_by_label": {
+    "AIROGS-light-v2 test|label=0": "291/385",
+    "AIROGS-light-v2 test|label=1": "299/385",
+    "PAPILA|label=0": "180/333",
+    "PAPILA|label=1": "40/87"
+  },
+  "retfound_max_cosine_median": {
+    "AIROGS-light-v2 test": 0.982,
+    "PAPILA": 0.951
+  },
+  "dinov2_same_rule_excluded": {
+    "AIROGS-light-v2 test": 167,
+    "PAPILA": 0
+  },
+  "dinov2_max_cosine_median": {
+    "AIROGS-light-v2 test": 0.7,
+    "PAPILA": 0.596
+  }
+}

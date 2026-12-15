@@ -2,7 +2,7 @@
 
 Preprint de estudiantes de IEEE Computer Society PUCP: embeddings congelados de **RETFound vs DINOv2** para tamizaje de glaucoma con pocas etiquetas (1%, 10%, 100%), y **QSVM simulado vs SVM-RBF ajustado**. Test externo: PAPILA. Incluye una app web educativa (no diagnóstica).
 
-Estado al 13 dic 2026: se entregó la **versión de protocolo** (sin resultados) en IEEE LaTeX. Lo que sigue está en **[`docs/PLAN_1_DIA.md`](docs/PLAN_1_DIA.md)**: correr los experimentos, traer resultados y sacar el paper v2. Antes, la persona debe tener lo de **[`docs/CONECTORES.md`](docs/CONECTORES.md)**.
+Estado al 15 dic 2026: experimentos ejecutados (Plan B local, GTX 1060) y paper con resultados, discusión y conclusiones por objetivo, respondiendo la revisión del Entregable 4. Lo que queda está en **[`docs/PLAN_1_DIA.md`](docs/PLAN_1_DIA.md)** (probar la app con el modelo real). Antes, la persona debe tener lo de **[`docs/CONECTORES.md`](docs/CONECTORES.md)**.
 
 ## Cómo empezar una sesión
 

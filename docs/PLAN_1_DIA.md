@@ -117,9 +117,9 @@ URL pública opcional (solo para la demo, la PC debe quedar prendida): `cloudfla
 
 ## Definición de terminado
 
-- [ ] `results/model_performance.csv` real en `main` y aceptado por el validador.
-- [ ] `paper/tables/` y `results/model_figures/` generados desde ese CSV.
-- [ ] `paper/preprint.md` y `paper/latex/preprint.tex` con Resultados, Discusión y Conclusión; cero `[PENDIENTE]`; cada cifra rastreable a un CSV.
-- [ ] `paper/latex/preprint.pdf` recompilado sin errores.
-- [ ] App probada con el modelo real; capturas en `docs/capturas/`.
+- [x] `results/model_performance.csv` real en `main` y aceptado por el validador (corrida local en GTX 1060, 15 dic 2026, Plan B).
+- [x] `paper/tables/` y `results/model_figures/` generados desde ese CSV.
+- [x] `paper/preprint.md` y `paper/latex/preprint.tex` con Resultados, Discusión y Conclusión; cero `[PENDIENTE]`; cada cifra rastreable a un CSV.
+- [x] `paper/latex/preprint.pdf` recompilado sin errores.
+- [ ] App probada con el modelo real; capturas en `docs/capturas/`. (El modelo ya está en `app/model/`; falta probar la app.)
 - [ ] Todo en `main`.

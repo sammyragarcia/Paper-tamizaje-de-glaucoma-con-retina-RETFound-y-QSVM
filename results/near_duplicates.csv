@@ -1,0 +1,1191 @@
+test_dataset,path,max_cosine,nearest_train_path,excluded
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2886.jpg,0.9186875224113464,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-121.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2887.jpg,0.9796853065490723,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-516.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2888.jpg,0.9875295758247375,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-133.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2889.jpg,0.9637894630432129,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-675.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2890.jpg,0.9702786207199097,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-240.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2891.jpg,0.9785340428352356,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-300.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2892.jpg,0.9196083545684814,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1204.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2893.jpg,0.9749444127082825,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-997.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2894.jpg,0.9136385917663574,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1944.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2895.jpg,0.9878986477851868,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1510.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2896.jpg,0.9995356798171997,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1385.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2897.jpg,0.94078528881073,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-505.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2898.jpg,0.9762480854988098,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-567.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2899.jpg,0.9935988783836365,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2157.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2900.jpg,0.9795095920562744,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-967.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2901.jpg,0.9756985902786255,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1612.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2902.jpg,0.9672813415527344,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-300.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2903.jpg,0.8336849212646484,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2447.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2904.jpg,0.977599024772644,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-43.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2905.jpg,0.9889552593231201,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1517.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2906.jpg,0.9411184191703796,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-619.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2907.jpg,0.9719479084014893,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2026.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2908.jpg,0.9904813766479492,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1479.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2909.jpg,0.9920997023582458,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2269.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2910.jpg,0.9154956340789795,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1703.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2911.jpg,0.9669650793075562,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-474.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2912.jpg,0.9806615710258484,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-768.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2913.jpg,0.9998134970664978,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-426.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2914.jpg,0.9952356815338135,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2463.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2915.jpg,0.9937790632247925,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-633.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2916.jpg,0.9814341068267822,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-437.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2917.jpg,0.964081883430481,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-633.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2918.jpg,0.9417629837989807,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1339.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2919.jpg,0.9876450300216675,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2278.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2920.jpg,0.9652038812637329,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-357.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2921.jpg,0.8581944704055786,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-25.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2922.jpg,0.853675901889801,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-479.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2923.jpg,0.9871994256973267,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1183.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2924.jpg,0.9515881538391113,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1743.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2925.jpg,0.9329610466957092,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-469.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2926.jpg,0.9955346584320068,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1216.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2927.jpg,0.9904122948646545,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1010.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2928.jpg,0.9887325763702393,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-286.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2929.jpg,0.9679526090621948,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-53.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2930.jpg,0.9923622012138367,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1301.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2931.jpg,0.9908025860786438,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1992.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2932.jpg,0.9092735052108765,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-57.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2933.jpg,0.8862237930297852,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2095.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2934.jpg,0.9895404577255249,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-487.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2935.jpg,0.9902645349502563,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-346.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2936.jpg,0.9873293042182922,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-992.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2937.jpg,0.9702333211898804,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-7.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2938.jpg,0.9999039173126221,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-830.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2939.jpg,0.9417762756347656,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-884.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2940.jpg,0.9478878378868103,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1030.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2941.jpg,0.9812612533569336,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1758.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2942.jpg,0.9902214407920837,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-862.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2943.jpg,0.9793707132339478,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1871.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2944.jpg,0.9622629284858704,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-734.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2945.jpg,0.9582529664039612,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2445.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2946.jpg,0.9923522472381592,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-859.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2947.jpg,0.9890494346618652,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-157.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2948.jpg,0.922919750213623,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1714.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2949.jpg,0.9708797931671143,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-887.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2950.jpg,0.9821422100067139,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2378.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2951.jpg,0.9755819439888,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2347.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2952.jpg,0.9993875026702881,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-804.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2953.jpg,0.9206768274307251,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-487.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2954.jpg,0.981423556804657,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-629.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2955.jpg,0.9896154999732971,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-438.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2956.jpg,0.9933632612228394,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1575.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2957.jpg,0.9521112442016602,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-920.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2958.jpg,0.9950808882713318,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1402.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2959.jpg,0.9334890842437744,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-266.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2960.jpg,0.9926689267158508,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1332.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2961.jpg,0.9602570533752441,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2256.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2962.jpg,0.9110125303268433,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1242.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2963.jpg,0.9947975873947144,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1360.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2964.jpg,0.974246084690094,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1355.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2965.jpg,0.9413647055625916,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1168.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2966.jpg,0.9855709075927734,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1997.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2967.jpg,0.9770514965057373,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2441.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2968.jpg,0.9919465780258179,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1283.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2969.jpg,0.985387921333313,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2461.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2970.jpg,0.9847249388694763,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-160.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2971.jpg,0.9820898175239563,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2221.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2972.jpg,0.9577762484550476,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2272.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2973.jpg,0.9649109840393066,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-640.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2974.jpg,0.9699877500534058,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-93.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2975.jpg,0.9860976934432983,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1898.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2976.jpg,0.9094139933586121,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-948.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2977.jpg,0.9815439581871033,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1835.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2978.jpg,0.8508986234664917,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-58.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2979.jpg,0.9869086742401123,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-869.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2980.jpg,0.857067883014679,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-47.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2981.jpg,0.9272825717926025,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1144.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2982.jpg,0.9816561937332153,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-632.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2983.jpg,0.92165207862854,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-40.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2984.jpg,0.9960924386978149,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-828.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2985.jpg,0.9960244297981262,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1939.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2986.jpg,0.9632153511047363,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1820.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2987.jpg,0.9633919596672058,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1087.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2988.jpg,0.9752101302146912,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-934.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2989.jpg,0.9868919849395752,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1978.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2990.jpg,0.9880581498146057,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1819.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2991.jpg,0.9951649308204651,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-419.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2992.jpg,0.923201322555542,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2189.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2993.jpg,0.9513843655586243,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-617.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2994.jpg,0.9920993447303772,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1065.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2995.jpg,0.9162196516990662,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1488.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2996.jpg,0.9922428131103516,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-156.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2997.jpg,0.9712889194488525,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2016.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2998.jpg,0.9960295557975769,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1378.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-2999.jpg,0.9188217520713806,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-811.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3000.jpg,0.9575800895690918,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-518.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3001.jpg,0.9966822266578674,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1188.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3002.jpg,0.9697132110595703,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1035.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3003.jpg,0.989632248878479,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2152.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3004.jpg,0.9688650369644165,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1754.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3005.jpg,0.9196715950965881,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-877.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3006.jpg,0.9930050373077393,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-178.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3007.jpg,0.9806208610534668,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-355.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3008.jpg,0.9577493667602539,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-34.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3009.jpg,0.9734926223754883,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2228.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3010.jpg,0.9856613874435425,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2284.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3011.jpg,0.9088357090950012,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1009.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3012.jpg,0.927568793296814,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1148.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3013.jpg,0.9854855537414551,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1497.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3014.jpg,0.9895922541618347,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-156.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3015.jpg,0.9880298972129822,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-33.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3016.jpg,0.893162727355957,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1163.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3017.jpg,0.9793347120285034,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-266.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3018.jpg,0.9003766775131226,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-248.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3019.jpg,0.8497201204299927,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-27.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3020.jpg,0.9543797373771667,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-29.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3021.jpg,0.9862204790115356,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-48.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3022.jpg,0.9893568754196167,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-729.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3023.jpg,0.9900317192077637,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1726.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3024.jpg,0.7841025590896606,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-423.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3025.jpg,0.9926226139068604,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-461.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3026.jpg,0.9414976835250854,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-8.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3027.jpg,0.9435175657272339,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1233.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3028.jpg,0.9161804914474487,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1385.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3029.jpg,0.9967446327209473,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2156.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3030.jpg,0.9912536144256592,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1830.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3031.jpg,0.9611802101135254,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-967.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3032.jpg,0.9931511878967285,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-736.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3033.jpg,0.9382677674293518,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-218.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3034.jpg,0.99151211977005,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-402.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3035.jpg,0.9316321611404419,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-389.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3036.jpg,0.9754199385643005,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-772.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3037.jpg,0.9829917550086975,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2471.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3038.jpg,0.9588057398796082,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-647.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3039.jpg,0.9805954694747925,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1241.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3040.jpg,0.9850022792816162,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1573.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3041.jpg,0.9903883337974548,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1638.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3042.jpg,0.8824093341827393,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-138.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3043.jpg,0.9848647713661194,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-543.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3044.jpg,0.9815441966056824,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-464.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3045.jpg,0.9477975368499756,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1180.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3046.jpg,0.9864246249198914,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1581.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3047.jpg,0.8506186604499817,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-255.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3048.jpg,0.9967008233070374,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1527.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3049.jpg,0.9804179668426514,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-210.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3050.jpg,0.9694656133651733,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1381.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3051.jpg,0.9810261726379395,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-928.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3052.jpg,0.9956299066543579,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-152.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3053.jpg,0.9786176681518555,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-730.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3054.jpg,0.9881669878959656,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-567.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3055.jpg,0.9913904666900635,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1386.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3056.jpg,0.9834664463996887,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1129.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3057.jpg,0.9659361839294434,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-439.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3058.jpg,0.9927474856376648,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1940.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3059.jpg,0.9678686857223511,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1740.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3060.jpg,0.9855642318725586,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-30.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3061.jpg,0.9552091956138611,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-164.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3062.jpg,0.869229257106781,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1278.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3063.jpg,0.9857268333435059,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-302.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3064.jpg,0.9927562475204468,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2167.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3065.jpg,0.986323356628418,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1690.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3066.jpg,0.6787360906600952,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-137.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3067.jpg,0.9923656582832336,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2091.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3068.jpg,0.8357937932014465,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1722.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3069.jpg,0.9690442085266113,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2360.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3070.jpg,0.9050724506378174,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-471.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3071.jpg,0.9506579041481018,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1291.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3072.jpg,0.980790376663208,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1335.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3073.jpg,0.9368391633033752,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-275.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3074.jpg,0.8671768307685852,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-296.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3075.jpg,0.9937601089477539,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-682.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3076.jpg,0.9855832457542419,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2191.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3077.jpg,0.9637708067893982,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1294.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3078.jpg,0.9891167283058167,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-507.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3079.jpg,0.9668952226638794,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-768.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3080.jpg,0.9612655639648438,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1470.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3081.jpg,0.9766358137130737,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1749.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3082.jpg,0.9884386658668518,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2004.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3083.jpg,0.9836127161979675,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-341.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3084.jpg,0.9825319647789001,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3085.jpg,0.6415931582450867,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-92.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3086.jpg,0.910729706287384,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1770.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3087.jpg,0.9493585824966431,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2268.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3088.jpg,0.9923709034919739,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-561.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3089.jpg,0.9692937135696411,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1133.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3090.jpg,0.9858414530754089,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1713.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3091.jpg,0.8197845220565796,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-376.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3092.jpg,0.9834792613983154,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1039.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3093.jpg,0.9886528849601746,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-654.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3094.jpg,0.9699398279190063,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-776.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3095.jpg,0.9828300476074219,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-867.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3096.jpg,0.9410074353218079,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-447.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3097.jpg,0.8668360710144043,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-955.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3098.jpg,0.9890092015266418,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-646.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3099.jpg,0.9777954816818237,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-289.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3100.jpg,0.9974205493927002,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1953.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3101.jpg,0.945905327796936,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-990.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3102.jpg,0.9764190912246704,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1094.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3103.jpg,0.9474072456359863,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-909.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3104.jpg,0.9854052066802979,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-806.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3105.jpg,0.9906079173088074,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-524.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3106.jpg,0.993844747543335,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-472.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3107.jpg,0.960391104221344,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1016.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3108.jpg,0.8870177268981934,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1627.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3109.jpg,0.9839907884597778,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-175.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3110.jpg,0.9654803276062012,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1060.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3111.jpg,0.9831935167312622,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1380.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3112.jpg,0.8917919397354126,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-885.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3113.jpg,0.9821516275405884,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-41.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3114.jpg,0.9927458763122559,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-585.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3115.jpg,0.9615704417228699,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1220.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3116.jpg,0.9068942070007324,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1136.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3117.jpg,0.9811803102493286,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1000.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3118.jpg,0.9851992130279541,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1561.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3119.jpg,0.8841516971588135,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1214.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3120.jpg,0.9841962456703186,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2495.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3121.jpg,0.9672878384590149,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1333.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3122.jpg,0.9930216670036316,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1351.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3123.jpg,0.9924083948135376,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1940.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3124.jpg,0.9773055911064148,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-300.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3125.jpg,0.9695882201194763,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1379.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3126.jpg,0.961420476436615,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1496.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3127.jpg,0.981358528137207,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-325.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3128.jpg,0.9324150085449219,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-397.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3129.jpg,0.9857021570205688,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1247.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3130.jpg,0.9769020676612854,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-661.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3131.jpg,0.985601544380188,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-726.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3132.jpg,0.97271728515625,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-484.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3133.jpg,0.9443223476409912,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1753.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3134.jpg,0.9768425226211548,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1165.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3135.jpg,0.9881482124328613,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-513.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3136.jpg,0.9875533580780029,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1652.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3137.jpg,0.9943175315856934,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-731.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3138.jpg,0.96129310131073,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1160.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3139.jpg,0.9884511828422546,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-946.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3140.jpg,0.9859720468521118,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1162.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3141.jpg,0.9765845537185669,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1000.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3142.jpg,0.9880967736244202,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-571.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3143.jpg,0.9683434367179871,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-234.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3144.jpg,0.9413630962371826,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2002.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3145.jpg,0.9803778529167175,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2144.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3146.jpg,0.9386603832244873,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-733.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3147.jpg,0.878246545791626,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1996.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3148.jpg,0.9744898080825806,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2110.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3149.jpg,0.9160315990447998,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-234.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3150.jpg,0.9906127452850342,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1272.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3151.jpg,0.9350334405899048,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-552.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3152.jpg,0.8211092948913574,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1325.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3153.jpg,0.9736645817756653,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-507.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3154.jpg,0.9786972999572754,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2058.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3155.jpg,0.9872280359268188,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1743.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3156.jpg,0.9866092801094055,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-953.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3157.jpg,0.9387819766998291,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1100.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3158.jpg,0.9773666262626648,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-494.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3159.jpg,0.9414449334144592,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-395.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3160.jpg,0.9929350018501282,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-716.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3161.jpg,0.9508236050605774,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-390.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3162.jpg,0.9799755215644836,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-251.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3163.jpg,0.9751754403114319,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-37.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3164.jpg,0.9887427091598511,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-608.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3165.jpg,0.9962252378463745,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-720.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3166.jpg,0.9912612438201904,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1676.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3167.jpg,0.982075035572052,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2278.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3168.jpg,0.9956508874893188,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2373.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3169.jpg,0.9700013399124146,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1160.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3170.jpg,0.9888152480125427,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1128.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3171.jpg,0.7817356586456299,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2447.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3172.jpg,0.9909019470214844,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-774.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3173.jpg,0.9226378202438354,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1967.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3174.jpg,0.9795590043067932,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-507.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3175.jpg,0.9032217264175415,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1703.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3176.jpg,0.9134039282798767,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-707.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3177.jpg,0.9826944470405579,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-26.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3178.jpg,0.9802392721176147,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2304.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3179.jpg,0.9971775412559509,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1878.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3180.jpg,0.9643697142601013,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-136.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3181.jpg,0.9713531136512756,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-491.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3182.jpg,0.9874150156974792,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-699.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3183.jpg,0.9911738634109497,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-717.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3184.jpg,0.9638997316360474,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1252.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3185.jpg,0.9893842339515686,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-693.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3186.jpg,0.9933725595474243,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1157.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3187.jpg,0.9584313631057739,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-684.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3188.jpg,0.9513701796531677,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-320.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3189.jpg,0.895469069480896,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1102.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3190.jpg,0.9649621248245239,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1189.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3191.jpg,0.984940230846405,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1314.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3192.jpg,0.9932184815406799,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-550.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3193.jpg,0.9487981796264648,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1412.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3194.jpg,0.9950668811798096,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1711.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3195.jpg,0.9815495014190674,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1449.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3196.jpg,0.9976733326911926,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1068.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3197.jpg,0.9884841442108154,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-971.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3198.jpg,0.9344474077224731,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-709.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3199.jpg,0.9921795725822449,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-789.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3200.jpg,0.9258031249046326,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-466.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3201.jpg,0.9663428664207458,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1511.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3202.jpg,0.9815493822097778,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-300.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3203.jpg,0.8598343729972839,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1386.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3204.jpg,0.9930049180984497,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-421.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3205.jpg,0.9802270531654358,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1737.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3206.jpg,0.9864900708198547,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-279.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3207.jpg,0.9332147836685181,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1248.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3208.jpg,0.9948376417160034,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-63.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3209.jpg,0.9935253858566284,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1016.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3210.jpg,0.9867411851882935,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-353.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3211.jpg,0.9968504905700684,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1265.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3212.jpg,0.8902868032455444,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1470.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3213.jpg,0.9883766770362854,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-164.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3214.jpg,0.9831818342208862,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1169.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3215.jpg,0.9612160921096802,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-563.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3216.jpg,0.9773097038269043,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-238.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3217.jpg,0.9755789637565613,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-859.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3218.jpg,0.9887528419494629,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-720.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3219.jpg,0.9850501418113708,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-210.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3220.jpg,0.9531981348991394,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-966.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3221.jpg,0.9913173913955688,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2145.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3222.jpg,0.9927152395248413,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1037.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3223.jpg,0.966396689414978,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1486.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3224.jpg,0.8637165427207947,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-106.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3225.jpg,0.9839804768562317,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-480.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3226.jpg,0.9953527450561523,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1469.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3227.jpg,0.9898030757904053,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1121.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3228.jpg,0.9679950475692749,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-554.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3229.jpg,0.946698784828186,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-147.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3230.jpg,0.9708408117294312,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-788.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3231.jpg,0.749510645866394,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-27.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3232.jpg,0.9706711769104004,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2230.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3233.jpg,0.9252185225486755,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-212.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3234.jpg,0.9826512932777405,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1007.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3235.jpg,0.9587222933769226,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-17.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3236.jpg,0.9817666411399841,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-4.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3237.jpg,0.9905098676681519,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1469.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3238.jpg,0.863933801651001,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2182.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3239.jpg,0.953639805316925,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-422.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3240.jpg,0.9959511160850525,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1298.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3241.jpg,0.9540890455245972,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-876.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3242.jpg,0.9963376522064209,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1965.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3243.jpg,0.9546113014221191,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-388.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3244.jpg,0.9244176149368286,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-395.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3245.jpg,0.9438092112541199,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-251.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3246.jpg,0.950330376625061,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1426.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3247.jpg,0.9760594367980957,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-26.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3248.jpg,0.8790154457092285,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2142.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3249.jpg,0.8942598104476929,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2253.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3250.jpg,0.9892542362213135,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-90.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3251.jpg,0.8329634070396423,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-770.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3252.jpg,0.9694474935531616,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-129.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3253.jpg,0.9920575022697449,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1169.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3254.jpg,0.9694111347198486,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1211.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3255.jpg,0.9864441752433777,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1162.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3256.jpg,0.994662880897522,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-513.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3257.jpg,0.973684549331665,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1866.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3258.jpg,0.993631899356842,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-740.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3259.jpg,0.9698607921600342,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2120.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3260.jpg,0.9798555970191956,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-61.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3261.jpg,0.9305127859115601,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1011.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3262.jpg,0.9765718579292297,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-889.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3263.jpg,0.9967612624168396,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-124.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3264.jpg,0.9678636789321899,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-859.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3265.jpg,0.9696950912475586,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1451.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3266.jpg,0.9944280385971069,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-473.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3267.jpg,0.9885937571525574,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-397.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3268.jpg,0.9943685531616211,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-421.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3269.jpg,0.9490344524383545,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-712.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/NRG/EyePACS-TRAIN-NRG-3270.jpg,0.950987696647644,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-267.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2886.jpg,0.9968599081039429,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1123.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2887.jpg,0.9864345192909241,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-207.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2888.jpg,0.937013566493988,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1895.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2889.jpg,0.9996381998062134,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-368.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2890.jpg,0.9782472848892212,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-288.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2891.jpg,0.9873993396759033,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1231.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2892.jpg,0.9434974193572998,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-275.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2893.jpg,0.9999674558639526,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-21.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2894.jpg,0.9351428747177124,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-4.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2895.jpg,0.9972207546234131,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-314.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2896.jpg,0.8992019891738892,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-99.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2897.jpg,0.998786449432373,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-185.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2898.jpg,0.8733785152435303,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-113.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2899.jpg,0.80331951379776,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-258.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2900.jpg,0.9799618721008301,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-760.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2901.jpg,0.9998561143875122,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1145.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2902.jpg,0.9999040961265564,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1023.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2903.jpg,0.6495050191879272,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1405.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2904.jpg,0.9281348586082458,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1449.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2905.jpg,0.9854869246482849,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1727.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2906.jpg,0.9890841245651245,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1157.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2907.jpg,0.9999192953109741,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-519.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2908.jpg,0.9898967146873474,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-786.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2909.jpg,0.999751627445221,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-575.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2910.jpg,0.755249559879303,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-130.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2911.jpg,0.982200026512146,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1156.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2912.jpg,0.9914624691009521,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1123.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2913.jpg,0.9432549476623535,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1347.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2914.jpg,0.9377899765968323,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1126.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2915.jpg,0.9315637946128845,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1398.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2916.jpg,0.9808920621871948,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2354.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2917.jpg,0.8955116271972656,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-180.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2918.jpg,0.999294638633728,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1071.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2919.jpg,0.9992733001708984,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1378.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2920.jpg,0.9998358488082886,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1158.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2921.jpg,0.9965865612030029,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1068.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2922.jpg,0.9996557235717773,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-607.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2923.jpg,0.7938910126686096,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1802.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2924.jpg,0.9911091327667236,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-149.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2925.jpg,0.999083936214447,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-950.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2926.jpg,0.7754806280136108,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-914.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2927.jpg,0.999114453792572,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1276.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2928.jpg,0.9978893399238586,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-925.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2929.jpg,0.9984801411628723,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-918.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2930.jpg,0.999845027923584,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-482.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2931.jpg,0.9382294416427612,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-220.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2932.jpg,0.9654566049575806,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2179.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2933.jpg,0.975013256072998,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1239.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2934.jpg,0.9999099969863892,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1007.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2935.jpg,0.9997705221176147,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1416.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2936.jpg,0.9999908208847046,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1152.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2937.jpg,0.999666690826416,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1221.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2938.jpg,0.999864935874939,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1179.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2939.jpg,0.9998902678489685,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1413.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2940.jpg,0.9940690398216248,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-472.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2941.jpg,0.9446640014648438,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2026.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2942.jpg,0.9699220657348633,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2448.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2943.jpg,0.9998955130577087,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1477.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2944.jpg,0.9991874694824219,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-579.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2945.jpg,0.999735951423645,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1273.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2946.jpg,0.9867470264434814,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1531.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2947.jpg,0.9999140501022339,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1335.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2948.jpg,0.9802482724189758,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-272.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2949.jpg,0.9992902874946594,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1450.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2950.jpg,0.9999690055847168,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1068.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2951.jpg,0.80530846118927,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-317.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2952.jpg,0.9050202369689941,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-544.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2953.jpg,0.9888892769813538,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1734.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2954.jpg,0.9544053077697754,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2172.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2955.jpg,0.9708515405654907,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1285.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2956.jpg,0.978316605091095,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1882.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2957.jpg,0.999693751335144,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-841.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2958.jpg,0.9999743103981018,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1016.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2959.jpg,0.9998928308486938,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-214.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2960.jpg,0.9995508193969727,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-143.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2961.jpg,0.9992808699607849,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1040.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2962.jpg,0.9998928308486938,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-225.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2963.jpg,0.987773060798645,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1106.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2964.jpg,0.9997642040252686,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1235.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2965.jpg,0.9127264022827148,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-542.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2966.jpg,0.9999849796295166,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1494.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2967.jpg,0.9997566938400269,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1072.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2968.jpg,0.8191295266151428,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2176.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2969.jpg,0.9985589981079102,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-200.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2970.jpg,0.9993740320205688,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1105.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2971.jpg,0.9999582171440125,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1106.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2972.jpg,0.9507739543914795,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1781.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2973.jpg,0.9999188780784607,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1250.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2974.jpg,0.9995753169059753,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-87.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2975.jpg,0.9999202489852905,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-621.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2976.jpg,0.9954400658607483,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1534.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2977.jpg,0.9999173879623413,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-389.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2978.jpg,0.9509758949279785,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2070.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2979.jpg,0.9995472431182861,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-201.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2980.jpg,0.999721109867096,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1041.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2981.jpg,0.9999030232429504,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1150.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2982.jpg,0.9678142070770264,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-215.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2983.jpg,0.9997649192810059,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-19.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2984.jpg,0.9820974469184875,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1920.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2985.jpg,0.9996675848960876,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-766.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2986.jpg,0.88890540599823,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1493.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2987.jpg,0.9447407126426697,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1473.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2988.jpg,0.9211199283599854,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-383.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2989.jpg,0.9262471199035645,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-880.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2990.jpg,0.9999415874481201,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1300.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2991.jpg,0.9686177968978882,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2139.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2992.jpg,0.9789884090423584,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1396.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2993.jpg,0.9427959322929382,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-368.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2994.jpg,0.999824583530426,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-178.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2995.jpg,0.9998572468757629,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-163.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2996.jpg,0.98766028881073,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1359.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2997.jpg,0.9847380518913269,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-469.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2998.jpg,0.9685858488082886,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-861.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-2999.jpg,0.9998091459274292,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1371.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3000.jpg,0.9994502067565918,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-713.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3001.jpg,0.9977784752845764,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-418.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3002.jpg,0.9957162737846375,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1213.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3003.jpg,0.9998602271080017,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-8.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3004.jpg,0.8954380750656128,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2130.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3005.jpg,0.9806188344955444,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-588.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3006.jpg,0.9996668696403503,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-916.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3007.jpg,0.999809205532074,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1419.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3008.jpg,0.9992581605911255,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-477.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3009.jpg,0.9999727010726929,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-630.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3010.jpg,0.9800567030906677,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2278.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3011.jpg,0.9996811151504517,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-230.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3012.jpg,0.9917751550674438,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1279.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3013.jpg,0.9989441633224487,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-523.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3014.jpg,0.9635377526283264,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-647.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3015.jpg,0.9270059466362,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1842.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3016.jpg,0.9559490084648132,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1518.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3017.jpg,0.9997619390487671,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1244.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3018.jpg,0.9998880624771118,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-175.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3019.jpg,0.6739634275436401,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-838.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3020.jpg,0.9996827244758606,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-973.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3021.jpg,0.990291178226471,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1876.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3022.jpg,0.9249542355537415,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-417.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3023.jpg,0.9137400388717651,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-190.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3024.jpg,0.9769313931465149,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2017.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3025.jpg,0.9878796339035034,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1221.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3026.jpg,0.974784791469574,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2176.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3027.jpg,0.9914089441299438,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-939.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3028.jpg,0.9694280624389648,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1300.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3029.jpg,0.9997807145118713,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-228.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3030.jpg,0.9733449220657349,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-701.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3031.jpg,0.9996569752693176,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-893.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3032.jpg,0.9360840916633606,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1090.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3033.jpg,0.9998677968978882,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1013.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3034.jpg,0.9997739791870117,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-606.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3035.jpg,0.9131246209144592,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1368.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3036.jpg,0.8986964821815491,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-79.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3037.jpg,0.9487335681915283,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-588.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3038.jpg,0.9614970684051514,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1413.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3039.jpg,0.9997978210449219,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-851.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3040.jpg,0.9999042749404907,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1199.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3041.jpg,0.9240732192993164,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1877.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3042.jpg,0.999618649482727,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-425.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3043.jpg,0.9861174821853638,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2121.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3044.jpg,0.9078511595726013,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1339.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3045.jpg,0.9992960691452026,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-900.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3046.jpg,0.9999221563339233,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-248.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3047.jpg,0.9487979412078857,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-174.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3048.jpg,0.9405930042266846,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1463.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3049.jpg,0.99986732006073,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-765.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3050.jpg,0.9999535083770752,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-71.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3051.jpg,0.9805052280426025,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1760.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3052.jpg,0.9830320477485657,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1563.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3053.jpg,0.9993245601654053,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-315.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3054.jpg,0.999564528465271,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1186.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3055.jpg,0.9983583688735962,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1292.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3056.jpg,0.9997581243515015,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-376.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3057.jpg,0.9997113943099976,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1195.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3058.jpg,0.8888863325119019,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2045.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3059.jpg,0.9769926071166992,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-234.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3060.jpg,0.993655800819397,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-89.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3061.jpg,0.9418284296989441,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-986.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3062.jpg,0.9995762705802917,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-737.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3063.jpg,0.9998246431350708,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-750.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3064.jpg,0.9515124559402466,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-268.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3065.jpg,0.9915668368339539,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2310.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3066.jpg,0.9997039437294006,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-705.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3067.jpg,0.8952795267105103,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2208.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3068.jpg,0.837669312953949,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1424.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3069.jpg,0.9861882925033569,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-231.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3070.jpg,0.9787135720252991,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-343.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3071.jpg,0.9585666060447693,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1067.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3072.jpg,0.9998055100440979,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-70.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3073.jpg,0.9999760985374451,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-879.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3074.jpg,0.9898454546928406,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-86.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3075.jpg,0.8973463773727417,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2458.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3076.jpg,0.9767062067985535,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1754.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3077.jpg,0.9998599290847778,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-923.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3078.jpg,0.9779072999954224,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1531.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3079.jpg,0.9029996991157532,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1288.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3080.jpg,0.9998512268066406,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-726.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3081.jpg,0.9530775547027588,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1230.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3082.jpg,0.9988195300102234,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-250.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3083.jpg,0.9946095943450928,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-685.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3084.jpg,0.9999629855155945,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-714.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3085.jpg,0.9677823185920715,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-108.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3086.jpg,0.9834709167480469,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-287.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3087.jpg,0.9999450445175171,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-23.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3088.jpg,0.9944628477096558,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-901.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3089.jpg,0.9433599710464478,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-913.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3090.jpg,0.9919207096099854,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1332.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3091.jpg,0.997900128364563,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-986.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3092.jpg,0.9199367761611938,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-905.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3093.jpg,0.9997186064720154,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1170.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3094.jpg,0.9992376565933228,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-528.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3095.jpg,0.999916136264801,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-594.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3096.jpg,0.8981044292449951,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2371.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3097.jpg,0.9683725833892822,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1184.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3098.jpg,0.9997957944869995,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-921.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3099.jpg,0.891818106174469,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-92.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3100.jpg,0.9738878011703491,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-219.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3101.jpg,0.9999437928199768,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-582.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3102.jpg,0.9821525812149048,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1832.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3103.jpg,0.9997378587722778,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-778.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3104.jpg,0.9846447110176086,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-106.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3105.jpg,0.9773798584938049,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-957.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3106.jpg,0.9997650980949402,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-802.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3107.jpg,0.9959391951560974,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1003.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3108.jpg,0.9658281803131104,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-437.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3109.jpg,0.9997620582580566,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-532.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3110.jpg,0.9998226165771484,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-966.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3111.jpg,0.999646782875061,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1129.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3112.jpg,0.911599338054657,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1703.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3113.jpg,0.9389517307281494,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-283.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3114.jpg,0.8428587913513184,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-803.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3115.jpg,0.950395941734314,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1493.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3116.jpg,0.8372128009796143,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-440.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3117.jpg,0.9999676942825317,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-493.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3118.jpg,0.9983351826667786,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-985.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3119.jpg,0.9999002814292908,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1239.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3120.jpg,0.9902982711791992,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1236.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3121.jpg,0.9996191263198853,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1287.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3122.jpg,0.9873714447021484,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1916.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3123.jpg,0.9413132667541504,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-615.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3124.jpg,0.9789206981658936,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1383.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3125.jpg,0.9996165037155151,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-124.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3126.jpg,0.9852012395858765,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1458.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3127.jpg,0.9930259585380554,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1349.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3128.jpg,0.9926881194114685,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1309.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3129.jpg,0.8651778697967529,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-75.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3130.jpg,0.9998811483383179,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-11.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3131.jpg,0.9751378297805786,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-215.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3132.jpg,0.9988964796066284,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-751.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3133.jpg,0.9062749743461609,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1090.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3134.jpg,0.9990435242652893,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-675.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3135.jpg,0.9851303696632385,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1047.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3136.jpg,0.9837698936462402,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-96.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3137.jpg,0.9998850226402283,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-118.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3138.jpg,0.9998058676719666,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1282.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3139.jpg,0.9989797472953796,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1211.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3140.jpg,0.9998416900634766,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-5.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3141.jpg,0.8490954637527466,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-705.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3142.jpg,0.9960828423500061,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-55.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3143.jpg,0.9940515160560608,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1368.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3144.jpg,0.9998356103897095,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-880.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3145.jpg,0.9997602701187134,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-313.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3146.jpg,0.9648092985153198,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2106.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3147.jpg,0.6235052347183228,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1163.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3148.jpg,0.9722270369529724,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-360.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3149.jpg,0.9991540312767029,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-520.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3150.jpg,0.9495970010757446,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-768.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3151.jpg,0.9998825788497925,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1427.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3152.jpg,0.9095543622970581,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1391.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3153.jpg,0.8740626573562622,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2323.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3154.jpg,0.9829298853874207,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1814.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3155.jpg,0.9483708143234253,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-82.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3156.jpg,0.9645952582359314,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-965.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3157.jpg,0.9995025396347046,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1130.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3158.jpg,0.9999077916145325,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-319.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3159.jpg,0.7479293346405029,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-641.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3160.jpg,0.9571840167045593,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1315.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3161.jpg,0.8998731374740601,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2150.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3162.jpg,0.999085545539856,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1181.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3163.jpg,0.977799117565155,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1437.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3164.jpg,0.9993062019348145,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-317.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3165.jpg,0.9999467134475708,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-964.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3166.jpg,0.98272705078125,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1038.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3167.jpg,0.9848710298538208,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-726.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3168.jpg,0.8598932027816772,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-369.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3169.jpg,0.9994490146636963,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-394.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3170.jpg,0.9728485345840454,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-54.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3171.jpg,0.9731570482254028,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2285.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3172.jpg,0.9491115212440491,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-930.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3173.jpg,0.9999892711639404,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-236.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3174.jpg,0.9999499320983887,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-365.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3175.jpg,0.9264533519744873,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-925.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3176.jpg,0.9071742296218872,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-285.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3177.jpg,0.9973131418228149,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-758.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3178.jpg,0.9669420719146729,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2068.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3179.jpg,0.9999804496765137,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1471.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3180.jpg,0.9162144660949707,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-607.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3181.jpg,0.960547924041748,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-915.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3182.jpg,0.9993350505828857,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-562.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3183.jpg,0.9672867059707642,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1611.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3184.jpg,0.996719241142273,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1471.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3185.jpg,0.9996130466461182,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-26.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3186.jpg,0.9998040199279785,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-529.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3187.jpg,0.9997389912605286,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-856.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3188.jpg,0.9999368190765381,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1127.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3189.jpg,0.7043808698654175,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-374.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3190.jpg,0.9994674324989319,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-749.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3191.jpg,0.9999693036079407,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-706.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3192.jpg,0.9548119306564331,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-649.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3193.jpg,0.9999063611030579,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1193.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3194.jpg,0.9530479907989502,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1067.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3195.jpg,0.9945738315582275,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2297.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3196.jpg,0.8771589398384094,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2381.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3197.jpg,0.9981565475463867,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-430.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3198.jpg,0.9726748466491699,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-264.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3199.jpg,0.9845589399337769,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2279.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3200.jpg,0.9287899732589722,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-695.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3201.jpg,0.9837341904640198,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-87.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3202.jpg,0.9996910095214844,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1444.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3203.jpg,0.9998907446861267,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-848.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3204.jpg,0.9998044967651367,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-816.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3205.jpg,0.892280101776123,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-133.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3206.jpg,0.832929790019989,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1095.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3207.jpg,0.9992308616638184,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-744.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3208.jpg,0.9996943473815918,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-491.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3209.jpg,0.900068998336792,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2081.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3210.jpg,0.9793392419815063,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-805.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3211.jpg,0.9529709815979004,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-18.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3212.jpg,0.9332606196403503,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2122.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3213.jpg,0.9999634027481079,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-641.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3214.jpg,0.9987058639526367,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-659.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3215.jpg,0.9573460817337036,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-915.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3216.jpg,0.9630951881408691,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1161.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3217.jpg,0.9438425302505493,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-528.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3218.jpg,0.9510924220085144,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-746.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3219.jpg,0.9994255304336548,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1265.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3220.jpg,0.9999181032180786,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-35.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3221.jpg,0.9739599823951721,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-298.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3222.jpg,0.9660124778747559,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2335.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3223.jpg,0.9627450704574585,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1170.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3224.jpg,0.9868427515029907,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-626.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3225.jpg,0.9841293692588806,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1347.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3226.jpg,0.9999063014984131,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-774.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3227.jpg,0.9999706745147705,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1407.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3228.jpg,0.9806891679763794,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-390.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3229.jpg,0.9999372363090515,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-281.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3230.jpg,0.9714974164962769,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-736.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3231.jpg,0.9999120235443115,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-975.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3232.jpg,0.943673849105835,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-439.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3233.jpg,0.9995299577713013,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-25.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3234.jpg,0.9999436736106873,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-36.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3235.jpg,0.9997240304946899,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-601.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3236.jpg,0.9899933934211731,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-879.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3237.jpg,0.9186180830001831,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-196.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3238.jpg,0.9993393421173096,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-597.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3239.jpg,0.997299313545227,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-12.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3240.jpg,0.845167338848114,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-471.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3241.jpg,0.9806497097015381,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-601.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3242.jpg,0.9998250007629395,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1377.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3243.jpg,0.9632118940353394,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1401.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3244.jpg,0.9994765520095825,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1307.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3245.jpg,0.9843679070472717,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-13.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3246.jpg,0.9715284705162048,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-549.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3247.jpg,0.9998884201049805,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-58.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3248.jpg,0.9997273683547974,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-190.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3249.jpg,0.9513406753540039,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-517.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3250.jpg,0.6308183073997498,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2479.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3251.jpg,0.970090389251709,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-64.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3252.jpg,0.9948151707649231,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-387.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3253.jpg,0.9995750188827515,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-370.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3254.jpg,0.9999154806137085,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1032.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3255.jpg,0.9990555644035339,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-99.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3256.jpg,0.9999508261680603,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-698.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3257.jpg,0.9996585249900818,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1485.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3258.jpg,0.9205276370048523,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-6.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3259.jpg,0.8572351932525635,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-508.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3260.jpg,0.9773857593536377,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1032.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3261.jpg,0.9997109174728394,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-373.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3262.jpg,0.9476717710494995,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-960.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3263.jpg,0.8876087665557861,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-337.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3264.jpg,0.9629154801368713,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-499.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3265.jpg,0.8830269575119019,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-53.jpg,False
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3266.jpg,0.9833844900131226,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-595.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3267.jpg,0.990230143070221,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-905.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3268.jpg,0.9917090535163879,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2188.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3269.jpg,0.9999634623527527,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-882.jpg,True
+AIROGS-light-v2 test,eyepac-light-v2-512-jpg/test/RG/EyePACS-TRAIN-RG-3270.jpg,0.9991082549095154,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-788.jpg,True
+PAPILA,FundusImages/RET004OD.jpg,0.9488811492919922,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1144.jpg,False
+PAPILA,FundusImages/RET005OD.jpg,0.9472517967224121,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,False
+PAPILA,FundusImages/RET010OD.jpg,0.9633457064628601,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-209.jpg,True
+PAPILA,FundusImages/RET013OD.jpg,0.9655181765556335,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2341.jpg,True
+PAPILA,FundusImages/RET014OD.jpg,0.9460793137550354,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET015OD.jpg,0.946312665939331,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,False
+PAPILA,FundusImages/RET016OD.jpg,0.9309582114219666,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1151.jpg,False
+PAPILA,FundusImages/RET019OD.jpg,0.9403799772262573,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-128.jpg,False
+PAPILA,FundusImages/RET020OD.jpg,0.9443722367286682,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET021OD.jpg,0.9557350277900696,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET023OD.jpg,0.9329949021339417,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1694.jpg,False
+PAPILA,FundusImages/RET025OD.jpg,0.9568698406219482,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET026OD.jpg,0.9535449743270874,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET027OD.jpg,0.9634964466094971,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2378.jpg,True
+PAPILA,FundusImages/RET028OD.jpg,0.9403865337371826,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET029OD.jpg,0.9385339617729187,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET030OD.jpg,0.9444599151611328,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1144.jpg,False
+PAPILA,FundusImages/RET031OD.jpg,0.9363127946853638,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2202.jpg,False
+PAPILA,FundusImages/RET032OD.jpg,0.9364862442016602,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET033OD.jpg,0.968887448310852,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-902.jpg,True
+PAPILA,FundusImages/RET034OD.jpg,0.9493366479873657,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET035OD.jpg,0.9372863173484802,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET036OD.jpg,0.9430958032608032,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET037OD.jpg,0.9468101263046265,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET038OD.jpg,0.9321871995925903,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET039OD.jpg,0.9625900983810425,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-902.jpg,True
+PAPILA,FundusImages/RET042OD.jpg,0.9413589835166931,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET044OD.jpg,0.944095253944397,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET045OD.jpg,0.9535028338432312,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET047OD.jpg,0.9330042004585266,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET048OD.jpg,0.9600335359573364,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-996.jpg,True
+PAPILA,FundusImages/RET050OD.jpg,0.9607991576194763,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET051OD.jpg,0.9269419312477112,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-808.jpg,False
+PAPILA,FundusImages/RET055OD.jpg,0.9581484198570251,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET056OD.jpg,0.9408278465270996,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET057OD.jpg,0.9539477825164795,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET062OD.jpg,0.9562075138092041,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET064OD.jpg,0.9458020329475403,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET065OD.jpg,0.9325644969940186,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET068OD.jpg,0.9418659210205078,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET069OD.jpg,0.9496529698371887,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET074OD.jpg,0.9387561082839966,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1005.jpg,False
+PAPILA,FundusImages/RET077OD.jpg,0.9402063488960266,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET081OD.jpg,0.9506064057350159,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET084OD.jpg,0.9433383941650391,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET087OD.jpg,0.9321514368057251,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET088OD.jpg,0.9352014660835266,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET090OD.jpg,0.943134069442749,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-128.jpg,False
+PAPILA,FundusImages/RET096OD.jpg,0.9577223062515259,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET098OD.jpg,0.9279583692550659,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET105OD.jpg,0.9448469877243042,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-128.jpg,False
+PAPILA,FundusImages/RET107OD.jpg,0.949236273765564,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET108OD.jpg,0.9417689442634583,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-128.jpg,False
+PAPILA,FundusImages/RET116OD.jpg,0.9472754001617432,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET119OD.jpg,0.9227948188781738,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET123OD.jpg,0.9187710285186768,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1151.jpg,False
+PAPILA,FundusImages/RET124OD.jpg,0.9679932594299316,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-902.jpg,True
+PAPILA,FundusImages/RET125OD.jpg,0.958499550819397,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1151.jpg,True
+PAPILA,FundusImages/RET126OD.jpg,0.9634003639221191,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET127OD.jpg,0.958545982837677,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2378.jpg,True
+PAPILA,FundusImages/RET128OD.jpg,0.890817403793335,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET129OD.jpg,0.9539779424667358,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET130OD.jpg,0.9604779481887817,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET131OD.jpg,0.8989220261573792,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET132OD.jpg,0.9603763222694397,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-346.jpg,True
+PAPILA,FundusImages/RET133OD.jpg,0.9371031522750854,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET134OD.jpg,0.9524719715118408,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-118.jpg,True
+PAPILA,FundusImages/RET135OD.jpg,0.9617599844932556,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET136OD.jpg,0.9579480290412903,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET137OD.jpg,0.9701913595199585,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-93.jpg,True
+PAPILA,FundusImages/RET138OD.jpg,0.9560120701789856,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET139OD.jpg,0.9348222017288208,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET140OD.jpg,0.9383153915405273,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-470.jpg,False
+PAPILA,FundusImages/RET141OD.jpg,0.9469495415687561,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-902.jpg,False
+PAPILA,FundusImages/RET142OD.jpg,0.9376497864723206,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-652.jpg,False
+PAPILA,FundusImages/RET143OD.jpg,0.959011435508728,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-652.jpg,True
+PAPILA,FundusImages/RET144OD.jpg,0.9452686905860901,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1151.jpg,False
+PAPILA,FundusImages/RET146OD.jpg,0.9249732494354248,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET147OD.jpg,0.9376877546310425,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET149OD.jpg,0.9504881501197815,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-652.jpg,True
+PAPILA,FundusImages/RET150OD.jpg,0.9195131063461304,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1005.jpg,False
+PAPILA,FundusImages/RET151OD.jpg,0.9410089254379272,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET152OD.jpg,0.9579060077667236,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET153OD.jpg,0.9509915113449097,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET154OD.jpg,0.9422564506530762,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET155OD.jpg,0.9511168599128723,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET156OD.jpg,0.9443933367729187,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1144.jpg,False
+PAPILA,FundusImages/RET157OD.jpg,0.9193536639213562,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET158OD.jpg,0.9554184675216675,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET159OD.jpg,0.946692705154419,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET160OD.jpg,0.9346774816513062,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET162OD.jpg,0.935906171798706,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET163OD.jpg,0.9579522609710693,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET164OD.jpg,0.9441412687301636,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET165OD.jpg,0.9372328519821167,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1005.jpg,False
+PAPILA,FundusImages/RET166OD.jpg,0.9417493939399719,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1005.jpg,False
+PAPILA,FundusImages/RET168OD.jpg,0.9212578535079956,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET169OD.jpg,0.9378972053527832,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET170OD.jpg,0.9335771799087524,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET171OD.jpg,0.9461362361907959,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET172OD.jpg,0.9453864097595215,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET174OD.jpg,0.9323718547821045,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,False
+PAPILA,FundusImages/RET175OD.jpg,0.9473164081573486,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1151.jpg,False
+PAPILA,FundusImages/RET176OD.jpg,0.952440083026886,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET177OD.jpg,0.9556533098220825,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-652.jpg,True
+PAPILA,FundusImages/RET178OD.jpg,0.9560733437538147,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET179OD.jpg,0.9539355039596558,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET181OD.jpg,0.9510432481765747,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET182OD.jpg,0.9546813368797302,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET183OD.jpg,0.9567419290542603,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET184OD.jpg,0.9511144161224365,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET186OD.jpg,0.9490857124328613,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-128.jpg,False
+PAPILA,FundusImages/RET187OD.jpg,0.9381369948387146,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET188OD.jpg,0.9506055116653442,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,True
+PAPILA,FundusImages/RET189OD.jpg,0.9508265256881714,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2230.jpg,True
+PAPILA,FundusImages/RET190OD.jpg,0.9622287750244141,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET191OD.jpg,0.9586520195007324,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET192OD.jpg,0.923171877861023,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET194OD.jpg,0.9566910266876221,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET196OD.jpg,0.9525083899497986,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET197OD.jpg,0.9314677715301514,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET198OD.jpg,0.9566909074783325,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET199OD.jpg,0.9488269090652466,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET200OD.jpg,0.9422381520271301,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,False
+PAPILA,FundusImages/RET201OD.jpg,0.9578729867935181,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET202OD.jpg,0.9323233366012573,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET203OD.jpg,0.9611783027648926,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET204OD.jpg,0.9502016305923462,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2230.jpg,True
+PAPILA,FundusImages/RET205OD.jpg,0.9505702257156372,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET206OD.jpg,0.9280790090560913,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET207OD.jpg,0.9575469493865967,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,True
+PAPILA,FundusImages/RET208OD.jpg,0.9510920643806458,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET209OD.jpg,0.9398580193519592,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET210OD.jpg,0.9559726715087891,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET211OD.jpg,0.9417852163314819,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,False
+PAPILA,FundusImages/RET212OD.jpg,0.9376250505447388,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1493.jpg,False
+PAPILA,FundusImages/RET213OD.jpg,0.9290768504142761,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET214OD.jpg,0.9230901002883911,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-969.jpg,False
+PAPILA,FundusImages/RET215OD.jpg,0.9506337642669678,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET216OD.jpg,0.9609884023666382,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET217OD.jpg,0.9448894262313843,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1151.jpg,False
+PAPILA,FundusImages/RET218OD.jpg,0.952491283416748,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET219OD.jpg,0.9523940086364746,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET220OD.jpg,0.9432412385940552,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET221OD.jpg,0.9441898465156555,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,False
+PAPILA,FundusImages/RET222OD.jpg,0.9468305110931396,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,False
+PAPILA,FundusImages/RET223OD.jpg,0.9195414185523987,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-969.jpg,False
+PAPILA,FundusImages/RET224OD.jpg,0.9435434341430664,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET225OD.jpg,0.9236286878585815,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1760.jpg,False
+PAPILA,FundusImages/RET227OD.jpg,0.9593795537948608,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET228OD.jpg,0.9498666524887085,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET229OD.jpg,0.9330350160598755,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET230OD.jpg,0.9573082327842712,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET231OD.jpg,0.9487584233283997,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2222.jpg,False
+PAPILA,FundusImages/RET232OD.jpg,0.9590908885002136,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET233OD.jpg,0.9648776054382324,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET234OD.jpg,0.9577802419662476,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET235OD.jpg,0.944951057434082,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET236OD.jpg,0.9484808444976807,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET237OD.jpg,0.9610908627510071,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET238OD.jpg,0.9647058844566345,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET239OD.jpg,0.955700159072876,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET240OD.jpg,0.9578973650932312,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET241OD.jpg,0.9544076323509216,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET242OD.jpg,0.9535398483276367,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET243OD.jpg,0.9434330463409424,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,False
+PAPILA,FundusImages/RET244OD.jpg,0.9552769660949707,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2230.jpg,True
+PAPILA,FundusImages/RET245OD.jpg,0.9547548294067383,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET246OD.jpg,0.9487589597702026,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-652.jpg,False
+PAPILA,FundusImages/RET248OD.jpg,0.9529933929443359,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-33.jpg,True
+PAPILA,FundusImages/RET249OD.jpg,0.9396415948867798,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET250OD.jpg,0.9530426263809204,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2054.jpg,True
+PAPILA,FundusImages/RET251OD.jpg,0.9571969509124756,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET252OD.jpg,0.9491996765136719,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET253OD.jpg,0.9580636620521545,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET254OD.jpg,0.9316490888595581,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET255OD.jpg,0.9443883299827576,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET256OD.jpg,0.9504531025886536,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1151.jpg,True
+PAPILA,FundusImages/RET257OD.jpg,0.9583206176757812,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET258OD.jpg,0.9391707181930542,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET259OD.jpg,0.9194892644882202,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET260OD.jpg,0.9518693089485168,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2230.jpg,True
+PAPILA,FundusImages/RET261OD.jpg,0.955825924873352,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET262OD.jpg,0.9574658870697021,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET265OD.jpg,0.952873170375824,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET266OD.jpg,0.9537688493728638,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET267OD.jpg,0.9228310585021973,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET268OD.jpg,0.955413281917572,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET269OD.jpg,0.9495851993560791,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,False
+PAPILA,FundusImages/RET270OD.jpg,0.9522063136100769,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET271OD.jpg,0.9356071949005127,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-902.jpg,False
+PAPILA,FundusImages/RET272OD.jpg,0.9511228799819946,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET273OD.jpg,0.9546394944190979,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET274OD.jpg,0.9443843960762024,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET275OD.jpg,0.9593841433525085,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2071.jpg,True
+PAPILA,FundusImages/RET277OD.jpg,0.9551112055778503,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET280OD.jpg,0.9423338174819946,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-470.jpg,False
+PAPILA,FundusImages/RET281OD.jpg,0.9480522871017456,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET282OD.jpg,0.9510430097579956,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET283OD.jpg,0.9449635744094849,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET284OD.jpg,0.9478710889816284,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET285OD.jpg,0.9523627161979675,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,True
+PAPILA,FundusImages/RET286OD.jpg,0.9563191533088684,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET287OD.jpg,0.9609107971191406,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET288OD.jpg,0.9576319456100464,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET289OD.jpg,0.9162550568580627,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET290OD.jpg,0.9557234048843384,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET291OD.jpg,0.9516607522964478,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET292OD.jpg,0.9595927000045776,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET293OD.jpg,0.9334883689880371,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET004OS.jpg,0.9515258073806763,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET005OS.jpg,0.9439840912818909,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1144.jpg,False
+PAPILA,FundusImages/RET010OS.jpg,0.969539225101471,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1207.jpg,True
+PAPILA,FundusImages/RET013OS.jpg,0.920762300491333,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET014OS.jpg,0.9473087191581726,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET015OS.jpg,0.9525507688522339,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET016OS.jpg,0.9273085594177246,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET019OS.jpg,0.9452935457229614,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET020OS.jpg,0.8817383050918579,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET021OS.jpg,0.9573667049407959,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET023OS.jpg,0.9477884769439697,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET025OS.jpg,0.9436509013175964,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET026OS.jpg,0.9568058848381042,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET027OS.jpg,0.9613980650901794,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-959.jpg,True
+PAPILA,FundusImages/RET028OS.jpg,0.9443444013595581,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET029OS.jpg,0.9406010508537292,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1151.jpg,False
+PAPILA,FundusImages/RET030OS.jpg,0.9483922719955444,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET031OS.jpg,0.9276239275932312,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET032OS.jpg,0.9396359920501709,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2179.jpg,False
+PAPILA,FundusImages/RET033OS.jpg,0.9356095790863037,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1151.jpg,False
+PAPILA,FundusImages/RET034OS.jpg,0.9532591700553894,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET035OS.jpg,0.9364522099494934,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-64.jpg,False
+PAPILA,FundusImages/RET036OS.jpg,0.943260669708252,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET037OS.jpg,0.9426852464675903,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET038OS.jpg,0.931679368019104,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET039OS.jpg,0.9441137909889221,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET042OS.jpg,0.9497427940368652,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET044OS.jpg,0.9537953734397888,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET045OS.jpg,0.9519417881965637,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET047OS.jpg,0.945393443107605,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET048OS.jpg,0.9509127736091614,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET050OS.jpg,0.9601187109947205,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET051OS.jpg,0.9457187652587891,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,False
+PAPILA,FundusImages/RET055OS.jpg,0.9405211210250854,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2212.jpg,False
+PAPILA,FundusImages/RET056OS.jpg,0.9411216974258423,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET057OS.jpg,0.9518532752990723,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET062OS.jpg,0.9507453441619873,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET064OS.jpg,0.9429380297660828,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1144.jpg,False
+PAPILA,FundusImages/RET065OS.jpg,0.9457225203514099,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET068OS.jpg,0.9506514668464661,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,True
+PAPILA,FundusImages/RET069OS.jpg,0.9519783854484558,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET074OS.jpg,0.9471608400344849,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1144.jpg,False
+PAPILA,FundusImages/RET077OS.jpg,0.9543769359588623,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET081OS.jpg,0.9537458419799805,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET084OS.jpg,0.9564810991287231,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,True
+PAPILA,FundusImages/RET087OS.jpg,0.9500685930252075,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,True
+PAPILA,FundusImages/RET088OS.jpg,0.9479148387908936,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET090OS.jpg,0.9448244571685791,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET096OS.jpg,0.9550631046295166,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,True
+PAPILA,FundusImages/RET098OS.jpg,0.9419675469398499,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1151.jpg,False
+PAPILA,FundusImages/RET105OS.jpg,0.9542617797851562,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET107OS.jpg,0.9391281008720398,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET108OS.jpg,0.9430943131446838,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET116OS.jpg,0.9559272527694702,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,True
+PAPILA,FundusImages/RET119OS.jpg,0.9399322271347046,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET123OS.jpg,0.9104329347610474,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET124OS.jpg,0.9638696312904358,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1207.jpg,True
+PAPILA,FundusImages/RET125OS.jpg,0.9453012347221375,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET126OS.jpg,0.9618467688560486,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET127OS.jpg,0.9574604630470276,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-346.jpg,True
+PAPILA,FundusImages/RET128OS.jpg,0.9242556095123291,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET129OS.jpg,0.9501760005950928,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET130OS.jpg,0.959309995174408,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET131OS.jpg,0.918839693069458,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET132OS.jpg,0.9555201530456543,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET133OS.jpg,0.9307844638824463,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET134OS.jpg,0.9548978805541992,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET135OS.jpg,0.961862325668335,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET136OS.jpg,0.9550862908363342,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET137OS.jpg,0.9629852771759033,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1207.jpg,True
+PAPILA,FundusImages/RET138OS.jpg,0.9489166736602783,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET139OS.jpg,0.9473444223403931,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET140OS.jpg,0.9301631450653076,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,False
+PAPILA,FundusImages/RET141OS.jpg,0.9508549571037292,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-902.jpg,True
+PAPILA,FundusImages/RET142OS.jpg,0.9391669631004333,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,False
+PAPILA,FundusImages/RET143OS.jpg,0.9537931680679321,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET144OS.jpg,0.9610502123832703,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-902.jpg,True
+PAPILA,FundusImages/RET146OS.jpg,0.9552659392356873,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-317.jpg,True
+PAPILA,FundusImages/RET147OS.jpg,0.9518892765045166,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,True
+PAPILA,FundusImages/RET149OS.jpg,0.9484193325042725,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,False
+PAPILA,FundusImages/RET150OS.jpg,0.9613670706748962,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-902.jpg,True
+PAPILA,FundusImages/RET151OS.jpg,0.9463996887207031,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET152OS.jpg,0.9549545645713806,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET153OS.jpg,0.9484415054321289,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1144.jpg,False
+PAPILA,FundusImages/RET154OS.jpg,0.9508113861083984,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,True
+PAPILA,FundusImages/RET155OS.jpg,0.9536970853805542,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET156OS.jpg,0.9452847838401794,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET157OS.jpg,0.9377201199531555,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-442.jpg,False
+PAPILA,FundusImages/RET158OS.jpg,0.9523361921310425,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2212.jpg,True
+PAPILA,FundusImages/RET159OS.jpg,0.9527174234390259,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET160OS.jpg,0.9364651441574097,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET162OS.jpg,0.9397053718566895,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET163OS.jpg,0.9505656361579895,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET164OS.jpg,0.9569122791290283,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET165OS.jpg,0.9542270302772522,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,True
+PAPILA,FundusImages/RET166OS.jpg,0.9456194639205933,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET168OS.jpg,0.9287066459655762,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET169OS.jpg,0.9494578242301941,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,False
+PAPILA,FundusImages/RET170OS.jpg,0.9452711343765259,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-652.jpg,False
+PAPILA,FundusImages/RET171OS.jpg,0.9340320825576782,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET172OS.jpg,0.9487408995628357,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET174OS.jpg,0.9510481953620911,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET175OS.jpg,0.9644145369529724,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-902.jpg,True
+PAPILA,FundusImages/RET176OS.jpg,0.9559460282325745,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET177OS.jpg,0.9512678384780884,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,True
+PAPILA,FundusImages/RET178OS.jpg,0.945638120174408,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,False
+PAPILA,FundusImages/RET179OS.jpg,0.9548960328102112,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET181OS.jpg,0.9480617046356201,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET182OS.jpg,0.9564453959465027,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET183OS.jpg,0.9544382691383362,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET184OS.jpg,0.9555401802062988,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET186OS.jpg,0.9483211040496826,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,False
+PAPILA,FundusImages/RET187OS.jpg,0.9519473314285278,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET188OS.jpg,0.9495359063148499,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,False
+PAPILA,FundusImages/RET189OS.jpg,0.9536396861076355,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET190OS.jpg,0.9191244840621948,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1292.jpg,False
+PAPILA,FundusImages/RET191OS.jpg,0.9572137594223022,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-118.jpg,True
+PAPILA,FundusImages/RET192OS.jpg,0.9265676140785217,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET194OS.jpg,0.954783022403717,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET196OS.jpg,0.9533482193946838,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-959.jpg,True
+PAPILA,FundusImages/RET197OS.jpg,0.924193263053894,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1432.jpg,False
+PAPILA,FundusImages/RET198OS.jpg,0.9524824619293213,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET199OS.jpg,0.9527196884155273,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET200OS.jpg,0.9569800496101379,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET201OS.jpg,0.9570730924606323,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET202OS.jpg,0.9439969658851624,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET203OS.jpg,0.9606495499610901,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET204OS.jpg,0.9593043327331543,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-118.jpg,True
+PAPILA,FundusImages/RET205OS.jpg,0.9591925740242004,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET206OS.jpg,0.9161099195480347,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET207OS.jpg,0.9548699259757996,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET208OS.jpg,0.9529908895492554,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET209OS.jpg,0.9561915397644043,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-2378.jpg,True
+PAPILA,FundusImages/RET210OS.jpg,0.9548518657684326,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET211OS.jpg,0.9465352296829224,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1292.jpg,False
+PAPILA,FundusImages/RET212OS.jpg,0.9474388360977173,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1151.jpg,False
+PAPILA,FundusImages/RET213OS.jpg,0.9451909065246582,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-1418.jpg,False
+PAPILA,FundusImages/RET214OS.jpg,0.9397034645080566,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1432.jpg,False
+PAPILA,FundusImages/RET215OS.jpg,0.9523990154266357,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET216OS.jpg,0.956258237361908,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET217OS.jpg,0.9419828653335571,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET218OS.jpg,0.958403468132019,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET219OS.jpg,0.9525327682495117,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET220OS.jpg,0.9628938436508179,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET221OS.jpg,0.9528099298477173,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET222OS.jpg,0.9473786354064941,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,False
+PAPILA,FundusImages/RET223OS.jpg,0.9491281509399414,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET224OS.jpg,0.9444045424461365,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET225OS.jpg,0.9308227896690369,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-390.jpg,False
+PAPILA,FundusImages/RET227OS.jpg,0.9560649991035461,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET228OS.jpg,0.9537401795387268,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-33.jpg,True
+PAPILA,FundusImages/RET229OS.jpg,0.9260015487670898,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET230OS.jpg,0.9563100337982178,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET231OS.jpg,0.9526765942573547,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1567.jpg,True
+PAPILA,FundusImages/RET232OS.jpg,0.9559596180915833,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET233OS.jpg,0.9618158340454102,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-118.jpg,True
+PAPILA,FundusImages/RET234OS.jpg,0.9480364322662354,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET235OS.jpg,0.9553766250610352,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET236OS.jpg,0.9534380435943604,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,True
+PAPILA,FundusImages/RET237OS.jpg,0.958098292350769,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET238OS.jpg,0.9520235061645508,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-390.jpg,True
+PAPILA,FundusImages/RET239OS.jpg,0.9504278898239136,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET240OS.jpg,0.9580420851707458,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-959.jpg,True
+PAPILA,FundusImages/RET241OS.jpg,0.9505411982536316,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET242OS.jpg,0.9517585635185242,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET243OS.jpg,0.9514448046684265,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1292.jpg,True
+PAPILA,FundusImages/RET244OS.jpg,0.9547715187072754,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET245OS.jpg,0.9546162486076355,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET246OS.jpg,0.952754020690918,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,True
+PAPILA,FundusImages/RET248OS.jpg,0.9522204399108887,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET249OS.jpg,0.9254856109619141,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-481.jpg,False
+PAPILA,FundusImages/RET250OS.jpg,0.9544525146484375,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2054.jpg,True
+PAPILA,FundusImages/RET251OS.jpg,0.9582369327545166,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET252OS.jpg,0.9480811357498169,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET253OS.jpg,0.9600511193275452,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET254OS.jpg,0.9417159557342529,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,False
+PAPILA,FundusImages/RET255OS.jpg,0.9517786502838135,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET256OS.jpg,0.9393680095672607,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2103.jpg,False
+PAPILA,FundusImages/RET257OS.jpg,0.9557681083679199,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET258OS.jpg,0.9415277242660522,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,False
+PAPILA,FundusImages/RET259OS.jpg,0.9318023920059204,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2336.jpg,False
+PAPILA,FundusImages/RET260OS.jpg,0.9520195126533508,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET261OS.jpg,0.9566712379455566,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET262OS.jpg,0.9531408548355103,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET265OS.jpg,0.9518920183181763,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2054.jpg,True
+PAPILA,FundusImages/RET266OS.jpg,0.9549669027328491,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET267OS.jpg,0.9467434883117676,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,False
+PAPILA,FundusImages/RET268OS.jpg,0.952880322933197,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET269OS.jpg,0.9510822892189026,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET270OS.jpg,0.9516364932060242,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1196.jpg,True
+PAPILA,FundusImages/RET271OS.jpg,0.9389181137084961,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-328.jpg,False
+PAPILA,FundusImages/RET272OS.jpg,0.9411166906356812,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET273OS.jpg,0.9567816853523254,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET274OS.jpg,0.9408370852470398,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,False
+PAPILA,FundusImages/RET275OS.jpg,0.9619821310043335,eyepac-light-v2-512-jpg/train/RG/EyePACS-DEV-RG-346.jpg,True
+PAPILA,FundusImages/RET277OS.jpg,0.95452880859375,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET280OS.jpg,0.9509331583976746,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET281OS.jpg,0.9417775869369507,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET282OS.jpg,0.9568906426429749,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-1981.jpg,True
+PAPILA,FundusImages/RET283OS.jpg,0.9528430700302124,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,True
+PAPILA,FundusImages/RET284OS.jpg,0.9546643495559692,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-1673.jpg,True
+PAPILA,FundusImages/RET285OS.jpg,0.9536778330802917,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-377.jpg,True
+PAPILA,FundusImages/RET286OS.jpg,0.9546921849250793,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET287OS.jpg,0.9589454531669617,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-2273.jpg,True
+PAPILA,FundusImages/RET288OS.jpg,0.9462857246398926,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,False
+PAPILA,FundusImages/RET289OS.jpg,0.9321063756942749,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
+PAPILA,FundusImages/RET290OS.jpg,0.9582725167274475,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET291OS.jpg,0.9564774036407471,eyepac-light-v2-512-jpg/train/NRG/EyePACS-DEV-NRG-1134.jpg,True
+PAPILA,FundusImages/RET292OS.jpg,0.9581931233406067,eyepac-light-v2-512-jpg/train/RG/EyePACS-TRAIN-RG-892.jpg,True
+PAPILA,FundusImages/RET293OS.jpg,0.9305708408355713,eyepac-light-v2-512-jpg/train/NRG/EyePACS-TRAIN-NRG-304.jpg,False
