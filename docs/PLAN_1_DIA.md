@@ -121,5 +121,5 @@ URL pública opcional (solo para la demo, la PC debe quedar prendida): `cloudfla
 - [x] `paper/tables/` y `results/model_figures/` generados desde ese CSV.
 - [x] `paper/preprint.md` y `paper/latex/preprint.tex` con Resultados, Discusión y Conclusión; cero `[PENDIENTE]`; cada cifra rastreable a un CSV.
 - [x] `paper/latex/preprint.pdf` recompilado sin errores.
-- [ ] App probada con el modelo real; capturas en `docs/capturas/`. (El modelo ya está en `app/model/`; falta probar la app.)
+- [x] App probada con el modelo real (15 dic 2026). Demo estática en https://tamizaje-glaucoma-demo.pages.dev. Sin capturas en `docs/capturas/`.
 - [ ] Todo en `main`.
