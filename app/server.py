@@ -45,20 +45,11 @@ def health():
     return {"status": "ok", "model_loaded": bool(state)}
 
 
-@app.post("/api/predict")
-async def predict(file: UploadFile = File(...)):
+def classify(image):
+    """PIL image -> traffic-light result. Shared by the API and app/build_demo.py."""
     import torch
 
-    data = await file.read(MAX_BYTES + 1)
-    if len(data) > MAX_BYTES:
-        raise HTTPException(413, "La imagen supera 15 MB.")
-    try:
-        image = Image.open(io.BytesIO(data))
-        tensor = torch.from_numpy(emb.preprocess(image))[None]
-    except Exception as error:  # noqa: BLE001
-        raise HTTPException(400, "No se pudo leer la imagen.") from error
-    finally:
-        del data  # nothing is written to disk
+    tensor = torch.from_numpy(emb.preprocess(image))[None]
     s = load()
     with torch.no_grad():
         features = s["encoder"](tensor.to(s["device"])).float().cpu().numpy()
@@ -76,6 +67,21 @@ async def predict(file: UploadFile = File(...)):
         "umbral_estado": t["status"],
         "aviso": "Herramienta educativa. No es un diagnóstico; consulte a un oftalmólogo.",
     }
+
+
+@app.post("/api/predict")
+async def predict(file: UploadFile = File(...)):
+    data = await file.read(MAX_BYTES + 1)
+    if len(data) > MAX_BYTES:
+        raise HTTPException(413, "La imagen supera 15 MB.")
+    try:
+        image = Image.open(io.BytesIO(data))
+        image.load()
+    except Exception as error:  # noqa: BLE001
+        raise HTTPException(400, "No se pudo leer la imagen.") from error
+    finally:
+        del data  # nothing is written to disk
+    return classify(image)
 
 
 app.mount("/", StaticFiles(directory=ROOT / "static", html=True), name="static")

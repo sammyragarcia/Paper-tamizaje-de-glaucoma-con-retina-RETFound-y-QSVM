@@ -22,12 +22,18 @@
   .Bajo { background: var(--verde); } .Revisar { background: var(--ambar); } .Derivar { background: var(--rojo); }
   .pie { color: var(--gris); font-size: 13px; margin-top: 18px; }
   h2 { font-size: 20px; } p { line-height: 1.45; }
+  .ejemplos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
+  .ejemplos button { padding: 0; margin: 0; background: #000; border-radius: 8px; overflow: hidden; }
+  .ejemplos img { width: 100%; display: block; }
+  .ejemplos span { display: block; background: var(--azul-claro); color: var(--texto); font-size: 12px; padding: 4px 0; }
+  #modoDemo { background: #fff4e0; border-left: 4px solid var(--ambar); padding: 10px 12px; font-size: 14px; margin-bottom: 18px; }
 </style>
 </head>
 <body>
 <header>Tamizaje educativo de glaucoma</header>
 <main>
   <div class="aviso"><strong>Solo con fines educativos.</strong> No es un diagnóstico ni reemplaza a un oftalmólogo. Las imágenes no se guardan.</div>
+  <div id="modoDemo" hidden><strong>Demo en línea.</strong> La revisión de calidad funciona con cualquier foto y se hace en tu navegador: la foto no sale de tu equipo. El semáforo de riesgo necesita el servidor con el modelo (RETFound), así que aquí solo se muestra para las 4 fotos de ejemplo, con el resultado que dio el modelo real.</div>
 
   <section id="inicio" class="pantalla activa">
     <h2>¿Qué hace esta app?</h2>
@@ -39,6 +45,13 @@
   <section id="elegir" class="pantalla">
     <h2>Elige una foto de fondo de ojo</h2>
     <input id="archivo" type="file" accept="image/*" style="margin-top:8px">
+    <p class="pie" style="margin-top:14px">O prueba con una foto de ejemplo (PAPILA, CC BY 4.0):</p>
+    <div class="ejemplos">
+      <button onclick="usarEjemplo('glaucoma_1.jpg')"><img src="ejemplos/glaucoma_1.jpg" alt="Ejemplo con glaucoma 1"><span>Glaucoma 1</span></button>
+      <button onclick="usarEjemplo('glaucoma_2.jpg')"><img src="ejemplos/glaucoma_2.jpg" alt="Ejemplo con glaucoma 2"><span>Glaucoma 2</span></button>
+      <button onclick="usarEjemplo('sano_1.jpg')"><img src="ejemplos/sano_1.jpg" alt="Ejemplo sano 1"><span>Sano 1</span></button>
+      <button onclick="usarEjemplo('sano_2.jpg')"><img src="ejemplos/sano_2.jpg" alt="Ejemplo sano 2"><span>Sano 2</span></button>
+    </div>
     <img id="vista" alt="" hidden>
     <button class="sec" onclick="ir('inicio')">Volver</button>
   </section>
@@ -47,6 +60,7 @@
     <h2>¿La foto sirve?</h2>
     <div id="chequeos"></div>
     <p id="veredicto"></p>
+    <p class="pie" id="notaDemo" hidden>En esta demo en línea el semáforo solo está disponible para las fotos de ejemplo. Con el servidor del proyecto (ver el GitHub) funciona con cualquier foto.</p>
     <button id="btnAnalizar" onclick="analizar()">Analizar riesgo</button>
     <button class="sec" onclick="ir('elegir')">Elegir otra foto</button>
   </section>
@@ -55,6 +69,7 @@
     <h2>Resultado</h2>
     <div id="semaforo" class="semaforo"></div>
     <p id="detalle"></p>
+    <p id="real"></p>
     <p class="pie" id="umbral"></p>
     <button onclick="ir('ficha')">¿Qué significa?</button>
     <button class="sec" onclick="ir('elegir')">Analizar otra foto</button>
@@ -69,10 +84,14 @@
     <button class="sec" onclick="ir('inicio')">Volver al inicio</button>
   </section>
 
-  <p class="pie">Proyecto estudiantil de IEEE Computer Society PUCP. Modelo base: RETFound (CC BY-NC 4.0).</p>
+  <p class="pie">Proyecto estudiantil de IEEE Computer Society PUCP. Modelo base: RETFound (CC BY-NC 4.0). Código y paper: <a href="https://github.com/sammyragarcia/Paper-tamizaje-de-glaucoma-con-retina-RETFound-y-QSVM">GitHub</a>.</p>
 </main>
 <script>
-let archivo = null;
+let archivo = null, ejemplo = null, servidor = false, precalculados = {};
+// With the FastAPI server the model runs live; on a static host only the examples have a result.
+fetch('api/health').then(r => r.ok ? r.json() : null).then(j => { servidor = !!(j && j.status === 'ok'); })
+  .catch(() => {}).finally(() => { document.getElementById('modoDemo').hidden = servidor; });
+fetch('ejemplos/resultados.json').then(r => r.ok ? r.json() : {}).then(j => { precalculados = j; }).catch(() => {});
 function ir(id) {
   document.querySelectorAll('.pantalla').forEach(s => s.classList.toggle('activa', s.id === id));
   window.scrollTo(0, 0);
@@ -107,7 +126,16 @@ function revisarCalidad(img) {
 }
 
 document.getElementById('archivo').addEventListener('change', e => {
-  archivo = e.target.files[0]; if (!archivo) return;
+  if (e.target.files[0]) cargar(e.target.files[0], null);
+});
+
+async function usarEjemplo(nombre) {
+  const r = await fetch('ejemplos/' + nombre);
+  cargar(await r.blob(), nombre);
+}
+
+function cargar(blob, nombre) {
+  archivo = blob; ejemplo = nombre;
   const img = document.getElementById('vista');
   img.onload = () => {
     const res = revisarCalidad(img), sirve = res.every(r => r[1]);
@@ -115,26 +143,38 @@ document.getElementById('archivo').addEventListener('change', e => {
       `<div class="chequeo"><span>${t}</span><span class="${ok ? 'ok' : 'mal'}">${ok ? '✓' : '✗'}</span></div>`).join('');
     document.getElementById('veredicto').textContent = sirve
       ? 'La foto sirve.' : 'La foto no parece adecuada. Conviene repetirla con mejor luz y enfoque.';
-    document.getElementById('btnAnalizar').hidden = !sirve;
+    const disponible = servidor || (ejemplo && precalculados[ejemplo]);
+    document.getElementById('btnAnalizar').hidden = !sirve || !disponible;
+    document.getElementById('notaDemo').hidden = !sirve || disponible;
     ir('calidad');
   };
   img.src = URL.createObjectURL(archivo); img.hidden = false;
-});
+}
+
+function mostrar(j) {
+  const s = document.getElementById('semaforo');
+  s.className = 'semaforo ' + j.semaforo; s.textContent = j.semaforo;
+  document.getElementById('detalle').textContent =
+    `Probabilidad estimada de glaucoma referible: ${Math.round(j.probabilidad_glaucoma * 100)}%. ${j.aviso}`;
+  document.getElementById('real').textContent = j.diagnostico_papila
+    ? `Diagnóstico clínico de esta foto en PAPILA: ${j.diagnostico_papila}. El modelo puede equivocarse: en el paper, su sensibilidad en PAPILA fue baja.`
+    : '';
+  document.getElementById('umbral').textContent = 'Umbrales: ' + j.umbral_estado + '.'
+    + (servidor ? '' : ' Resultado calculado con el modelo real y guardado para esta demo.');
+  ir('resultado');
+}
 
 async function analizar() {
   const btn = document.getElementById('btnAnalizar');
   btn.disabled = true; btn.textContent = 'Analizando…';
   try {
+    if (!servidor) { mostrar(precalculados[ejemplo]); return; }
     const fd = new FormData(); fd.append('file', archivo);
-    const r = await fetch('/api/predict', { method: 'POST', body: fd });
+    const r = await fetch('api/predict', { method: 'POST', body: fd });
     if (!r.ok) throw new Error((await r.json()).detail || r.status);
     const j = await r.json();
-    const s = document.getElementById('semaforo');
-    s.className = 'semaforo ' + j.semaforo; s.textContent = j.semaforo;
-    document.getElementById('detalle').textContent =
-      `Probabilidad estimada de glaucoma referible: ${Math.round(j.probabilidad_glaucoma * 100)}%. ${j.aviso}`;
-    document.getElementById('umbral').textContent = 'Umbrales: ' + j.umbral_estado + '.';
-    ir('resultado');
+    if (ejemplo && precalculados[ejemplo]) j.diagnostico_papila = precalculados[ejemplo].diagnostico_papila;
+    mostrar(j);
   } catch (err) {
     alert('No se pudo analizar la imagen: ' + err.message);
   } finally {

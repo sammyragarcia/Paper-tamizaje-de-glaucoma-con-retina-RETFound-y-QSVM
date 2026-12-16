@@ -1,0 +1,30 @@
+{
+  "glaucoma_1.jpg": {
+    "probabilidad_glaucoma": 0.271,
+    "semaforo": "Bajo",
+    "umbral_estado": "PROVISIONAL: pendiente de validacion clinica",
+    "aviso": "Herramienta educativa. No es un diagnóstico; consulte a un oftalmólogo.",
+    "diagnostico_papila": "Glaucoma"
+  },
+  "glaucoma_2.jpg": {
+    "probabilidad_glaucoma": 0.751,
+    "semaforo": "Revisar",
+    "umbral_estado": "PROVISIONAL: pendiente de validacion clinica",
+    "aviso": "Herramienta educativa. No es un diagnóstico; consulte a un oftalmólogo.",
+    "diagnostico_papila": "Glaucoma"
+  },
+  "sano_1.jpg": {
+    "probabilidad_glaucoma": 0.008,
+    "semaforo": "Bajo",
+    "umbral_estado": "PROVISIONAL: pendiente de validacion clinica",
+    "aviso": "Herramienta educativa. No es un diagnóstico; consulte a un oftalmólogo.",
+    "diagnostico_papila": "Sano"
+  },
+  "sano_2.jpg": {
+    "probabilidad_glaucoma": 0.019,
+    "semaforo": "Bajo",
+    "umbral_estado": "PROVISIONAL: pendiente de validacion clinica",
+    "aviso": "Herramienta educativa. No es un diagnóstico; consulte a un oftalmólogo.",
+    "diagnostico_papila": "Sano"
+  }
+}
