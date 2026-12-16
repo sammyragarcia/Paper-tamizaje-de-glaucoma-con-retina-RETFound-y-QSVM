@@ -1,0 +1,386 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage{iftex}
+\ifPDFTeX
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\else
+\usepackage{fontspec}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\fi
+\usepackage[english]{babel}
+\addto\captionsenglish{\renewcommand{\figurename}{Fig.}\renewcommand{\tablename}{TABLE}}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage[hyphens]{url}
+\newcommand{\pct}{\%}
+
+\begin{document}
+
+\title{RETFound Embeddings and Simulated Quantum Kernels for Glaucoma Screening with Few Labels}
+
+\author{\IEEEauthorblockN{Giano Sebastian Montaño Cruz}
+\IEEEauthorblockA{\textit{Computer Engineering} \\
+\textit{Pontificia Universidad Católica del Perú}\\
+Lima, Peru \\
+a20212662@pucp.edu.pe \\
+ORCID: 0009-0003-5670-2706}
+\and
+\IEEEauthorblockN{Francesca Sammyra García Lavado}
+\IEEEauthorblockA{\textit{Industrial Engineering} \\
+\textit{Pontificia Universidad Católica del Perú}\\
+Lima, Peru \\
+a20216533@pucp.edu.pe \\
+ORCID: 0009-0006-4656-2334}
+\and
+\IEEEauthorblockN{Fernando Jaime Ramírez La Torre}
+\IEEEauthorblockA{\textit{Computer Engineering} \\
+\textit{Pontificia Universidad Católica del Perú}\\
+Lima, Peru \\
+a20201858@pucp.edu.pe \\
+ORCID: 0009-0009-6534-6663}
+}
+
+\maketitle
+
+\begin{abstract}
+Retinal foundation models promise good performance with few labels, and quantum kernels are often proposed for small datasets. This work tests both promises in referable glaucoma screening. On frozen RETFound and DINOv2 (ViT-L) embeddings, we train a logistic regression, a tuned SVM-RBF and an SVM with a simulated quantum kernel (ZZ feature map, 4 to 8 qubits), using 1\pct, 10\pct{} and 100\pct{} of the EyePACS-AIROGS-light v2 labels, five seeds and the same tuning budget for the classical and quantum rivals. The primary outcome is measured on PAPILA, an external test set that does not come from EyePACS. With logistic regression, RETFound outperformed DINOv2 with 10\pct{} of the labels (AUC 0.903 vs.\ 0.856), the difference was smaller than the seed-to-seed spread with 1\pct{} (0.829 vs.\ 0.814), and it reversed with 100\pct{} (0.850 vs.\ 0.876). The QSVM fell below the SVM-RBF in 11 of 12 paired comparisons, and both, restricted to 4--8 principal components, performed below logistic regression. The 95\pct{} specificity threshold fixed on AIROGS did not transfer to PAPILA: sensitivity did not exceed 0.302. The near-duplicate rule excluded 220 of the 420 PAPILA images; without that exclusion, the RETFound advantage at 10\pct{} holds. The code, splits, results and an educational, non-diagnostic web app are public.
+\end{abstract}
+
+\begin{IEEEkeywords}
+glaucoma, fundus photography, foundation models, label-efficient learning, quantum kernels, external validation
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+Glaucoma and age-related macular degeneration (AMD) are major causes of irreversible vision loss, and both can be suspected from a fundus photograph. Deep learning detects glaucoma in these photographs with good performance: a meta-analysis of 48 studies reports a pooled area under the ROC curve (AUC) of 0.90 for diagnosis from fundus photographs~\cite{b1}. However, systems behave differently when tested outside their center of origin~\cite{b2}, and reliable labels remain expensive because they require an ophthalmologist. In settings with few specialists, screening that works with few labels and is validated on external data would greatly help decide whom to refer.
+
+Retinal foundation models such as RETFound~\cite{b3} are pretrained without labels on about 1.6 million retinal images and promise good performance with few labeled examples. It is not obvious how much they gain over a general-purpose vision model such as DINOv2~\cite{b4} when both are frozen and only a lightweight classifier is trained on top: published comparisons fine-tune the whole model~\cite{b5}. In parallel, quantum-kernel classifiers~\cite{b6}, \cite{b7} are sometimes proposed for small datasets, but recent benchmarking studies find that, against well-tuned classical baselines, simulated quantum models usually do not outperform them~\cite{b8}, \cite{b9}. The gap is therefore a fair comparison, with few labels and a frozen external test set, of frozen embeddings from a foundation model versus a general one, and of a simulated quantum classifier versus a tuned classical one.
+
+The general objective is to compare, with 1\pct, 10\pct{} and 100\pct{} of the labels and a frozen external test set (PAPILA), the performance of frozen RETFound and DINOv2 embeddings and of classical and simulated quantum classifiers in referable glaucoma screening. The specific objectives are:
+
+\begin{enumerate}
+\item Measure the AUC and the sensitivity at 95\pct{} specificity of RETFound and DINOv2 with logistic regression, with 5 seeds and three label fractions, on PAPILA.
+\item Compare a support vector machine (SVM) with a simulated quantum kernel (QSVM, with 4, 6 and 8 qubits) against an SVM with a radial basis function kernel (SVM-RBF) tuned with the same budget of 16 hyperparameter combinations, with 1\pct{} and 10\pct{} of the labels.
+\item Control train--test leakage through exact duplicates and near-duplicates, and release the protocol, the code and an educational image-quality review app.
+\end{enumerate}
+
+The contributions are: (i) a comparison with 5 seeds and a frozen external test set that does not come from EyePACS; (ii) a QSVM--classical comparison with the same subsets, the same principal component analysis (PCA) dimension and the same tuning budget; (iii) an educational, non-diagnostic web app that checks photo quality in the browser and does not store images; (iv) public code and splits to reproduce every figure.
+
+\section{Related Work}
+
+\textbf{Glaucoma: external validation and robustness.} A recent systematic review~\cite{b1} covers the range of deep learning methods applied to glaucoma in fundus photographs. Testing a system outside its center of origin is the step that matters most: the external validation of an already published system, on real-world cohorts from several hospitals, showed a lower AUC in the high-myopia subpopulation than in the general cohorts~\cite{b2}. REFUGE~\cite{b10} proposed a unified evaluation framework for glaucoma, and AIROGS~\cite{b11} framed referable glaucoma screening with an emphasis on robustness and used, among its metrics, the sensitivity at 95\pct{} specificity.
+
+\textbf{Foundation models versus general models.} RETFound~\cite{b3} is a ViT-Large pretrained with masked autoencoders on unlabeled retinal images, which adapts to different tasks with fewer labeled examples. DINOv2~\cite{b4} is its general-purpose counterpart, trained on natural images; comparing them at the same model size isolates the effect of the pretraining domain. When both models were fine-tuned, DINOv2 generally outperformed RETFound on ocular diseases, including glaucoma, and RETFound was better on systemic diseases; the trends held with 10\pct{} of the fine-tuning data~\cite{b5}. In glaucoma, RETFound's performance improved as the number of training photographs and epochs increased~\cite{b12}. All these works fine-tune the whole model; here the embeddings are frozen and only a lightweight classifier is trained, which is the cheapest scenario in labels and compute.
+
+\textbf{Image quality.} Photo quality assessment is a common preliminary step in screening. EyeQ~\cite{b13} provides quality labels (good, usable, reject) for 28\,792 EyePACS images. This work uses simple rules in the browser and leaves as future work a lightweight model, such as MobileNetV3~\cite{b14}, trained on EyeQ.
+
+\textbf{Quantum kernels.} A quantum kernel encodes each sample into a multi-qubit state and compares samples by fidelity~\cite{b6}, \cite{b7}. As the number of qubits grows, kernel values can concentrate exponentially~\cite{b15}, which favors using few qubits. Empirical benchmarks find that classical models perform as well or better~\cite{b8}; with frozen ResNet18 features in medical imaging, the best simulated quantum kernel did not outperform the best classical one in any of the 24 per-seed comparisons~\cite{b9}. This is why our protocol requires the QSVM to compete against a tuned SVM-RBF, in the same dimension and with the same search budget.
+
+\textbf{Data leakage and reporting.} Measuring train--test leakage in the absence of patient identifiers has motivated recent proposals~\cite{b16}. Moreover, high similarity between images may be due to shared sources rather than copies of the same eye, so detectors must be interpreted with caution. CLAIM~\cite{b17} is used as the guideline for reporting data, splits and metrics.
+
+\textbf{Gap.} Previous studies fine-tune the whole model, compare on a single dataset, or do not ensure that the classical rival has the same tuning budget as the quantum one. A comparison with frozen embeddings, few labels, an external test set with patient identifiers and explicit reporting of cross-split leakage is missing. This work provides it.
+
+\section{Methodology}
+
+\subsection{Data}\label{sec:datos}
+
+The study uses four datasets (Table~\ref{tab:datos}).
+
+\begin{table*}[!t]
+\caption{Datasets used in the study}
+\label{tab:datos}
+\centering
+\begin{tabular}{@{}p{3.1cm}p{5.2cm}p{4.4cm}p{3.6cm}@{}}
+\toprule
+\textit{Dataset} & \textit{Role in the study} & \textit{Images} & \textit{Patient ID} \\
+\midrule
+EyePACS-AIROGS-light v2 & Training, validation and internal test (secondary) & 9540: 8000 / 770 / 770, balanced & Not provided \\
+PAPILA & External test (primary outcome) & 488 (420 without suspects) & Yes, both eyes per patient \\
+RFMiD & Out of scope (AMD) & 3200: 1920 / 640 / 640 & Not established \\
+EyeQ & Reserved for a quality model (future work) & 28\,792 quality labels & Unverified grouping \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\textbf{Glaucoma, training.} EyePACS-AIROGS-light v2~\cite{b18}: 9540 images of $512\times512$ pixels derived from the training set of the AIROGS challenge~\cite{b11}, with two classes (referable glaucoma, RG; non-referable, NRG). Its published split is kept: 8000 training, 770 validation and 770 test images, balanced by class (Fig.~\ref{fig:particiones}). The dataset has no patient identifier, so it cannot be guaranteed that both eyes of a person fall in the same split (Section~\ref{sec:limitaciones}).
+
+\textbf{Glaucoma, external test.} PAPILA~\cite{b19} provides both eyes of each patient with a clinical diagnosis (healthy, glaucoma or suspect). Among the public glaucoma datasets compared in its paper, only PAPILA includes both eyes of the same patient, which allows grouping by patient; ACRIMA~\cite{b20} and REFUGE~\cite{b10} do not provide this information. It is used as a binary task, glaucoma versus healthy, and suspects are excluded. PAPILA has 488 images from 244 patients (333 healthy, 87 with glaucoma, 68 suspect); without the suspects, 420 images from 210 patients remain (Fig.~\ref{fig:etiquetas}b). It does not come from EyePACS and is not used for any training decision.
+
+\textbf{Scope.} AMD is left out of the model: RFMiD~\cite{b21} has only 100 AMD cases in training, so with 1\pct{} of the labels there would be one positive case, and no external AMD test set such as ADAM~\cite{b22} was available. It is left as future work.
+
+\textbf{Splits.} The splits used are exported to \texttt{results/splits/splits.csv} (path within each dataset, split, label, patient and eye when available, and the file MD5), with its SHA-256 in \texttt{partition\_audit.json}. Exact duplicates are searched by MD5 across all images used. Near-duplicates are searched by cosine similarity between embeddings and removed from the test sets (Section~\ref{sec:casiduplicados}).
+
+\subsection{Preprocessing and Embeddings}
+
+Each image is cropped to the retinal circle (removing the black border), resized to $224\times224$ and normalized as specified in the RETFound repository. Embeddings are extracted once with each frozen model and stored on disk. All experiments start from these files.
+
+\begin{itemize}
+\item \textbf{RETFound}~\cite{b3}: ViT-Large pretrained with MAE on fundus photographs (\texttt{RETFound\_mae\_natureCFP}).
+\item \textbf{DINOv2}~\cite{b4}: ViT-L/14, pretrained on natural images. The same model size is chosen so that the comparison isolates the pretraining domain.
+\end{itemize}
+
+\subsection{Label Budget}
+
+For each fraction $f \in \{1\%, 10\%, 100\%\}$ and seed $s \in \{0,\dots,4\}$, a stratified subset of the training set is drawn. Each subset is identified by the SHA-256 of its sorted paths. Both embeddings and all classifiers use exactly the same subset for each $(f, s)$. With 8000 training images, the fractions correspond to 80, 800 and 8000 images (Fig.~\ref{fig:etiquetas}a).
+
+\subsection{Near-Duplicates}\label{sec:casiduplicados}
+
+The cosine similarity between each test image and all training images is computed on RETFound embeddings centered with the training mean. Test images with similarity $\geq 0.95$ to any training image are excluded and listed in \texttt{results/near\_duplicates.csv}. Since detecting leakage without patient identifiers is an open problem~\cite{b16}, and high similarity may reflect shared sources rather than copies of the same eye, the number of images excluded from each test set is reported. As a sensitivity analysis, added after seeing the excluded proportion (Section~\ref{sec:resdup}), the whole protocol is repeated without this exclusion.
+
+\subsection{Metrics and Threshold}
+
+We report the AUC and the sensitivity at 95\pct{} specificity, one of the metrics of the AIROGS challenge~\cite{b11}. The threshold is chosen on the AIROGS validation set and applied unchanged to the test sets. Since the external test set has a different distribution, the specificity actually achieved is also reported. Each configuration is repeated with 5 seeds; we report mean and standard deviation, plus bootstrap intervals on the test set (1000 resamples). The primary outcome is the external test. The internal AIROGS test is reported as secondary.
+
+\subsection{Experimental Design}
+
+Fig.~\ref{fig:protocolo} summarizes the protocol and Table~\ref{tab:diseno} its design: two embeddings, three label fractions, five seeds and three classifiers yield 180 configurations, each evaluated on PAPILA and on the AIROGS test set.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/en/fig1_protocol.pdf}
+\caption{Experimental protocol: from data to evaluation. Blue boxes are preparation and training steps; the orange box is the evaluation. PCA is fitted only on the training subset and $q$ is the number of components (and of qubits in the QSVM).}
+\label{fig:protocolo}
+\end{figure*}
+
+\begin{table}[!t]
+\caption{Experimental design}
+\label{tab:diseno}
+\centering
+\begin{tabular}{@{}p{2.2cm}p{5.8cm}@{}}
+\toprule
+\textit{Factor} & \textit{Levels} \\
+\midrule
+Frozen embeddings & RETFound, DINOv2 (ViT-L/14) \\
+Label fraction & 1\pct, 10\pct{} and 100\pct{} (80, 800 and 8000 images) \\
+Seeds & 0, 1, 2, 3 and 4 \\
+Classifiers & Logistic regression; SVM-RBF and QSVM with PCA to $q \in \{4, 6, 8\}$ (QSVM only with 1\pct{} and 10\pct) \\
+Configurations & 180, each evaluated on PAPILA and on the AIROGS test set \\
+Metrics & AUC, sensitivity at 95\pct{} specificity and achieved specificity \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Implementation}
+
+\subsection{Classifiers}
+
+\begin{itemize}
+\item \textbf{Logistic regression} on the full embedding, with $C$ chosen on validation.
+\item \textbf{SVM-RBF} on PCA to $q \in \{4, 6, 8\}$ components. PCA is fitted only on the training subset. $C$ and $\gamma$ are chosen on validation.
+\item \textbf{QSVM}: SVM with the fidelity kernel
+\begin{equation}
+k(x, x') = \left|\langle \psi(x) | \psi(x') \rangle\right|^{2},\label{eq:kernel}
+\end{equation}
+where $\psi$ is the ZZ feature map of~\cite{b6} with two repetitions on $q$ qubits, applied to the same principal components scaled to $[0, \pi]$ and multiplied by a bandwidth $b$, which is tuned on validation. At most 8 qubits are used, far from the regime where the kernel concentrates~\cite{b15}. Since the phase gates are diagonal, each sample is simulated only once as an exact state vector (NumPy) and the kernel is a matrix product; the implementation is checked against a construction with explicit matrices for each gate. $b \in \{0.1;\ 0.2;\ 0.5;\ 1\}$ and $C$ are chosen on validation: 16 combinations, the same as the SVM-RBF (4 values of $C$ $\times$ 4 of $\gamma$). Because of its cost, the QSVM is evaluated only with 1\pct{} and 10\pct{} of the labels.
+\end{itemize}
+
+The kernel~\eqref{eq:kernel} is evaluated on the same principal components used by the SVM-RBF, so the comparison changes only the kernel.
+
+\subsection{Environment and Verification}
+
+The whole protocol is implemented in a public Python repository (NumPy, scikit-learn and PyTorch). A Kaggle notebook with a GPU downloads the data, extracts the embeddings, runs the experiments and writes the result CSV files; the results of this version were obtained with the same code (\texttt{src/pipeline.py}) on a PC with an NVIDIA GTX 1060 GPU with 6~GB, with embeddings in single precision. The result tables and figures are generated from these CSV files, without manual editing. The following is verified with automated tests:
+
+\begin{itemize}
+\item \textbf{Quantum simulation.} The ZZ kernel was compared with an independent gate-by-gate construction with explicit matrices, and they agree up to $10^{-10}$. The resulting kernel matrix is symmetric, positive semidefinite, with all diagonal entries equal to 1.
+\item \textbf{End-to-end pipeline.} An end-to-end run with synthetic embeddings produces a CSV that passes the protocol validator. The validator rejects a test set coming from EyePACS, a threshold chosen on the test set, missing seeds, and QSVM--SVM-RBF pairs that do not share subset or dimension.
+\item \textbf{Real results.} The result CSV of this version passes the same protocol validator.
+\item \textbf{External test.} The PAPILA reader was tested on the version published on figshare and recovers the 488 images and their diagnoses (Section~\ref{sec:datos}).
+\item \textbf{App quality control.} The browser rules were tested with four PAPILA photos and with degraded versions of each. The four originals pass; the eight degraded ones (darkened or blurred) are rejected.
+\end{itemize}
+
+\subsection{Educational App and Ethical Considerations}
+
+The app guides the user through a few steps: upload a photo, check its quality in the browser with simple rules (retina visible, brightness, contrast and sharpness), see a traffic-light result (Low / Review / Refer) and read an educational sheet on glaucoma and AMD. The app's model is the logistic regression on RETFound with 100\pct{} of the labels. Refer corresponds to the 95\pct{} specificity threshold on validation and Review to the 90\pct{} sensitivity threshold. It states on screen that it is educational and not diagnostic, and it does not store images. The quality module runs in the browser; the risk model and its thresholds, exported by the run of this version, are in \texttt{app/model/}. The thresholds are provisional until reviewed by biomedical engineering faculty, and the app says so. RETFound is used under its CC BY-NC 4.0 license, for non-commercial purposes.
+
+\subsection{Code and Data Availability}
+
+The code, the splits (\texttt{results/splits/}), the result CSV files (\texttt{results/model\_performance.csv}, \texttt{internal\_performance.csv}, \texttt{near\_duplicates.csv} and those of the no-exclusion analysis) and the scripts that generate the tables and figures are in the project repository~\cite{b23}. The images are not redistributed; each dataset is obtained from its original source.
+
+\section{Results}
+
+\subsection{Data Description}
+
+Fig.~\ref{fig:particiones} shows the images per split and class in EyePACS-AIROGS-light v2: 4000 per class in training and 385 per class in validation and in test. Fig.~\ref{fig:etiquetas} shows the label budget (40, 400 and 4000 images per class for 1, 10 and 100\pct) and the composition of PAPILA (333 healthy, 87 with glaucoma and 68 excluded suspects).
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/en/fig2_partitions.pdf}
+\caption{Images per split and class in EyePACS-AIROGS-light v2 (RG: referable glaucoma; NRG: non-referable).}
+\label{fig:particiones}
+\end{figure}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/en/fig3_labels_papila.pdf}
+\caption{(a) Label budget: images per class in each training fraction (a design calculation, not samples or results). (b) Composition of PAPILA; suspects are excluded from the test set.}
+\label{fig:etiquetas}
+\end{figure*}
+
+\subsection{Duplicates and Near-Duplicates}\label{sec:resdup}
+
+No exact MD5 duplicates were found among the 9960 images used (AIROGS-light v2 and PAPILA without suspects). The near-duplicate rule excluded 590 of the 770 internal test images (291 NRG and 299 RG) and 220 of the 420 PAPILA images (180 healthy and 40 with glaucoma). The primary analysis therefore uses 200 PAPILA images (47 with glaucoma) and 180 internal test images (86 RG). Section~\ref{sec:discfiltro} discusses this rule and Section~\ref{sec:sinexclusion} repeats the analysis without it.
+
+\subsection{Performance on PAPILA (Primary Outcome)}
+
+Table~\ref{tab:resultados} summarizes the AUC and the sensitivity at 95\pct{} specificity on PAPILA, and Fig.~\ref{fig:auc} shows the AUC by label fraction. Logistic regression on the full embedding was the best classifier in all six embedding--fraction combinations: with RETFound it reached an AUC of 0.829, 0.903 and 0.850 with 1, 10 and 100\pct{} of the labels, and with DINOv2, 0.814, 0.856 and 0.876. The classifiers on 4 to 8 principal components fell below; the best was the SVM-RBF on DINOv2 (0.800 with $q=8$ and 10\pct), and with RETFound and 100\pct{} the SVM-RBF stayed between 0.343 and 0.397. Sensitivity at 95\pct{} specificity was low with all classifiers: with logistic regression, between 0.260 and 0.302, with an achieved specificity between 0.933 and 1.000.
+
+\begin{table*}[!t]
+\caption{Results on PAPILA (external test, 200 images): mean $\pm$ SD over 5 seeds}
+\label{tab:resultados}
+\centering
+\footnotesize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{RETFound} & \multicolumn{3}{c}{DINOv2} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+\textit{Classifier} & 1\pct & 10\pct & 100\pct & 1\pct & 10\pct & 100\pct \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{AUC}} \\
+LR (full embedding) & 0.829 $\pm$ 0.050 & 0.903 $\pm$ 0.016 & 0.850 $\pm$ 0.000 & 0.814 $\pm$ 0.040 & 0.856 $\pm$ 0.028 & 0.876 $\pm$ 0.000 \\
+SVM-RBF ($q$=4) & 0.684 $\pm$ 0.066 & 0.435 $\pm$ 0.044 & 0.397 $\pm$ 0.000 & 0.727 $\pm$ 0.065 & 0.682 $\pm$ 0.046 & 0.664 $\pm$ 0.000 \\
+SVM-RBF ($q$=6) & 0.602 $\pm$ 0.105 & 0.549 $\pm$ 0.132 & 0.343 $\pm$ 0.000 & 0.769 $\pm$ 0.092 & 0.778 $\pm$ 0.009 & 0.756 $\pm$ 0.000 \\
+SVM-RBF ($q$=8) & 0.640 $\pm$ 0.099 & 0.589 $\pm$ 0.134 & 0.361 $\pm$ 0.000 & 0.784 $\pm$ 0.053 & 0.800 $\pm$ 0.016 & 0.708 $\pm$ 0.000 \\
+QSVM ($q$=4) & 0.606 $\pm$ 0.105 & 0.500 $\pm$ 0.090 & -- & 0.682 $\pm$ 0.081 & 0.634 $\pm$ 0.084 & -- \\
+QSVM ($q$=6) & 0.556 $\pm$ 0.058 & 0.466 $\pm$ 0.120 & -- & 0.655 $\pm$ 0.163 & 0.720 $\pm$ 0.046 & -- \\
+QSVM ($q$=8) & 0.505 $\pm$ 0.086 & 0.447 $\pm$ 0.116 & -- & 0.669 $\pm$ 0.120 & 0.706 $\pm$ 0.061 & -- \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Sensitivity at 95\pct{} specificity (threshold chosen on the AIROGS validation set)}} \\
+LR (full embedding) & 0.277 $\pm$ 0.394 & 0.302 $\pm$ 0.129 & 0.298 $\pm$ 0.000 & 0.260 $\pm$ 0.079 & 0.294 $\pm$ 0.065 & 0.277 $\pm$ 0.000 \\
+SVM-RBF ($q$=4) & 0.000 $\pm$ 0.000 & 0.204 $\pm$ 0.387 & 0.000 $\pm$ 0.000 & 0.102 $\pm$ 0.094 & 0.060 $\pm$ 0.049 & 0.064 $\pm$ 0.000 \\
+SVM-RBF ($q$=6) & 0.064 $\pm$ 0.064 & 0.183 $\pm$ 0.296 & 0.000 $\pm$ 0.000 & 0.234 $\pm$ 0.233 & 0.204 $\pm$ 0.107 & 0.298 $\pm$ 0.000 \\
+SVM-RBF ($q$=8) & 0.060 $\pm$ 0.133 & 0.277 $\pm$ 0.382 & 0.021 $\pm$ 0.000 & 0.277 $\pm$ 0.199 & 0.285 $\pm$ 0.073 & 0.404 $\pm$ 0.000 \\
+QSVM ($q$=4) & 0.051 $\pm$ 0.114 & 0.315 $\pm$ 0.355 & -- & 0.072 $\pm$ 0.078 & 0.064 $\pm$ 0.040 & -- \\
+QSVM ($q$=6) & 0.000 $\pm$ 0.000 & 0.004 $\pm$ 0.010 & -- & 0.153 $\pm$ 0.202 & 0.153 $\pm$ 0.102 & -- \\
+QSVM ($q$=8) & 0.000 $\pm$ 0.000 & 0.068 $\pm$ 0.152 & -- & 0.128 $\pm$ 0.107 & 0.170 $\pm$ 0.104 & -- \\
+\bottomrule
+\multicolumn{7}{@{}p{0.95\textwidth}@{}}{With 100\pct{} of the labels the five seeds use the same subset, hence the SD is 0. The QSVM is evaluated only with 1\pct{} and 10\pct. Generated from \texttt{results/model\_performance.csv} by \texttt{src/make\_tables.py}.}
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/en/fig4_auc_papila.pdf}
+\caption{AUC on PAPILA by label fraction (mean $\pm$ SD over 5 seeds). PCA-$q$ denotes the number of principal components (and of qubits in the QSVM).}
+\label{fig:auc}
+\end{figure*}
+
+Table~\ref{tab:pareadas} gives the per-seed paired differences, with the same training subset. With logistic regression, RETFound outperformed DINOv2 with 1\pct{} ($+0.015 \pm 0.038$) and 10\pct{} ($+0.047 \pm 0.032$) and fell below it with 100\pct{} ($-0.025$). The QSVM fell below the SVM-RBF in 11 of the 12 embedding, fraction and $q$ combinations; the only positive difference ($+0.065 \pm 0.102$) was with RETFound, $q=4$ and 10\pct. Table~\ref{tab:lr100} gives the 95\pct{} bootstrap confidence intervals with 100\pct{} of the labels.
+
+\begin{table}[!t]
+\caption{Paired AUC differences on PAPILA (mean $\pm$ SD over 5 seeds)}
+\label{tab:pareadas}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textit{Contrast} & 1\pct & 10\pct & 100\pct \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{RETFound -- DINOv2 (logistic regression)}} \\
+LR & $+$0.015 $\pm$ 0.038 & $+$0.047 $\pm$ 0.032 & $-$0.025 $\pm$ 0.000 \\
+\multicolumn{4}{@{}l}{\textit{QSVM -- SVM-RBF}} \\
+DINOv2, $q$=4 & $-$0.045 $\pm$ 0.060 & $-$0.047 $\pm$ 0.079 & -- \\
+RETFound, $q$=4 & $-$0.079 $\pm$ 0.065 & $+$0.065 $\pm$ 0.102 & -- \\
+DINOv2, $q$=6 & $-$0.114 $\pm$ 0.095 & $-$0.058 $\pm$ 0.039 & -- \\
+RETFound, $q$=6 & $-$0.046 $\pm$ 0.098 & $-$0.083 $\pm$ 0.079 & -- \\
+DINOv2, $q$=8 & $-$0.115 $\pm$ 0.100 & $-$0.093 $\pm$ 0.055 & -- \\
+RETFound, $q$=8 & $-$0.135 $\pm$ 0.065 & $-$0.143 $\pm$ 0.111 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\caption{Logistic regression with 100\pct{} of the labels}
+\label{tab:lr100}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textit{Test} & \textit{Embedding} & \textit{AUC [95\pct{} CI]} & \textit{Sens.} & \textit{Spec.} & \textit{n (pos.)} \\
+\midrule
+PAPILA & RETFound & 0.850 [0.785, 0.902] & 0.298 & 0.993 & 200 (47) \\
+PAPILA & DINOv2 & 0.876 [0.816, 0.926] & 0.277 & 1.000 & 200 (47) \\
+AIROGS & RETFound & 0.917 [0.879, 0.955] & 0.791 & 0.894 & 180 (86) \\
+AIROGS & DINOv2 & 0.878 [0.828, 0.924] & 0.605 & 0.851 & 180 (86) \\
+\bottomrule
+\multicolumn{6}{@{}p{0.95\columnwidth}@{}}{Sens.: sensitivity with the 95\pct{} specificity threshold chosen on validation. Spec.: specificity achieved on the test set. Bootstrap CI over images (1000 resamples).}
+\end{tabular}
+\end{table}
+
+\subsection{Internal Test and No-Exclusion Analysis}\label{sec:sinexclusion}
+
+On the internal AIROGS test set (secondary), logistic regression reached an AUC of 0.779, 0.880 and 0.917 with RETFound and 0.771, 0.850 and 0.878 with DINOv2 (1, 10 and 100\pct). Without excluding near-duplicates, on PAPILA (420 images, 87 with glaucoma) logistic regression obtained 0.784, 0.869 and 0.824 with RETFound and 0.763, 0.806 and 0.814 with DINOv2; the paired RETFound -- DINOv2 differences were $+0.021 \pm 0.034$, $+0.063 \pm 0.027$ and $+0.010$, and the QSVM remained below the SVM-RBF in 11 of the 12 comparisons. The full tables of both analyses are in \texttt{paper/tables/} of the repository~\cite{b23}.
+
+\section{Discussion}
+
+\subsection{Answers to the Research Questions}
+
+\textbf{RETFound versus DINOv2 by label budget.} With logistic regression, RETFound's advantage on PAPILA does not grow monotonically as labels are reduced: it is largest with 10\pct{} ($+0.047 \pm 0.032$), smaller than the seed-to-seed spread with 1\pct{} ($+0.015 \pm 0.038$) and negative with 100\pct{} ($-0.025$). Without the near-duplicate exclusion, the pattern holds with 1\pct{} and 10\pct{} ($+0.021$ and $+0.063$), and with 100\pct{} the difference is small and changes sign ($+0.010$). Retinal pretraining helps with few labels, but with all of them a general model of the same size matches it, in line with what was observed when fine-tuning both models~\cite{b5}.
+
+\textbf{Internal versus external test.} With 100\pct{} of the labels, RETFound outperforms DINOv2 on the internal test (0.917 vs.\ 0.878) but not on PAPILA (0.850 vs.\ 0.876). RETFound's advantage is lost outside EyePACS, which is consistent with a possible overlap with its pretraining data (Section~\ref{sec:limitaciones}), although on PAPILA the intervals of both models overlap (Table~\ref{tab:lr100}).
+
+\textbf{QSVM versus SVM-RBF.} The QSVM fell below the tuned SVM-RBF in 11 of 12 combinations, and the only positive difference is smaller than its seed-to-seed spread: it is a tie or a disadvantage, as in previous benchmarks~\cite{b8}, \cite{b9}. Moreover, both fall well below logistic regression on the full embedding, and with RETFound the SVM-RBF with 100\pct{} falls below chance (0.343 to 0.397): the first principal components of RETFound do not retain the glaucoma signal. In this setting, reducing the embedding to a few components, which is what a simulable QSVM requires, matters more than the choice of kernel.
+
+\subsection{Threshold and Near-Duplicate Rule}\label{sec:discfiltro}
+
+\textbf{Threshold.} The 95\pct{} specificity threshold chosen on the AIROGS validation set was conservative on PAPILA: with logistic regression the achieved specificity was between 0.933 and 1.000 and sensitivity did not exceed 0.302. On the internal test, the same threshold gave a sensitivity of 0.791 with RETFound and a specificity of 0.894. Changes in camera, population and class definition shift the scores, so a fixed threshold does not transfer across centers; for screening it would have to be recalibrated with local data.
+
+\textbf{Near-duplicate rule.} The cosine $\geq 0.95$ rule on RETFound embeddings excluded 220 of the 420 PAPILA images, even though PAPILA does not share its origin with EyePACS. The median maximum similarity to the training set was 0.951 on PAPILA, and the same rule on DINOv2 embeddings excludes no PAPILA image (and 167 internal test images, versus 590). The rule thus mainly measures the concentration of the RETFound embedding space rather than copies of the same eye; on the internal test, the fact that DINOv2 also flags images suggests that there are indeed very similar photos across splits there. Since the conclusions with 1\pct{} and 10\pct{} hold without the exclusion, the main finding does not depend on this rule, but the similarity threshold should be calibrated for each model.
+
+\subsection{Limitations}\label{sec:limitaciones}
+
+\begin{itemize}
+\item \textbf{No patient identifier in AIROGS-light v2.} The published split was kept, but both eyes of a person may be in training and in test. This may inflate the internal test; the external test is not affected. Detecting this leakage without identifiers is an open problem, and the near-duplicate control does not eliminate it.
+\item \textbf{Possible overlap with RETFound pretraining.} RETFound was partly pretrained on Kaggle EyePACS images~\cite{b3}, the same source as AIROGS and EyeQ. If images are shared, RETFound is favored on the internal test. This is why the main conclusion relies on an external test set that does not come from EyePACS.
+\item \textbf{The QSVM is simulated.} It was not run on quantum hardware; the results say nothing about noise or real cost.
+\item \textbf{Few seeds and a small test set.} Five seeds give an idea of the spread, not a strong statistical test. With 100\pct{} of the labels the five seeds share the subset, so their spread reflects only the classifier. PAPILA is small, so the external test intervals are wide. In addition, the bootstrap resamples images rather than patients; since PAPILA provides two eyes per patient, it may underestimate the uncertainty.
+\item \textbf{Source labels.} The RG/NRG and ARMD labels are those published by each dataset; they were not re-adjudicated. The definition of ``healthy'' varies across public datasets, so NRG (non-referable) and PAPILA's ``healthy'' (clinical diagnosis) are not equivalent, and the label shift between training and external test may affect performance.
+\item \textbf{Near-duplicate rule and effective size.} The rule fixed in the protocol left 200 PAPILA images (47 with glaucoma) in the primary analysis, which widens the intervals. The no-exclusion analysis was added after seeing the excluded proportion, so it is reported as secondary.
+\item \textbf{A single local run.} The embeddings were extracted once on a GTX 1060 GPU in single precision; a different GPU or precision may slightly change the last decimals.
+\end{itemize}
+
+\section{Conclusions and Future Work}
+
+\textbf{General objective.} On PAPILA, the best option was logistic regression on the full embedding: RETFound performed better with few labels (AUC 0.903 with 10\pct) and DINOv2 matched or outperformed it with all labels (0.876 vs.\ 0.850). The classifiers on 4 to 8 principal components, classical or quantum, fell below.
+
+\textbf{Specific objective 1.} With logistic regression, the AUC on PAPILA was 0.829, 0.903 and 0.850 for RETFound and 0.814, 0.856 and 0.876 for DINOv2 with 1, 10 and 100\pct{} of the labels. Sensitivity at 95\pct{} specificity ranged from 0.260 to 0.302, because the threshold fixed on AIROGS did not transfer to PAPILA.
+
+\textbf{Specific objective 2.} The simulated QSVM did not outperform the SVM-RBF tuned with the same subset, dimension and budget: it fell below in 11 of 12 paired comparisons, and the only positive difference is within the seed-to-seed spread.
+
+\textbf{Specific objective 3.} Achieved: there were no exact duplicates among the images used, the near-duplicate rule was applied and reported (590 internal test images and 220 PAPILA images) together with a no-exclusion analysis, and the code, splits, results and educational app are published.
+
+\textbf{Future work.} Remaining items are: (i) recalibrating the threshold with data from the center where it is used and testing it on another external test set; (ii) calibrating the near-duplicate rule for each model, for example with verified pairs; (iii) evaluating kernels on more components or on the full embedding; (iv) AMD with an external test set; (v) a lightweight quality model trained on EyeQ and run in the browser; (vi) calibrating the probabilities and validating any heat map with sanity checks; (vii) a patient-level split in training; (viii) the QSVM on real hardware; and (ix) clinical validation of the thresholds.
+
+\begin{thebibliography}{00}
+\bibitem{b1} X. C. Ling et al., ``Deep learning in glaucoma detection and progression prediction: A systematic review and meta-analysis,'' \textit{Biomedicines}, vol. 13, no. 2, Art. no. 420, 2025, doi: 10.3390/biomedicines13020420.
+\bibitem{b2} X. Qian et al., ``External validation of a deep learning detection system for glaucomatous optic neuropathy: A real-world multicentre study,'' \textit{Eye}, vol. 37, no. 18, pp. 3813--3818, 2023, doi: 10.1038/s41433-023-02622-9.
+\bibitem{b3} Y. Zhou et al., ``A foundation model for generalizable disease detection from retinal images,'' \textit{Nature}, vol. 622, no. 7981, pp. 156--163, 2023, doi: 10.1038/s41586-023-06555-x.
+\bibitem{b4} M. Oquab et al., ``DINOv2: Learning robust visual features without supervision,'' \textit{Trans. Mach. Learn. Res.}, 2024, arXiv:2304.07193.
+\bibitem{b5} Q. Hou et al., ``Can a natural image-based foundation model outperform a retina-specific model in detecting ocular and systemic diseases?'' \textit{Ophthalmol. Sci.}, vol. 6, no. 1, Art. no. 100923, 2026, doi: 10.1016/j.xops.2025.100923.
+\bibitem{b6} V. Havl\'{\i}\v{c}ek et al., ``Supervised learning with quantum-enhanced feature spaces,'' \textit{Nature}, vol. 567, no. 7747, pp. 209--212, 2019, doi: 10.1038/s41586-019-0980-2.
+\bibitem{b7} M. Schuld and N. Killoran, ``Quantum machine learning in feature Hilbert spaces,'' \textit{Phys. Rev. Lett.}, vol. 122, no. 4, Art. no. 040504, 2019, doi: 10.1103/PhysRevLett.122.040504.
+\bibitem{b8} J. Bowles, S. Ahmed, and M. Schuld, ``Better than classical? The subtle art of benchmarking quantum machine learning models,'' arXiv:2403.07059, 2024.
+\bibitem{b9} M. U. Hashmi, M. A. Hashmi, M. Ali, and R. Sarwar, ``Do quantum kernels improve medical image classification? A leakage-controlled benchmark against classical RBF-SVM,'' \textit{J. Imaging Inform. Med.}, 2026, doi: 10.1007/s10278-026-02270-x.
+\bibitem{b10} J. I. Orlando et al., ``REFUGE challenge: A unified framework for evaluating automated methods for glaucoma assessment from fundus photographs,'' \textit{Med. Image Anal.}, vol. 59, Art. no. 101570, 2020, doi: 10.1016/j.media.2019.101570.
+\bibitem{b11} C. de Vente et al., ``AIROGS: Artificial intelligence for robust glaucoma screening challenge,'' \textit{IEEE Trans. Med. Imag.}, vol. 43, no. 1, pp. 542--557, 2024, doi: 10.1109/TMI.2023.3313786.
+\bibitem{b12} B. Chuter et al., ``Evaluating a foundation artificial intelligence model for glaucoma detection using color fundus photographs,'' \textit{Ophthalmol. Sci.}, vol. 5, no. 1, Art. no. 100623, 2025, doi: 10.1016/j.xops.2024.100623.
+\bibitem{b13} H. Fu et al., ``Evaluation of retinal image quality assessment networks in different color-spaces,'' in \textit{Proc. Med. Image Comput. Comput.-Assist. Intervent. (MICCAI)}, 2019, arXiv:1907.05345.
+\bibitem{b14} A. Howard et al., ``Searching for MobileNetV3,'' in \textit{Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)}, 2019, pp. 1314--1324, doi: 10.1109/ICCV.2019.00140.
+\bibitem{b15} S. Thanasilp, S. Wang, M. Cerezo, and Z. Holmes, ``Exponential concentration in quantum kernel methods,'' \textit{Nat. Commun.}, vol. 15, Art. no. 5200, 2024, doi: 10.1038/s41467-024-49287-w.
+\bibitem{b16} G. U\c{c}ar, ``Measuring data leakage in the absence of patient identifiers: A public kidney CT benchmark and a transferable screen,'' \textit{J. Imaging Inform. Med.}, 2026, doi: 10.1007/s10278-026-02430-z.
+\bibitem{b17} A. S. Tejani et al., ``Checklist for artificial intelligence in medical imaging (CLAIM): 2024 update,'' \textit{Radiol. Artif. Intell.}, vol. 6, no. 4, Art. no. e240300, 2024, doi: 10.1148/ryai.240300.
+\bibitem{b18} R. Kiefer, ``Glaucoma dataset: EyePACS-AIROGS-light-V2,'' Kaggle, 2023. [Online]. Available: \url{https://www.kaggle.com/datasets/deathtrooper/glaucoma-dataset-eyepacs-airogs-light-v2}
+\bibitem{b19} O. Kovalyk, J. Morales-Sánchez, R. Verdú-Monedero, I. Sellés-Navarro, A. Palazón-Cabanes, and J.-L. Sancho-Gómez, ``PAPILA: Dataset with fundus images and clinical data of both eyes of the same patient for glaucoma assessment,'' \textit{Sci. Data}, vol. 9, Art. no. 291, 2022, doi: 10.1038/s41597-022-01388-1.
+\bibitem{b20} A. Diaz-Pinto, S. Morales, V. Naranjo, T. Köhler, J. M. Mossi, and A. Navea, ``CNNs for automatic glaucoma assessment using fundus images: An extensive validation,'' \textit{Biomed. Eng. Online}, vol. 18, Art. no. 29, 2019, doi: 10.1186/s12938-019-0649-y.
+\bibitem{b21} S. Pachade et al., ``Retinal fundus multi-disease image dataset (RFMiD),'' IEEE DataPort, 2020. [Online]. Available: \url{https://doi.org/10.21227/s3g7-st65}
+\bibitem{b22} H. Fang et al., ``ADAM challenge: Detecting age-related macular degeneration from fundus images,'' \textit{IEEE Trans. Med. Imag.}, vol. 41, no. 10, pp. 2828--2847, 2022, doi: 10.1109/TMI.2022.3172773.
+\bibitem{b23} G. S. Montaño Cruz, F. S. García Lavado, and F. J. Ramírez La Torre, ``Paper-tamizaje-de-glaucoma-con-retina-RETFound-y-QSVM,'' GitHub repository, 2026. [Online]. Available: \url{https://github.com/sammyragarcia/Paper-tamizaje-de-glaucoma-con-retina-RETFound-y-QSVM}
+\end{thebibliography}
+
+\end{document}

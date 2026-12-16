@@ -4,6 +4,8 @@ Repositorio del preprint *Embeddings de RETFound y kernels cuánticos simulados 
 
 - **Paper final (PDF, plantilla IEEE):** [`paper/latex/preprint.pdf`](paper/latex/preprint.pdf). Fuente LaTeX en [`paper/latex/preprint.tex`](paper/latex/preprint.tex), versión Markdown en [`paper/preprint.md`](paper/preprint.md) y Word en [`paper/export/preprint.docx`](paper/export/preprint.docx).
 - **Figuras del paper:** [`paper/latex/figures/`](paper/latex/figures/) (Fig. 1 protocolo, Fig. 2 particiones de AIROGS-light v2, Fig. 3 presupuesto de etiquetas y composición de PAPILA, Fig. 4 AUC en PAPILA, copiada de `results/model_figures/`).
+- **Versión en inglés:** [`paper/latex/preprint_en.pdf`](paper/latex/preprint_en.pdf) (fuente `preprint_en.tex`, figuras en `paper/latex/figures/en/` generadas por `src/make_paper_figures_en.py` y `src/plot_model_comparisons.py --lang en`).
+- **Póster A0 (Paper Symposium '26):** [`poster/POSTER_GRUPO_13.pdf`](poster/POSTER_GRUPO_13.pdf). Fuente `poster/poster.html`; figura de `src/make_poster_figures.py`; exportar con `pwsh poster/build_poster.ps1`.
 - **Demo en línea de la app (educativa, no diagnóstica):** <https://tamizaje-glaucoma-demo.pages.dev>. La revisión de calidad funciona con cualquier foto, en el navegador; el semáforo de riesgo se muestra para las 4 fotos de ejemplo con el resultado del modelo real (`app/static/ejemplos/resultados.json`, generado por `app/build_demo.py`). La app completa, con el modelo en vivo para cualquier foto, corre con `uvicorn app.server:app --port 8000` (ver `docs/EJECUCION.md`).
 - **Estado:** experimentos ejecutados (15 dic 2026) con `src/pipeline.py` en una GTX 1060. Todas las cifras del paper salen de los CSV de `results/` a través de las tablas de [`paper/tables/`](paper/tables/).
 

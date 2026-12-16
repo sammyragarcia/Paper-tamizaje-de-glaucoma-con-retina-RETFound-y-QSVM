@@ -35,13 +35,36 @@ LABEL_FRACTIONS = {0.01, 0.10, 1.00}
 QSVM_FRACTIONS = {0.01, 0.10}
 COLORS = {"RETFound": "#0072B2", "DINOv2": "#D55E00"}
 TITLES = {"LogisticRegression": "Regresión logística", "SVM_RBF": "SVM-RBF", "QSVM": "QSVM"}
+# Figure text per language; "es" is the default used by the Spanish paper.
+LABELS = {
+    "es": {
+        "titles": TITLES,
+        "auc": "AUC en el test",
+        "sensitivity": "Sensibilidad a especificidad fija",
+        "xlabel": "Fracción de etiquetas",
+        "external": "test externo",
+        "target": "especificidad objetivo",
+    },
+    "en": {
+        "titles": {
+            "LogisticRegression": "Logistic regression",
+            "SVM_RBF": "SVM-RBF",
+            "QSVM": "QSVM",
+        },
+        "auc": "Test AUC",
+        "sensitivity": "Sensitivity at fixed specificity",
+        "xlabel": "Label fraction",
+        "external": "external test",
+        "target": "target specificity",
+    },
+}
 PCA_LINE_STYLES = {
     0: "-",
     4: "-",
     5: "--",
     6: "-.",
     7: ":",
-    8: (0, (5, 1)),
+    8: ":",
 }
 GROUP_COLUMNS = [
     "task",
@@ -236,15 +259,16 @@ def safe_name(value):
     return re.sub(r"[^a-z0-9]+", "_", str(value).lower()).strip("_")
 
 
-def plot_metric(summary, task, test_dataset, metric, output_dir):
+def plot_metric(summary, task, test_dataset, metric, output_dir, lang="es"):
+    text = LABELS[lang]
     classifiers = ["LogisticRegression", "SVM_RBF", "QSVM"]
     fractions = [0.01, 0.10, 1.00]
     metric_info = {
-        "auc": ("test_auc_mean", "test_auc_sd", "AUC en el test"),
+        "auc": ("test_auc_mean", "test_auc_sd", text["auc"]),
         "sensitivity": (
             "sensitivity_mean",
             "sensitivity_sd",
-            "Sensibilidad a especificidad fija",
+            text["sensitivity"],
         ),
     }
     mean_column, sd_column, y_label = metric_info[metric]
@@ -286,9 +310,9 @@ def plot_metric(summary, task, test_dataset, metric, output_dir):
                     capsize=2,
                     label=label,
                 )
-        axis.set_title(TITLES.get(classifier, classifier))
+        axis.set_title(text["titles"].get(classifier, classifier))
         axis.set_xticks(np.arange(3), ["1%", "10%", "100%"])
-        axis.set_xlabel("Fracción de etiquetas")
+        axis.set_xlabel(text["xlabel"])
         axis.grid(axis="y", alpha=0.2, linewidth=0.5)
         axis.set_axisbelow(True)
     axes[0].legend(frameon=False, fontsize=6.5)
@@ -298,13 +322,13 @@ def plot_metric(summary, task, test_dataset, metric, output_dir):
     axes[0].set_ylabel(y_label)
     if metric == "sensitivity":
         figure.suptitle(
-            f"{task.title()} — test externo: {test_dataset} "
-            f"(especificidad objetivo {target_specificity[0]:.0%})",
+            f"{task.title()} — {text['external']}: {test_dataset} "
+            f"({text['target']} {target_specificity[0]:.0%})",
             y=1.04,
         )
     else:
         figure.suptitle(
-            f"{task.title()} — test externo: {test_dataset}", y=1.04
+            f"{task.title()} — {text['external']}: {test_dataset}", y=1.04
         )
     figure.tight_layout()
     filename = f"model_{metric}_{safe_name(task)}_{safe_name(test_dataset)}"
@@ -416,6 +440,12 @@ def main():
         type=Path,
         default=Path("results") / "paper_figures",
     )
+    parser.add_argument(
+        "--lang",
+        choices=sorted(LABELS),
+        default="es",
+        help="Language of the figure text (default: es).",
+    )
     args = parser.parse_args()
     frame = validate_metrics(load_metrics(args.input))
     summary = summarize_metrics(frame)
@@ -438,7 +468,9 @@ def main():
         index=False, name=None
     ):
         for metric in ["auc", "sensitivity"]:
-            plot_metric(summary, task, test_dataset, metric, args.output_dir)
+            plot_metric(
+                summary, task, test_dataset, metric, args.output_dir, lang=args.lang
+            )
     print(f"Model comparison plots written to {args.output_dir}")
     print("Means/SDs and paired RETFound–DINOv2, QSVM–SVM effects are saved.")
 

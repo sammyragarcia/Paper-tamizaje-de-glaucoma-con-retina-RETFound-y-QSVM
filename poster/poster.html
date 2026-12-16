@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Póster Paper Symposium '26 · Equipo 13</title>
+<!-- Póster A0 vertical (841 × 1189 mm). Exportar a PDF con poster/build_poster.ps1.
+     Cifras copiadas de paper/tables/*.md y results/splits/partition_audit.json. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Oswald:wght@600&display=block" rel="stylesheet">
+<style>
+  @page { size: 841mm 1189mm; margin: 0; }
+  :root { --morado: #3A00F3; --naranja: #FAA419; --negro: #141414; --gris: #F4F4F4; --texto: #1A1A1A; --sec: #5A5A5A; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 841mm; height: 1189mm; }
+  body { font-family: "Noto Sans", sans-serif; color: var(--texto); font-size: 30pt; line-height: 1.32;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; position: relative; overflow: hidden; }
+  .m { padding: 0 25.5mm; }
+
+  /* Cabecera (zona fija) */
+  header { background: var(--morado); color: #fff; }
+  header img.logos { display: block; width: 841mm; }
+  header .titulo { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 74pt; line-height: 1.12;
+                   letter-spacing: -0.5pt; margin-top: 2mm; }
+  header .autores { font-size: 36pt; margin-top: 9mm; }
+  header .autores sup, header .afil sup { color: var(--naranja); font-size: 60%; }
+  header .afil { font-size: 24pt; margin-top: 3mm; padding-bottom: 12mm; opacity: .95; }
+  .linea { height: 3.4mm; background: var(--naranja); }
+
+  /* Idea clave (zona fija) */
+  .idea { background-color: var(--gris);
+          background-image: linear-gradient(#e6e6e6 1px, transparent 1px), linear-gradient(90deg, #e6e6e6 1px, transparent 1px);
+          background-size: 9mm 9mm; display: flex; align-items: center; gap: 10mm; padding-top: 11mm; padding-bottom: 11mm; }
+  .idea .frase { flex: 1; }
+  .etiqueta { display: inline-block; font-family: "Oswald", sans-serif; font-weight: 600; font-size: 22pt; letter-spacing: 2pt;
+              background: var(--negro); color: #fff; padding: 1mm 4mm; border-radius: 1.5mm; }
+  .idea .frase p { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 36pt; line-height: 1.22; margin-top: 5mm; }
+  .kpi { width: 108mm; min-height: 66mm; border: 0.6mm solid var(--negro); border-radius: 3mm; background: #fff; padding: 5mm 6mm; }
+  .kpi.n { background: var(--negro); color: #fff; }
+  .kpi b { display: block; font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 64pt; line-height: 1.05; }
+  .kpi span { display: block; font-size: 21pt; line-height: 1.25; margin-top: 2mm; }
+
+  /* Cuerpo libre */
+  main { display: grid; grid-template-columns: 262mm 1fr; column-gap: 12mm; padding-top: 13mm; }
+  h2 { font-family: "Montserrat", sans-serif; font-weight: 800; color: var(--morado); font-size: 50pt; line-height: 1.1;
+       padding-bottom: 3.5mm; border-bottom: 0.7mm solid var(--negro); margin-bottom: 6mm; display: flex; align-items: center; gap: 5mm; }
+  h2::before { content: ""; width: 6mm; height: 6mm; border-radius: 50%; background: var(--naranja); flex: none; }
+  section { margin-bottom: 9mm; }
+  p + p { margin-top: 4mm; }
+  ul { list-style: none; }
+  li { position: relative; padding-left: 9mm; }
+  li + li { margin-top: 3mm; }
+  li::before { content: ""; position: absolute; left: 1mm; top: 0.62em; width: 3.2mm; height: 3.2mm; border-radius: 50%; background: currentColor; }
+  .brecha { margin-top: 5mm; padding: 4mm 5mm; border-left: 2mm solid var(--naranja); background: #FFF6E6; }
+  .cap { font-size: 22pt; line-height: 1.3; color: var(--sec); margin-top: 3mm; }
+  .cap b { color: var(--texto); }
+
+  /* Fig. 1: protocolo en pasos */
+  .pasos { background: var(--gris); border-radius: 3mm; padding: 6mm 5mm; }
+  .paso { display: flex; gap: 5mm; align-items: flex-start; }
+  .paso + .paso { margin-top: 4mm; }
+  .num { flex: none; width: 15mm; height: 15mm; border-radius: 50%; background: var(--morado); color: #fff;
+         font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 30pt; display: flex; align-items: center; justify-content: center; }
+  .paso.final .num { background: var(--naranja); color: var(--negro); }
+  .paso h4 { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 30pt; line-height: 1.15; }
+  .paso p { font-size: 28pt; line-height: 1.25; margin-top: 1mm; }
+
+  /* Resultados */
+  .fig2 { width: 100%; display: block; }
+  .fila { display: grid; grid-template-columns: 1fr 1fr; column-gap: 12mm; }
+  table { width: 100%; border-collapse: separate; border-spacing: 0; border: 0.6mm solid var(--morado); border-radius: 2.5mm; overflow: hidden; font-size: 28pt; }
+  th { background: var(--morado); color: #fff; text-align: left; padding: 3mm 4mm; font-weight: 700; }
+  td { padding: 3mm 4mm; border-top: 0.3mm solid #ddd; }
+  td.c, th.c { text-align: right; }
+  table.t2 td { font-size: 28pt; line-height: 1.25; vertical-align: top; }
+  table.t2 td:first-child { width: 33%; }
+  tr.dest td { background: #EFEAFE; font-weight: 700; }
+  .ttab { text-align: center; margin-bottom: 3mm; }
+  .ttab b { display: block; font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 24pt; letter-spacing: 1pt; }
+  .ttab span { font-variant: small-caps; font-size: 23pt; color: var(--sec); }
+  .hallazgo { background: var(--morado); color: #fff; border-radius: 3mm; padding: 6mm 7mm; margin-top: 7mm; }
+  .hallazgo .lab { font-family: "Oswald", sans-serif; font-weight: 600; font-size: 22pt; letter-spacing: 2pt; color: var(--naranja); }
+  .hallazgo p { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 34pt; line-height: 1.22; margin-top: 2mm; }
+  .conclu { background: var(--morado); color: #fff; border-radius: 3mm; padding: 7mm 8mm; }
+  .conclu h2 { color: #fff; border-color: #fff; }
+  .conclu .tf { border-top: 0.4mm solid rgba(255,255,255,.5); margin-top: 6mm; padding-top: 5mm; }
+  .conclu .tf b { font-family: "Montserrat", sans-serif; font-size: 30pt; }
+  .limit { margin-top: 6mm; padding: 4mm 5mm; background: var(--gris); border-radius: 2.5mm; font-size: 28pt; line-height: 1.28; }
+  .limit b { font-family: "Montserrat", sans-serif; }
+  .recursos { display: flex; gap: 7mm; align-items: center; background: var(--negro); color: #fff; border-radius: 3mm; padding: 6mm 7mm; margin-top: 9mm; }
+  .recursos img { width: 52mm; height: 52mm; flex: none; }
+  .recursos .lab { font-family: "Oswald", sans-serif; font-weight: 600; font-size: 22pt; letter-spacing: 2pt; color: var(--naranja); }
+  .recursos p { font-size: 28pt; line-height: 1.25; margin-top: 1mm; }
+
+  /* Referencias (zona fija) */
+  .refs { position: absolute; left: 0; right: 0; bottom: 78mm; }
+  .refs .cont { border-top: 0.6mm solid var(--negro); padding-top: 6mm; display: grid; grid-template-columns: 1fr 172mm; column-gap: 14mm; }
+  .refs h3 { font-family: "Montserrat", sans-serif; font-weight: 800; color: var(--morado); font-size: 34pt; margin-bottom: 3mm; }
+  .refs ol { list-style: none; font-size: 17pt; line-height: 1.3; columns: 2; column-gap: 10mm; }
+  .refs ol li { padding-left: 11mm; break-inside: avoid; margin: 0 0 2mm 0; }
+  .refs ol li::before { content: attr(data-n); background: none; width: auto; height: auto; top: 0; left: 0; font-weight: 700; border-radius: 0; }
+  .refs .agr h4 { font-family: "Montserrat", sans-serif; font-size: 24pt; margin-bottom: 2mm; }
+  .refs .agr p { font-size: 19pt; line-height: 1.3; color: var(--sec); }
+
+  /* Pie (zona fija) */
+  footer { position: absolute; left: 0; right: 0; bottom: 0; height: 70mm; background: var(--morado); border-top: 3.4mm solid var(--naranja);
+           display: flex; align-items: center; justify-content: space-between; }
+  footer .qr { display: flex; align-items: center; gap: 6mm; color: #fff; }
+  footer .qr img { width: 54mm; height: 54mm; }
+  footer .qr p { font-size: 22pt; line-height: 1.3; }
+  footer .qr b { font-family: "Montserrat", sans-serif; font-size: 26pt; }
+  footer img.pucp { height: 31mm; }
+</style>
+</head>
+<body>
+
+<header>
+  <img class="logos" src="assets/cabecera.png" alt="IEEE · IEEE Computer Society PUCP · Paper Symposium '26">
+  <div class="m">
+    <div class="titulo">Embeddings de RETFound y kernels cuánticos simulados para el tamizaje de glaucoma con pocas etiquetas</div>
+    <div class="autores">Giano Sebastian Montaño Cruz<sup>1</sup>, Francesca Sammyra García Lavado<sup>1</sup>, Fernando Jaime Ramírez La Torre<sup>1</sup></div>
+    <div class="afil"><sup>1</sup>IEEE Computer Society PUCP, Pontificia Universidad Católica del Perú · a20212662@pucp.edu.pe · a20216533@pucp.edu.pe · a20201858@pucp.edu.pe</div>
+  </div>
+</header>
+<div class="linea"></div>
+
+<div class="idea m">
+  <div class="frase">
+    <span class="etiqueta">IDEA CLAVE</span>
+    <p>Con 800 fotos etiquetadas, un modelo de retina detecta glaucoma en un hospital externo mejor que uno general; el kernel cuántico no supera al clásico.</p>
+  </div>
+  <div class="kpi"><b>0,903</b><span>AUC en PAPILA (test externo), RETFound con 10&nbsp;% de etiquetas</span></div>
+  <div class="kpi"><b>+0,047</b><span>AUC de RETFound sobre DINOv2 con 10&nbsp;% de etiquetas</span></div>
+  <div class="kpi n"><b>9960</b><span>fotos de fondo de ojo analizadas</span></div>
+</div>
+
+<main class="m">
+  <!-- Columna izquierda -->
+  <div>
+    <section>
+      <h2>Introducción</h2>
+      <p>El glaucoma daña el nervio óptico sin dar síntomas y la visión perdida no se recupera. La IA lo detecta en fotos de fondo de ojo [1], pero necesita muchas etiquetas de oftalmólogos, que son caras.</p>
+      <div class="brecha"><b>Brecha.</b> ¿Un modelo entrenado en retina (RETFound [2]) rinde más que uno general (DINOv2 [3]) con pocas etiquetas? ¿Un kernel cuántico [4] aporta frente a uno clásico bien ajustado [5]?</div>
+    </section>
+
+    <section>
+      <h2>Metodología</h2>
+      <div class="pasos">
+        <div class="paso"><div class="num">1</div><div><h4>Datos</h4><p>Entrenar: EyePACS-AIROGS-light v2 [6]. Test externo: PAPILA [7], otro país y otra cámara.</p></div></div>
+        <div class="paso"><div class="num">2</div><div><h4>Embeddings congelados</h4><p>RETFound y DINOv2 (ViT-L), sin reentrenar.</p></div></div>
+        <div class="paso"><div class="num">3</div><div><h4>Control de fuga</h4><p>Duplicados exactos (MD5) y casi-duplicados (coseno ≥ 0,95).</p></div></div>
+        <div class="paso"><div class="num">4</div><div><h4>Clasificadores</h4><p>Regresión logística; SVM-RBF vs. QSVM (4–8 qubits), mismo presupuesto.</p></div></div>
+        <div class="paso final"><div class="num">5</div><div><h4>Evaluación</h4><p>AUC y sensibilidad a 95&nbsp;% de especificidad; umbral fijado antes del test.</p></div></div>
+      </div>
+      <p class="cap"><b>Fig. 1.</b> Protocolo: umbral e hiperparámetros se eligen en validación; PAPILA solo se usa al final.</p>
+    </section>
+
+    <section>
+      <h2>Discusión</h2>
+      <ul>
+        <li>El preentrenamiento en retina ayuda con pocas etiquetas; con todas, un modelo general lo iguala.</li>
+        <li>Reducir a 4–8 componentes, lo que exige un QSVM simulable, pierde la señal: pesa más que el kernel.</li>
+        <li>El umbral de AIROGS no se traslada a PAPILA (sensibilidad ≤ 0,302): hay que recalibrarlo en cada centro.</li>
+      </ul>
+      <div class="limit"><b>Limitaciones.</b> QSVM solo simulado. El filtro de casi-duplicados excluyó 220 de 420 fotos de PAPILA; sin él, las conclusiones se mantienen.</div>
+    </section>
+  </div>
+
+  <!-- Columna derecha -->
+  <div>
+    <section>
+      <h2>Resultados</h2>
+      <img class="fig2" src="assets/fig_resultados.svg" alt="Fig. 2">
+      <p class="cap"><b>Fig. 2.</b> (a) AUC en PAPILA con regresión logística (media ± DE, 5 semillas): RETFound gana con pocas etiquetas y DINOv2 lo alcanza con todas. (b) El QSVM queda por debajo del SVM-RBF en 11 de 12 comparaciones.</p>
+    </section>
+
+    <div class="fila">
+      <div>
+        <div class="ttab"><b>TABLA I</b><span>AUC en PAPILA con regresión logística</span></div>
+        <table>
+          <tr><th>Embedding</th><th class="c">1&nbsp;%</th><th class="c">10&nbsp;%</th><th class="c">100&nbsp;%</th></tr>
+          <tr class="dest"><td>RETFound</td><td class="c">0,829</td><td class="c">0,903</td><td class="c">0,850</td></tr>
+          <tr><td>DINOv2</td><td class="c">0,814</td><td class="c">0,856</td><td class="c">0,876</td></tr>
+        </table>
+        <div class="hallazgo">
+          <div class="lab">HALLAZGO PRINCIPAL</div>
+          <p>Con 800 fotos etiquetadas, RETFound logra AUC 0,903 en un test externo: 0,047 más que DINOv2.</p>
+        </div>
+
+        <section style="margin-top:10mm">
+          <h2>Datos y experimentos</h2>
+          <div class="ttab"><b>TABLA II</b><span>Configuración experimental</span></div>
+          <table class="t2">
+            <tr><th>Parámetro</th><th>Valor</th></tr>
+            <tr><td><b>Entrenamiento</b></td><td>AIROGS-light v2: 1, 10 y 100&nbsp;% de 8000 fotos; 5 semillas</td></tr>
+            <tr><td><b>Test externo</b></td><td>PAPILA: 200 fotos tras el control de fuga (420 sin él)</td></tr>
+            <tr><td><b>Modelos base</b></td><td>RETFound y DINOv2 (ViT-L, congelados)</td></tr>
+            <tr><td><b>Hardware</b></td><td>GPU GTX 1060 6&nbsp;GB; QSVM simulado</td></tr>
+          </table>
+        </section>
+      </div>
+
+      <div>
+        <section>
+          <h2>Contribuciones</h2>
+          <ul>
+            <li>Comparación justa: mismos subconjuntos, 5 semillas y un test externo que no viene de EyePACS.</li>
+            <li>QSVM frente a SVM-RBF con la misma dimensión y presupuesto de ajuste.</li>
+            <li>Código, particiones, resultados y app educativa abiertos.</li>
+          </ul>
+        </section>
+        <div class="conclu">
+          <h2>Conclusiones</h2>
+          <ul>
+            <li>Con pocas etiquetas, RETFound supera a DINOv2 (AUC 0,903 frente a 0,856 con 10&nbsp;%).</li>
+            <li>El QSVM simulado no superó al SVM-RBF clásico.</li>
+            <li>Sin duplicados exactos; todo el protocolo es público y reproducible.</li>
+          </ul>
+          <div class="tf"><b>Trabajo futuro</b><p>Recalibrar el umbral con datos locales y validar en otro test externo.</p></div>
+        </div>
+        <div class="recursos">
+          <img src="assets/qr_demo.png" alt="QR de la demo">
+          <div><div class="lab">PRUEBA LA APP</div><p>Demo educativa, no diagnóstica: revisa la calidad de la foto y muestra el semáforo de riesgo.</p></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+<div class="refs m">
+  <div class="cont">
+    <div>
+      <h3>Referencias</h3>
+      <ol>
+        <li data-n="[1]">X. C. Ling <i>et al.</i>, “Deep learning in glaucoma detection and progression prediction: A systematic review and meta-analysis,” <i>Biomedicines</i>, vol. 13, no. 2, Art. no. 420, 2025, doi: 10.3390/biomedicines13020420.</li>
+        <li data-n="[2]">Y. Zhou <i>et al.</i>, “A foundation model for generalizable disease detection from retinal images,” <i>Nature</i>, vol. 622, no. 7981, pp. 156–163, 2023, doi: 10.1038/s41586-023-06555-x.</li>
+        <li data-n="[3]">M. Oquab <i>et al.</i>, “DINOv2: Learning robust visual features without supervision,” <i>Trans. Mach. Learn. Res.</i>, 2024, arXiv:2304.07193.</li>
+        <li data-n="[4]">V. Havlíček <i>et al.</i>, “Supervised learning with quantum-enhanced feature spaces,” <i>Nature</i>, vol. 567, no. 7747, pp. 209–212, 2019, doi: 10.1038/s41586-019-0980-2.</li>
+        <li data-n="[5]">J. Bowles, S. Ahmed y M. Schuld, “Better than classical? The subtle art of benchmarking quantum machine learning models,” arXiv:2403.07059, 2024.</li>
+        <li data-n="[6]">R. Kiefer, “Glaucoma dataset: EyePACS-AIROGS-light-V2,” Kaggle, 2023. [En línea]. Disponible: kaggle.com/datasets/deathtrooper/glaucoma-dataset-eyepacs-airogs-light-v2</li>
+        <li data-n="[7]">O. Kovalyk <i>et al.</i>, “PAPILA: Dataset with fundus images and clinical data of both eyes of the same patient for glaucoma assessment,” <i>Sci. Data</i>, vol. 9, Art. no. 291, 2022, doi: 10.1038/s41597-022-01388-1.</li>
+      </ol>
+    </div>
+    <div class="agr">
+      <h4>Agradecimientos</h4>
+      <p>A IEEE Computer Society PUCP. Datos públicos de EyePACS-AIROGS-light v2 y PAPILA; modelo RETFound (CC BY-NC 4.0). Cómputo: GPU personal NVIDIA GTX 1060.</p>
+    </div>
+  </div>
+</div>
+
+<footer class="m">
+  <div class="qr">
+    <img src="assets/qr_github.png" alt="QR del repositorio">
+    <p><b>Paper, código y datos</b><br>github.com/sammyragarcia/Paper-tamizaje-<br>de-glaucoma-con-retina-RETFound-y-QSVM</p>
+  </div>
+  <img class="pucp" src="assets/logo_pucp.png" alt="PUCP">
+</footer>
+
+</body>
+</html>
